@@ -195,6 +195,84 @@ defmodule DragonexWeb.GamePartyVisibilityTest do
         do: assert(has_element?(view, ".game-rail-right > .sheet .card-name", name))
   end
 
+  test "exploration shows all living enemies (not capped at 2) with clickable targets",
+       %{conn: conn, user: user} do
+    pcs = Enum.take(party(), 2)
+
+    enemies = [
+      %{Dragonex.Monsters.goblin() | name: "Diana 1", hp: 30, max_hp: 30},
+      %{Dragonex.Monsters.goblin() | name: "Diana 2", hp: 30, max_hp: 30},
+      %{Dragonex.Monsters.goblin() | name: "Diana 3", hp: 30, max_hp: 30}
+    ]
+
+    {view, _game} = table(conn, user, pcs, extra: enemies)
+
+    assert has_element?(view, ".party-heading-enemies", "Enemigos (3)")
+    assert length(nodes(view, ".game-rail-right > .sheet .card.side-enemy")) == 3
+
+    for enemy <- enemies do
+      assert has_element?(view, ".game-rail-right > .sheet .card-name", enemy.name)
+      assert has_element?(view, ".game-rail-right > .sheet button[data-insert='#{enemy.name}']")
+      assert has_element?(view, "#mobile-enemies .card-name", enemy.name)
+    end
+  end
+
+  test "combat tracker and initiative strip show rolled initiative scores, counts and round progress",
+       %{conn: conn, user: user} do
+    pcs = Enum.take(party(), 2)
+    g1 = %{Dragonex.Monsters.goblin() | name: "Goblin 1", hp: 7, max_hp: 7}
+    g2 = %{Dragonex.Monsters.goblin() | name: "Goblin 2", hp: 7, max_hp: 7}
+    g3 = %{Dragonex.Monsters.goblin() | name: "Goblin 3", hp: 0, max_hp: 7}
+
+    scores = %{"Bran" => 19, "Goblin 1" => 15, "Aina" => 11, "Goblin 2" => 8}
+    order = ["Bran", "Goblin 1", "Aina", "Goblin 2", "Goblin 3"]
+
+    {view, game} =
+      table(conn, user, pcs,
+        phase: :combat,
+        extra: [g1, g2, g3],
+        initiative: order,
+        initiative_scores: scores,
+        acted: ["Bran"],
+        combatant: "Goblin 1",
+        current: "dm"
+      )
+
+    # Persisted cleanly through Codec.
+    assert Games.load_world(Games.get_game(game.id)).initiative_scores == scores
+
+    # Summary shows living allies vs living enemies (Goblin 3 is downed at 0 HP).
+    assert has_element?(view, ".ct-summary .ct-count-allies", "2 aliados")
+    assert has_element?(view, ".ct-summary .ct-count-enemies", "2 enemigos")
+
+    # Initiative scores shown in both top strip and left combat tracker; missing score falls back to #rank.
+    assert has_element?(
+             view,
+             ".combat-tracker .combatant[data-combatant='Bran'][data-initiative='19'] .ct-init",
+             "19"
+           )
+
+    assert has_element?(
+             view,
+             ".combat-tracker .combatant[data-combatant='Goblin 1'].acting .ct-init",
+             "15"
+           )
+
+    assert has_element?(
+             view,
+             ".combat-tracker .combatant[data-combatant='Goblin 3'][data-initiative='#5'] .ct-init.is-rank",
+             "#5"
+           )
+
+    assert has_element?(view, ".initiative li.has-acted .ini-score", "19")
+
+    assert has_element?(
+             view,
+             ".combat-tracker .combatant[data-combatant='Bran'].has-acted .ct-acted",
+             "✓"
+           )
+  end
+
   defp party do
     for name <- ["Aina", "Bran", "Cira", "Dara", "Eira", "Zuria"],
         do: %{Archetypes.fighter() | name: name}
@@ -219,9 +297,17 @@ defmodule DragonexWeb.GamePartyVisibilityTest do
     world =
       if opts[:phase] == :combat do
         order = Keyword.get(opts, :initiative, Enum.map(pcs, & &1.name))
-        {:ok, combat} = World.begin_combat(order).(world)
+        scores = Keyword.get(opts, :initiative_scores, %{})
+        {:ok, combat} = World.begin_combat(order, [], scores).(world)
         {:ok, combat} = World.set_current_combatant(opts[:combatant] || viewer.name).(combat)
-        combat
+
+        case opts[:acted] do
+          names when is_list(names) ->
+            %{combat | acted_this_round: MapSet.union(combat.acted_this_round, MapSet.new(names))}
+
+          _ ->
+            combat
+        end
       else
         world
       end

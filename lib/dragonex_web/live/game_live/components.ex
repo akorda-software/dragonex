@@ -19,7 +19,7 @@ defmodule DragonexWeb.GameLive.Components do
   alias Dragonex.Heroes.{Catalog, Progression, Translations}
   alias DragonexWeb.GameLive.{Chat, ConditionBadge, Dice, SheetChip}
 
-  @max_scene_sheets 2
+  @max_npc_sheets 2
 
   # ----------------------------------------------------------------- turn bar
 
@@ -64,12 +64,16 @@ defmodule DragonexWeb.GameLive.Components do
     <span class="round"><i class="px px-swords" aria-hidden="true"></i>{dgettext("ui", "Ronda %{round}", round: @round)}</span>
     <ol class="initiative" aria-label={dgettext("ui", "Orden de iniciativa")}>
       <li
-        :for={name <- @w.initiative_order}
+        :for={{name, idx} <- Enum.with_index(@w.initiative_order)}
         :key={name}
         class={initiative_chip_class(@w, name, @current)}
         title={chip_title(@w.characters[name], @w)}
       >
-        <.target_name class="ini-name" name={name} interactive={target?(@w, name, @viewer, @status)} />
+        <% {badge, badge_kind, badge_title} = initiative_badge(@w, name, idx) %>
+        <span class="ini-row">
+          <span class={"ini-score#{if badge_kind == :rank, do: " is-rank", else: ""}"} title={badge_title}>{badge}</span>
+          <.target_name class="ini-name" name={name} interactive={target?(@w, name, @viewer, @status)} />
+        </span>
         <span :if={@w.characters[name]} class={"ini-hp #{hp_level(hp_pct(@w.characters[name]))}"} aria-hidden="true">
           <span style={"width:#{hp_pct(@w.characters[name])}%"}></span>
         </span>
@@ -95,15 +99,36 @@ defmodule DragonexWeb.GameLive.Components do
   # drawer: each chip carries its side, a mini HP bar and whether it is down.
   defp initiative_chip_class(world, name, current) do
     c = world.characters[name]
+    acting = World.acting?(world, name, current)
+    down = c != nil and c.hp <= 0
+    acted = acted_in_round?(world, name, acting, down)
 
     [
-      if(World.acting?(world, name, current), do: "active"),
+      if(acting, do: "active"),
+      if(acted, do: "has-acted"),
       c && "side-#{c.side}",
-      c && c.hp <= 0 && "is-down"
+      down && "is-down"
     ]
     |> Enum.filter(& &1)
     |> Enum.join(" ")
   end
+
+  defp initiative_badge(world, name, index) do
+    case Map.get(Map.get(world, :initiative_scores, %{}), name) do
+      score when is_integer(score) ->
+        {Integer.to_string(score), :score, dgettext("ui", "Iniciativa %{n}", n: score)}
+
+      _ ->
+        rank = index + 1
+        {"##{rank}", :rank, dgettext("ui", "Turno %{n}", n: rank)}
+    end
+  end
+
+  defp acted_in_round?(%World{acted_this_round: acted}, name, false, false) do
+    MapSet.member?(acted || MapSet.new(), name)
+  end
+
+  defp acted_in_round?(_, _, _, _), do: false
 
   defp chip_title(nil, _world), do: nil
 
@@ -183,20 +208,31 @@ defmodule DragonexWeb.GameLive.Components do
   attr(:mine, :boolean, default: false)
   attr(:world, :any, default: nil)
   attr(:surface, :string, default: "desktop")
+  attr(:compact, :boolean, default: false)
+  attr(:interactive, :boolean, default: false)
+  attr(:viewer, :any, default: nil)
+  attr(:status, :any, default: nil)
 
   def sheet(assigns) do
     ~H"""
     <%= if @card do %>
       <% card = @card
-         pct = hp_pct(card) %>
-      <div data-character={card.name} data-hp={card.hp} class={"card side-#{card.side}#{if @active, do: " your-turn", else: ""}#{if @mine, do: " mine", else: ""}#{if card.hp <= 0, do: " is-down", else: ""}"}>
+         pct = hp_pct(card)
+         can_target = @interactive and @world != nil and target?(@world, card.name, @viewer, @status) %>
+      <div data-character={card.name} data-hp={card.hp} class={"card side-#{card.side}#{if @compact, do: " card-compact", else: ""}#{if @active, do: " your-turn", else: ""}#{if @mine, do: " mine", else: ""}#{if card.hp <= 0, do: " is-down", else: ""}"}>
         <div class="card-head">
-          <h3 class="card-name">{card.name}</h3>
+          <h3 class="card-name">
+            <%= if can_target do %>
+              <.target_name class="card-target" name={card.name} interactive={true} />
+            <% else %>
+              {card.name}
+            <% end %>
+          </h3>
           <span :if={@mine} class="you-tag">{dgettext("ui", "TÚ")}</span>
           <span :if={@active} class="acting-tag">{dgettext("ui", "actuando")}</span>
           <span :if={vital_label(card)} class="down-tag"><i class="px px-skull" aria-hidden="true"></i>{vital_label(card)}</span>
         </div>
-        <p class="card-sub">{card_sub(card)}</p>
+        <p :if={not @compact} class="card-sub">{card_sub(card)}</p>
         <.hp_bar pct={pct} />
         <p class="card-stats">{hp_line(card)}</p>
         <.death_pips :if={card.side == "pc" and card.hp <= 0} card={card} />
@@ -226,8 +262,8 @@ defmodule DragonexWeb.GameLive.Components do
   # ----------------------------------------------------------- combat tracker
 
   # A scrollable initiative tracker shown in the left rail during combat: every
-  # combatant in turn order with an HP bar, AC, conditions and a clear marker on
-  # whoever is acting right now.
+  # combatant in turn order with its initiative score, round status, HP bar,
+  # AC, conditions and a clear marker on whoever is acting right now.
   attr(:world, :any, required: true)
   attr(:current, :any, default: nil)
   attr(:round, :integer, default: 1)
@@ -235,22 +271,51 @@ defmodule DragonexWeb.GameLive.Components do
   attr(:status, :any, default: nil)
 
   def combat_tracker(assigns) do
+    counts = combat_counts(assigns.world)
+    assigns = assign(assigns, :counts, counts)
+
     ~H"""
     <div class="combat-tracker">
       <div class="ct-header">
         <i class="px px-swords" aria-hidden="true"></i> {dgettext("ui", "Iniciativa")} <span class="ct-round">{dgettext("ui", "Ronda %{round}", round: @round)}</span>
       </div>
+      <div class="ct-summary" aria-label={dgettext("ui", "Resumen del combate")}>
+        <span class="ct-count ct-count-allies">
+          <i class="ct-dot" aria-hidden="true"></i>
+          {dngettext("ui", "%{count} aliado", "%{count} aliados", @counts.allies)}
+        </span>
+        <span class="ct-count ct-count-enemies">
+          <i class="ct-dot" aria-hidden="true"></i>
+          {dngettext("ui", "%{count} enemigo", "%{count} enemigos", @counts.enemies)}
+        </span>
+      </div>
       <div class="ct-list">
-        <div :for={name <- @world.initiative_order} :key={name}>
-          <.combatant world={@world} name={name} current={@current} viewer={@viewer} status={@status} />
+        <div :for={{name, idx} <- Enum.with_index(@world.initiative_order)} :key={name}>
+          <.combatant world={@world} name={name} index={idx} current={@current} viewer={@viewer} status={@status} />
         </div>
       </div>
     </div>
     """
   end
 
+  defp combat_counts(%World{initiative_order: order, characters: chars}) do
+    Enum.reduce(order || [], %{allies: 0, enemies: 0}, fn name, acc ->
+      case Map.get(chars, name) do
+        %Character{side: "enemy", hp: hp} when is_integer(hp) and hp > 0 ->
+          %{acc | enemies: acc.enemies + 1}
+
+        %Character{side: "pc", hp: hp} when is_integer(hp) and hp > 0 ->
+          %{acc | allies: acc.allies + 1}
+
+        _ ->
+          acc
+      end
+    end)
+  end
+
   attr(:world, :any, required: true)
   attr(:name, :string, required: true)
+  attr(:index, :integer, default: 0)
   attr(:current, :any, default: nil)
   attr(:viewer, :any, default: nil)
   attr(:status, :any, default: nil)
@@ -258,16 +323,46 @@ defmodule DragonexWeb.GameLive.Components do
   def combatant(assigns) do
     c = Map.get(assigns.world.characters, assigns.name)
     acting = World.acting?(assigns.world, assigns.name, assigns.current)
+    down = c != nil and c.hp <= 0
+    acted = acted_in_round?(assigns.world, assigns.name, acting, down)
     pct = if c, do: hp_pct(c), else: 0
-    assigns = assign(assigns, c: c, acting: acting, pct: pct, down: c != nil and c.hp <= 0)
+
+    {badge, badge_kind, badge_title} =
+      initiative_badge(assigns.world, assigns.name, assigns.index)
+
+    assigns =
+      assign(assigns,
+        c: c,
+        acting: acting,
+        acted: acted,
+        pct: pct,
+        down: down,
+        badge: badge,
+        badge_kind: badge_kind,
+        badge_title: badge_title
+      )
 
     ~H"""
-    <div data-combatant={@name} data-hp={@c && @c.hp} class={"combatant side-#{(@c && @c.side) || "pc"}#{if @acting, do: " acting", else: ""}#{if @name == @viewer, do: " mine", else: ""}"}>
-      <span class="ct-mark"><i :if={@acting} class="px px-arrow" aria-label={dgettext("ui", "actuando")}></i></span>
+    <div
+      data-combatant={@name}
+      data-hp={@c && @c.hp}
+      data-initiative={@badge}
+      class={"combatant side-#{(@c && @c.side) || "pc"}#{if @acting, do: " acting", else: ""}#{if @acted, do: " has-acted", else: ""}#{if @down, do: " is-down", else: ""}#{if @name == @viewer, do: " mine", else: ""}"}
+    >
+      <span
+        class={"ct-init#{if @badge_kind == :rank, do: " is-rank", else: ""}"}
+        title={@badge_title}
+        aria-label={@badge_title}
+      >
+        {@badge}
+      </span>
       <div class="ct-body">
         <div class="ct-name">
           <.target_name class="ct-target" name={@name} interactive={target?(@world, @name, @viewer, @status)} />
-          <span :if={@name == @viewer} class="you-tag">{dgettext("ui", "TÚ")}</span><i :if={@down} class="px px-skull ct-down" aria-label={dgettext("ui", "caído")}></i>
+          <span :if={@name == @viewer} class="you-tag">{dgettext("ui", "TÚ")}</span>
+          <i :if={@acting} class="px px-arrow ct-acting-arrow" aria-label={dgettext("ui", "actuando")}></i>
+          <span :if={@acted} class="ct-acted" title={dgettext("ui", "Ya actuó esta ronda")} aria-label={dgettext("ui", "ya actuó")}>✓</span>
+          <i :if={@down} class="px px-skull ct-down" aria-label={dgettext("ui", "caído")}></i>
         </div>
         <.hp_bar pct={@pct} />
         <div class="ct-stats">{if @c, do: hp_line(@c), else: dgettext("ui", "HP 0/0 · CA ?")}</div>
@@ -937,7 +1032,7 @@ defmodule DragonexWeb.GameLive.Components do
       <% else %>
         <.detail_sheet :if={@sheets.own} card={@sheets.own} world={@world} player={@viewer_character} game_id={@game_id} interactive={can_insert} />
         <div :for={card <- @sheets.left} :key={card.name} class="sheet">
-          <.sheet world={@world} card={card} active={active_card?(@world, card, @current)} />
+          <.sheet world={@world} card={card} active={active_card?(@world, card, @current)} compact={card.side == "enemy"} interactive={can_insert} viewer={@viewer} status={@status} />
         </div>
       <% end %>
     </aside>
@@ -1047,10 +1142,39 @@ defmodule DragonexWeb.GameLive.Components do
       <div :if={@sheets.own} class={if combat, do: "combat-player-sheet", else: "mobile-player-sheet"}>
         <.detail_sheet card={@sheets.own} world={@world} player={@viewer_character} game_id={@game_id} interactive={can_insert} />
       </div>
-      <h2 :if={combat and @sheets.companions != []} class="party-heading">{party_label} ({length(@sheets.companions)})</h2>
-      <div :for={card <- @sheets.right} :key={card.name} class="sheet">
-        <.sheet world={@world} card={card} active={active_card?(@world, card, @current)} />
-      </div>
+      <%= if not combat and @sheets.own != nil do %>
+        <h2 :if={@sheets.enemies != []} class="party-heading party-heading-enemies">
+          <i class="px px-swords" aria-hidden="true"></i>{dgettext("ui", "Enemigos")} ({length(@sheets.enemies)})
+        </h2>
+        <div :for={card <- @sheets.enemies} :key={card.name} class="sheet">
+          <.sheet world={@world} card={card} active={active_card?(@world, card, @current)} compact={true} interactive={can_insert} viewer={@viewer} status={@status} />
+        </div>
+        <h2 :if={@sheets.companions != [] and (@sheets.enemies != [] or @sheets.npcs != [])} class="party-heading">
+          {party_label} ({length(@sheets.companions)})
+        </h2>
+        <div :for={card <- @sheets.companions} :key={card.name} class="sheet">
+          <.sheet world={@world} card={card} active={active_card?(@world, card, @current)} />
+        </div>
+        <div :for={card <- @sheets.npcs} :key={card.name} class="sheet">
+          <.sheet world={@world} card={card} active={active_card?(@world, card, @current)} />
+        </div>
+      <% else %>
+        <h2 :if={combat and @sheets.companions != []} class="party-heading">{party_label} ({length(@sheets.companions)})</h2>
+        <div :for={card <- @sheets.right} :key={card.name} class="sheet">
+          <.sheet world={@world} card={card} active={active_card?(@world, card, @current)} compact={card.side == "enemy"} interactive={can_insert} viewer={@viewer} status={@status} />
+        </div>
+      <% end %>
+      <details :if={not combat and @sheets.enemies != []} id="mobile-enemies" class="mobile-party-sheets mobile-enemies" open phx-mounted={Phoenix.LiveView.JS.ignore_attributes("open")}>
+        <summary>
+          <i class="px px-swords" aria-hidden="true"></i>
+          <span>{dgettext("ui", "Enemigos")} ({length(@sheets.enemies)})</span>
+        </summary>
+        <div class="mobile-party-list">
+          <div :for={card <- @sheets.enemies} :key={card.name} class="sheet">
+            <.sheet surface="mobile" world={@world} card={card} active={active_card?(@world, card, @current)} compact={true} interactive={can_insert} viewer={@viewer} status={@status} />
+          </div>
+        </div>
+      </details>
       <details :if={@sheets.companions != []} id="mobile-companions" class="mobile-party-sheets" phx-mounted={Phoenix.LiveView.JS.ignore_attributes("open")}>
         <summary>
           <i class="px px-orb" aria-hidden="true"></i>
@@ -1201,7 +1325,8 @@ defmodule DragonexWeb.GameLive.Components do
 
   # ---------------------------------------------------------------- helpers
 
-  defp sheets(nil, _viewer), do: %{own: nil, companions: [], left: [], right: []}
+  defp sheets(nil, _viewer),
+    do: %{own: nil, companions: [], enemies: [], npcs: [], left: [], right: []}
 
   defp sheets(%World{} = world, viewer) do
     {pcs, scene} =
@@ -1213,28 +1338,38 @@ defmodule DragonexWeb.GameLive.Components do
     {own, others} = Enum.split_with(pcs, &(&1.name == viewer))
     companions = Enum.sort_by(others, & &1.name)
 
-    scene =
+    {raw_enemies, raw_npcs} =
       scene
       |> Enum.filter(&(&1.hp > 0))
-      |> Enum.sort_by(& &1.name)
-      |> Enum.take(@max_scene_sheets)
+      |> Enum.split_with(&(&1.side == "enemy"))
+
+    enemies = Enum.sort_by(raw_enemies, & &1.name)
+    npcs = raw_npcs |> Enum.sort_by(& &1.name) |> Enum.take(@max_npc_sheets)
 
     # The tracker takes the left rail in combat. During exploration the
     # player keeps it for their own sheet and the DM splits the group evenly.
+    # Living enemies are never truncated; neutral background NPCs stay bounded.
     {left, right} =
       cond do
         world.phase == :combat ->
           {[], companions}
 
         own != [] ->
-          {[], companions ++ scene}
+          {[], enemies ++ companions ++ npcs}
 
         true ->
-          cards = companions ++ scene
+          cards = companions ++ enemies ++ npcs
           {Enum.take_every(cards, 2), Enum.drop_every(cards, 2)}
       end
 
-    %{own: List.first(own), companions: companions, left: left, right: right}
+    %{
+      own: List.first(own),
+      companions: companions,
+      enemies: enemies,
+      npcs: npcs,
+      left: left,
+      right: right
+    }
   end
 
   defp active_card?(%World{} = w, %Character{} = c, current),

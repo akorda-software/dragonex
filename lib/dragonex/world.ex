@@ -111,6 +111,7 @@ defmodule Dragonex.World do
             # Cleared by a scene change or combat; encoded by Codec.
             conversation: nil,
             initiative_order: [],
+            initiative_scores: %{},
             log: [],
             spell_slots: %{},
             # Durable narrative facts the DM has established (a PNJ arrived, a
@@ -148,6 +149,7 @@ defmodule Dragonex.World do
           absent_characters: %{String.t() => String.t()},
           conversation: map() | nil,
           initiative_order: [String.t()],
+          initiative_scores: %{optional(String.t()) => integer()},
           log: [{String.t(), String.t()}],
           spell_slots: %{String.t() => %{pos_integer() => non_neg_integer()}},
           facts: [String.t()],
@@ -675,6 +677,7 @@ defmodule Dragonex.World do
              Enum.reject(contacts, fn [a, b, _] -> name in [a, b] end)
            end)
            |> Map.put(:initiative_order, Enum.reject(w.initiative_order, &(&1 == name)))
+           |> Map.put(:initiative_scores, Map.delete(w.initiative_scores || %{}, name))
            |> Map.put(:acted_this_round, acted)
            |> Map.put(
              :log,
@@ -2491,8 +2494,9 @@ defmodule Dragonex.World do
   Enter combat with an already-ordered initiative list (highest first).
   Requires the exploration phase and that every name exists.
   """
-  @spec begin_combat([String.t()]) :: (t() -> {:ok, t()} | {:error, String.t()})
-  def begin_combat(initiative_order, surprised \\ []) do
+  @spec begin_combat([String.t()], [String.t()], map()) ::
+          (t() -> {:ok, t()} | {:error, String.t()})
+  def begin_combat(initiative_order, surprised \\ [], initiative_scores \\ %{}) do
     fn w ->
       cond do
         w.phase != :exploration ->
@@ -2521,16 +2525,26 @@ defmodule Dragonex.World do
               Map.update!(acc, name, &%{&1 | conditions: (&1.conditions || []) ++ ["surprised"]})
             end)
 
+          scores =
+            if is_map(initiative_scores) do
+              for name <- initiative_order,
+                  score = Map.get(initiative_scores, name),
+                  is_integer(score),
+                  into: %{},
+                  do: {name, score}
+            else
+              %{}
+            end
+
           {:ok,
            %{
              w
              | phase: :combat,
-               # r12/r13: a second fight started in «ronda 4»; each combat
-               # counts its own rounds (the clock is billed per round played).
                round: 1,
                characters: characters,
                melee_contacts: [],
                initiative_order: initiative_order,
+               initiative_scores: scores,
                acted_this_round: MapSet.new(surprised),
                turn_state: %{},
                turn_kind: "main",
@@ -2595,6 +2609,7 @@ defmodule Dragonex.World do
            # fight; the clock already billed the rounds above.
            round: 1,
            melee_contacts: [],
+           initiative_scores: %{},
            characters: characters,
            acted_this_round: MapSet.new(),
            turn_state: %{},

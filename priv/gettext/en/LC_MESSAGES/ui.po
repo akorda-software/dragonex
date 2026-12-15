@@ -11,12 +11,12 @@ msgstr ""
 "Language: en\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/dragonex_web/live/game_live/components.ex:577
+#: lib/dragonex_web/live/game_live/components.ex:672
 #, elixir-autogen, elixir-format
 msgid " +%{amount} temp"
 msgstr " +%{amount} temp"
 
-#: lib/dragonex_web/live/game_live/components.ex:858
+#: lib/dragonex_web/live/game_live/components.ex:953
 #, elixir-autogen, elixir-format
 msgid "%{actor} declara"
 msgstr "%{actor} declares"
@@ -31,21 +31,21 @@ msgstr "%{actor} is acting…"
 msgid "%{actor} · TÚ"
 msgstr "%{actor} · YOU"
 
-#: lib/dragonex_web/live/game_live/components.ex:550
+#: lib/dragonex_web/live/game_live/components.ex:645
 #, elixir-autogen, elixir-format
 msgid "%{count} disponible"
 msgid_plural "%{count} disponibles"
 msgstr[0] "%{count} available"
 msgstr[1] "%{count} available"
 
-#: lib/dragonex_web/live/game_live/components.ex:794
+#: lib/dragonex_web/live/game_live/components.ex:889
 #, elixir-autogen, elixir-format
 msgid "%{count} fallo"
 msgid_plural "%{count} fallos"
 msgstr[0] "%{count} failure"
 msgstr[1] "%{count} failures"
 
-#: lib/dragonex_web/live/game_live/components.ex:1155
+#: lib/dragonex_web/live/game_live/components.ex:1279
 #: lib/dragonex_web/live/game_live/index.ex:127
 #, elixir-autogen, elixir-format
 msgid "%{count} hueco libre"
@@ -58,7 +58,7 @@ msgstr[1] "%{count} open seats"
 msgid "%{count} subrazas"
 msgstr "%{count} subraces"
 
-#: lib/dragonex_web/live/game_live/components.ex:793
+#: lib/dragonex_web/live/game_live/components.ex:888
 #, elixir-autogen, elixir-format
 msgid "%{count} éxito"
 msgid_plural "%{count} éxitos"
@@ -78,13 +78,13 @@ msgstr "%{field} is required"
 msgid "%{field} inválido"
 msgstr "Invalid %{field}"
 
-#: lib/dragonex_web/live/game_live/components.ex:554
+#: lib/dragonex_web/live/game_live/components.ex:649
 #: lib/dragonex_web/live/hero_live/new/components.ex:422
 #, elixir-autogen, elixir-format
 msgid "%{hp}/%{max_hp} PG"
 msgstr "%{hp}/%{max_hp} HP"
 
-#: lib/dragonex_web/live/game_live/components.ex:543
+#: lib/dragonex_web/live/game_live/components.ex:638
 #, elixir-autogen, elixir-format
 msgid "%{remaining}/%{capacity} disponibles"
 msgstr "%{remaining}/%{capacity} available"
@@ -154,7 +154,7 @@ msgstr "2 · Characters"
 msgid "27 pts · rango 8–15"
 msgstr "27 pts · range 8–15"
 
-#: lib/dragonex/action_choice.ex:1048
+#: lib/dragonex/action_choice.ex:1060
 #: lib/dragonex_web/live/custom_content_live.ex:453
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:68
 #: lib/dragonex_web/live/hero_live/new/components.ex:227
@@ -183,7 +183,7 @@ msgid "Actualizar héroe"
 msgstr "Update hero"
 
 #: lib/dragonex_web/live/game_live/action_choice_modal.ex:286
-#: lib/dragonex_web/live/game_live/components.ex:1031
+#: lib/dragonex_web/live/game_live/components.ex:1126
 #, elixir-autogen, elixir-format
 msgid "Actuar"
 msgstr "Act"
@@ -193,13 +193,13 @@ msgstr "Act"
 msgid "Agilidad (finesse)"
 msgstr "Finesse"
 
-#: lib/dragonex_web/live/game_live/components.ex:924
+#: lib/dragonex_web/live/game_live/components.ex:1019
 #: lib/dragonex_web/live/game_live/settings.ex:404
 #, elixir-autogen, elixir-format
 msgid "Ajustes de IA"
 msgstr "AI settings"
 
-#: lib/dragonex_web/live/game_live/components.ex:924
+#: lib/dragonex_web/live/game_live/components.ex:1019
 #, elixir-autogen, elixir-format
 msgid "Ajustes de IA: %{model}"
 msgstr "AI settings: %{model}"
@@ -209,12 +209,12 @@ msgstr "AI settings: %{model}"
 msgid "Al aplicar, se conserva el mundo, el turno y la crónica de la partida."
 msgstr "Applying keeps the game's world, turn and chronicle."
 
-#: lib/dragonex_web/live/game_live/components.ex:838
+#: lib/dragonex_web/live/game_live/components.ex:933
 #, elixir-autogen, elixir-format
 msgid "Aliado"
 msgstr "Ally"
 
-#: lib/dragonex_web/live/game_live/components.ex:375
+#: lib/dragonex_web/live/game_live/components.ex:470
 #: lib/dragonex_web/live/hero_live/level_up.ex:320
 #, elixir-autogen, elixir-format
 msgid "Aplicando subida…"
@@ -251,7 +251,7 @@ msgid "Armadura"
 msgstr "Armor"
 
 #: lib/dragonex_web/live/custom_content_live.ex:237
-#: lib/dragonex_web/live/game_live/components.ex:327
+#: lib/dragonex_web/live/game_live/components.ex:422
 #: lib/dragonex_web/live/hero_live/show.ex:136
 #, elixir-autogen, elixir-format
 msgid "Armas"
@@ -297,7 +297,7 @@ msgstr "Ability scores"
 msgid "Aumentar %{ability}"
 msgstr "Increase %{ability}"
 
-#: lib/dragonex_web/live/game_live/components.ex:906
+#: lib/dragonex_web/live/game_live/components.ex:1001
 #, elixir-autogen, elixir-format
 msgid "Auto"
 msgstr "Auto"
@@ -307,12 +307,12 @@ msgstr "Auto"
 msgid "Auto: 15·14·13·12·10·8"
 msgstr "Auto: 15·14·13·12·10·8"
 
-#: lib/dragonex_web/live/game_live/components.ex:906
+#: lib/dragonex_web/live/game_live/components.ex:1001
 #, elixir-autogen, elixir-format
 msgid "Auto: sí"
 msgstr "Auto: on"
 
-#: lib/dragonex_web/live/game_live/components.ex:836
+#: lib/dragonex_web/live/game_live/components.ex:931
 #, elixir-autogen, elixir-format
 msgid "Aventurero"
 msgstr "Adventurer"
@@ -343,7 +343,7 @@ msgid "Bandeja de dados"
 msgstr "Dice tray"
 
 #: lib/dragonex_web/live/custom_content_live.ex:401
-#: lib/dragonex_web/live/game_live/components.ex:1006
+#: lib/dragonex_web/live/game_live/components.ex:1101
 #: lib/dragonex_web/live/game_live/index.ex:150
 #: lib/dragonex_web/live/hero_live/index.ex:86
 #, elixir-autogen, elixir-format
@@ -402,7 +402,7 @@ msgstr "Saving throw ability (if any)"
 msgid "Característica de trasfondo"
 msgstr "Background feature"
 
-#: lib/dragonex_web/live/game_live/components.ex:340
+#: lib/dragonex_web/live/game_live/components.ex:435
 #: lib/dragonex_web/live/hero_live/show.ex:185
 #, elixir-autogen, elixir-format
 msgid "Características de clase"
@@ -413,27 +413,27 @@ msgstr "Class features"
 msgid "Características de clase:"
 msgstr "Class features:"
 
-#: lib/dragonex_web/live/game_live/show.ex:618
+#: lib/dragonex_web/live/game_live/show.ex:619
 #, elixir-autogen, elixir-format
 msgid "Cargando partida…"
 msgstr "Loading game…"
 
-#: lib/dragonex_web/live/game_live/components.ex:955
+#: lib/dragonex_web/live/game_live/components.ex:1050
 #, elixir-autogen, elixir-format
 msgid "Cargar turnos anteriores"
 msgstr "Load earlier turns"
 
-#: lib/dragonex_web/live/game_live/components.ex:435
+#: lib/dragonex_web/live/game_live/components.ex:530
 #, elixir-autogen, elixir-format
 msgid "Casillas de conjuro"
 msgstr "Spell slots"
 
-#: lib/dragonex_web/live/game_live/components.ex:435
+#: lib/dragonex_web/live/game_live/components.ex:530
 #, elixir-autogen, elixir-format
 msgid "Casillas de pacto"
 msgstr "Pact slots"
 
-#: lib/dragonex_web/live/game_live/components.ex:436
+#: lib/dragonex_web/live/game_live/components.ex:531
 #, elixir-autogen, elixir-format
 msgid "Casillas sin registro"
 msgstr "Slots not tracked"
@@ -444,8 +444,8 @@ msgid "Cazadores en el Bosque Negro"
 msgstr "Hunters in the Black Forest"
 
 #: lib/dragonex_web/live/game_live/action_choice_modal.ex:256
-#: lib/dragonex_web/live/game_live/components.ex:306
-#: lib/dragonex_web/live/game_live/components.ex:804
+#: lib/dragonex_web/live/game_live/components.ex:401
+#: lib/dragonex_web/live/game_live/components.ex:899
 #, elixir-autogen, elixir-format
 msgid "Caído"
 msgstr "Down"
@@ -502,12 +502,12 @@ msgstr "Classic tavern opener: goblins are raiding caravans and the heroes must 
 msgid "Combate"
 msgstr "Combat"
 
-#: lib/dragonex_web/live/game_live/components.ex:1152
+#: lib/dragonex_web/live/game_live/components.ex:1276
 #, elixir-autogen, elixir-format
 msgid "Comparte el enlace de la partida con tu grupo."
 msgstr "Share the game link with your group."
 
-#: lib/dragonex_web/live/game_live/components.ex:884
+#: lib/dragonex_web/live/game_live/components.ex:979
 #, elixir-autogen, elixir-format
 msgid "Compañeros"
 msgstr "Companions"
@@ -569,12 +569,12 @@ msgstr "Password"
 msgid "Contraseña (mínimo 8)"
 msgstr "Password (min. 8)"
 
-#: lib/dragonex_web/live/game_live/components.ex:921
+#: lib/dragonex_web/live/game_live/components.ex:1016
 #, elixir-autogen, elixir-format
 msgid "Copiar el enlace de la partida"
 msgstr "Copy the game link"
 
-#: lib/dragonex_web/live/game_live/components.ex:1153
+#: lib/dragonex_web/live/game_live/components.ex:1277
 #, elixir-autogen, elixir-format
 msgid "Copiar enlace"
 msgstr "Copy link"
@@ -654,7 +654,7 @@ msgstr "Dice (e.g. 2d6, 1d8+2)"
 msgid "Dados 2D"
 msgstr "2D dice"
 
-#: lib/dragonex_web/live/game_live/components.ex:431
+#: lib/dragonex_web/live/game_live/components.ex:526
 #, elixir-autogen, elixir-format
 msgid "Dados de golpe"
 msgstr "Hit dice"
@@ -680,24 +680,24 @@ msgstr "Darts"
 msgid "Daño"
 msgstr "Damage"
 
-#: lib/dragonex_web/live/game_live/components.ex:1254
+#: lib/dragonex_web/live/game_live/components.ex:1389
 #, elixir-autogen, elixir-format
 msgid "Declara tu intención (en pausa)…"
 msgstr "Declare your intent (paused)…"
 
-#: lib/dragonex_web/live/game_live/components.ex:1259
+#: lib/dragonex_web/live/game_live/components.ex:1394
 #, elixir-autogen, elixir-format
 msgid "Declara tu intención (turno de %{actor})…"
 msgstr "Declare your intent (%{actor}'s turn)…"
 
-#: lib/dragonex_web/live/game_live/components.ex:1263
+#: lib/dragonex_web/live/game_live/components.ex:1398
 #: lib/dragonex_web/live/game_live/index.ex:217
 #, elixir-autogen, elixir-format
 msgid "Declara tu intención…"
 msgstr "Declare your intent…"
 
 #: lib/dragonex_web/live/game_live/action_choice_modal.ex:286
-#: lib/dragonex_web/live/game_live/components.ex:1031
+#: lib/dragonex_web/live/game_live/components.ex:1126
 #, elixir-autogen, elixir-format
 msgid "Declarar"
 msgstr "Declare"
@@ -732,7 +732,7 @@ msgstr "Details"
 msgid "Disminuir %{ability}"
 msgstr "Decrease %{ability}"
 
-#: lib/dragonex_web/live/game_live/components.ex:453
+#: lib/dragonex_web/live/game_live/components.ex:548
 #, elixir-autogen, elixir-format
 msgid "Disponible"
 msgstr "Available"
@@ -774,7 +774,7 @@ msgstr "The AI DM narrates; the engine rolls the dice and applies the 5e rules."
 msgid "El equipo del trasfondo se añade automáticamente más adelante."
 msgstr "Background equipment is added automatically later."
 
-#: lib/dragonex_web/live/game_live/components.ex:1103
+#: lib/dragonex_web/live/game_live/components.ex:1227
 #, elixir-autogen, elixir-format
 msgid "El grupo"
 msgstr "The party"
@@ -809,7 +809,7 @@ msgstr "Choose the adventure, your hero and who comes with you."
 msgid "Elige las habilidades de tu clase. Las del trasfondo se suman automáticamente."
 msgstr "Choose your class skills. Background skills are added automatically."
 
-#: lib/dragonex_web/live/game_live/components.ex:1133
+#: lib/dragonex_web/live/game_live/components.ex:1257
 #, elixir-autogen, elixir-format
 msgid "Elige tu héroe para unirte"
 msgstr "Choose your hero to join"
@@ -819,7 +819,7 @@ msgstr "Choose your hero to join"
 msgid "Elige tu personaje."
 msgstr "Choose your character."
 
-#: lib/dragonex_web/live/game_live/components.ex:1171
+#: lib/dragonex_web/live/game_live/components.ex:1295
 #, elixir-autogen, elixir-format
 msgid "Elige un héroe para unirte."
 msgstr "Choose a hero to join."
@@ -875,24 +875,24 @@ msgstr "Incorrect email or password."
 msgid "En partida"
 msgstr "In a game"
 
-#: lib/dragonex_web/live/game_live/components.ex:156
+#: lib/dragonex_web/live/game_live/components.ex:181
 #, elixir-autogen, elixir-format
 msgid "En pausa"
 msgstr "Paused"
 
-#: lib/dragonex_web/live/game_live/components.ex:837
+#: lib/dragonex_web/live/game_live/components.ex:932
 #, elixir-autogen, elixir-format
 msgid "Enemigo"
 msgstr "Enemy"
 
-#: lib/dragonex_web/layouts/root.html.heex:564
+#: lib/dragonex_web/layouts/root.html.heex:569
 #, elixir-autogen, elixir-format
 msgid "Enlace copiado — pásaselo a tu grupo"
 msgstr "Link copied — send it to your group"
 
 #: lib/dragonex_web/controllers/user_session_html.ex:16
 #: lib/dragonex_web/controllers/user_session_html.ex:61
-#: lib/dragonex_web/layouts/root.html.heex:634
+#: lib/dragonex_web/layouts/root.html.heex:639
 #: lib/dragonex_web/live/game_live/index.ex:220
 #: lib/dragonex_web/live/game_live/index.ex:233
 #, elixir-autogen, elixir-format
@@ -919,7 +919,7 @@ msgstr "%{class} starting equipment"
 msgid "Equipo que has creado en tu biblioteca. Toca para equipárselo (se añade al inicial)."
 msgstr "Gear you've created in your library. Tap to equip it (added to the starting gear)."
 
-#: lib/dragonex_web/live/game_live/components.ex:1274
+#: lib/dragonex_web/live/game_live/components.ex:1409
 #, elixir-autogen, elixir-format
 msgid "Es tu turno — ¿qué hace %{name}?"
 msgstr "It's your turn — what does %{name} do?"
@@ -959,17 +959,17 @@ msgstr "That hero is already an AI companion."
 msgid "Ese héroe ya está en otro slot."
 msgstr "That hero is already in another slot."
 
-#: lib/dragonex_web/live/game_live/components.ex:175
+#: lib/dragonex_web/live/game_live/components.ex:200
 #, elixir-autogen, elixir-format
 msgid "Esperando a %{actor}"
 msgstr "Waiting for %{actor}"
 
-#: lib/dragonex_web/live/game_live/components.ex:1123
+#: lib/dragonex_web/live/game_live/components.ex:1247
 #, elixir-autogen, elixir-format
 msgid "Esperando jugador…"
 msgstr "Waiting for a player…"
 
-#: lib/dragonex_web/live/game_live/show.ex:620
+#: lib/dragonex_web/live/game_live/show.ex:621
 #, elixir-autogen, elixir-format
 msgid "Esperando tu turno o la acción del DM…"
 msgstr "Waiting for your turn or the DM's move…"
@@ -979,13 +979,13 @@ msgstr "Waiting for your turn or the DM's move…"
 msgid "Esta subida no incluye mejora de características."
 msgstr "This level up doesn't include an ability score improvement."
 
-#: lib/dragonex_web/live/game_live/components.ex:802
+#: lib/dragonex_web/live/game_live/components.ex:897
 #: lib/dragonex_web/live/game_live/condition_badge.ex:153
 #, elixir-autogen, elixir-format
 msgid "Estable"
 msgstr "Stable"
 
-#: lib/dragonex_web/live/game_live/components.ex:1165
+#: lib/dragonex_web/live/game_live/components.ex:1289
 #: lib/dragonex_web/live/game_live/condition_badge.ex:94
 #, elixir-autogen, elixir-format
 msgid "Estado"
@@ -1001,28 +1001,28 @@ msgstr "This hero is already in a game and can't be updated."
 msgid "Estilo del DM"
 msgstr "DM style"
 
-#: lib/dragonex_web/live/game_live/components.ex:1168
+#: lib/dragonex_web/live/game_live/components.ex:1292
 #, elixir-autogen, elixir-format
 msgid "Estás dentro. Esperando a que el creador empiece…"
 msgstr "You're in. Waiting for the creator to start…"
 
-#: lib/dragonex_web/live/game_live/components.ex:895
+#: lib/dragonex_web/live/game_live/components.ex:990
 #, elixir-autogen, elixir-format
 msgid "Estás jugando como"
 msgstr "You're playing as"
 
-#: lib/dragonex_web/live/game_live/components.ex:994
+#: lib/dragonex_web/live/game_live/components.ex:1089
 #, elixir-autogen, elixir-format
 msgid "Estás viendo la crónica como DM."
 msgstr "You're viewing the chronicle as the DM."
 
-#: lib/dragonex_web/live/game_live/components.ex:363
+#: lib/dragonex_web/live/game_live/components.ex:458
 #: lib/dragonex_web/live/hero_live/show.ex:119
 #, elixir-autogen, elixir-format
 msgid "Experiencia"
 msgstr "Experience"
 
-#: lib/dragonex_web/live/game_live/components.ex:89
+#: lib/dragonex_web/live/game_live/components.ex:93
 #, elixir-autogen, elixir-format
 msgid "Exploración"
 msgstr "Exploration"
@@ -1038,17 +1038,17 @@ msgstr "Failure"
 msgid "Faltan datos."
 msgstr "Missing information."
 
-#: lib/dragonex_web/live/game_live/components.ex:1040
+#: lib/dragonex_web/live/game_live/components.ex:1135
 #, elixir-autogen, elixir-format
 msgid "Ficha"
 msgstr "Sheet"
 
-#: lib/dragonex_web/live/game_live/components.ex:1038
+#: lib/dragonex_web/live/game_live/components.ex:1133
 #, elixir-autogen, elixir-format
 msgid "Ficha de %{name}"
 msgstr "%{name}'s character sheet"
 
-#: lib/dragonex_web/live/game_live/components.ex:1038
+#: lib/dragonex_web/live/game_live/components.ex:1133
 #, elixir-autogen, elixir-format
 msgid "Fichas del grupo"
 msgstr "Party character sheets"
@@ -1058,7 +1058,7 @@ msgstr "Party character sheets"
 msgid "Foco"
 msgstr "Focus"
 
-#: lib/dragonex_web/live/game_live/components.ex:1143
+#: lib/dragonex_web/live/game_live/components.ex:1267
 #, elixir-autogen, elixir-format
 msgid "Forja uno →"
 msgstr "Forge one →"
@@ -1083,7 +1083,7 @@ msgstr "Forge a hero"
 msgid "Forma de %{beast}"
 msgstr "%{beast} form"
 
-#: lib/dragonex_web/live/game_live/components.ex:427
+#: lib/dragonex_web/live/game_live/components.ex:522
 #, elixir-autogen, elixir-format
 msgid "Forma original"
 msgstr "Original form"
@@ -1094,18 +1094,18 @@ msgstr "Original form"
 msgid "Fragmento real de una partida"
 msgstr "Real excerpt from a game"
 
-#: lib/dragonex_web/live/game_live/components.ex:520
+#: lib/dragonex_web/live/game_live/components.ex:615
 #: lib/dragonex_web/live/game_live/condition_badge.ex:149
 #, elixir-autogen, elixir-format
 msgid "Furia"
 msgstr "Rage"
 
-#: lib/dragonex_web/live/game_live/components.ex:1180
+#: lib/dragonex_web/live/game_live/components.ex:1304
 #, elixir-autogen, elixir-format
 msgid "Gancho"
 msgstr "Hook"
 
-#: lib/dragonex_web/live/game_live/components.ex:453
+#: lib/dragonex_web/live/game_live/components.ex:548
 #, elixir-autogen, elixir-format
 msgid "Gastado"
 msgstr "Used"
@@ -1115,7 +1115,7 @@ msgstr "Used"
 msgid "Grimorio"
 msgstr "Spellbook"
 
-#: lib/dragonex_web/live/game_live/components.ex:884
+#: lib/dragonex_web/live/game_live/components.ex:979
 #, elixir-autogen, elixir-format
 msgid "Grupo"
 msgstr "Party"
@@ -1130,12 +1130,12 @@ msgstr "Save changes"
 msgid "Guardar héroe"
 msgstr "Save hero"
 
-#: lib/dragonex_web/live/game_live/components.ex:580
+#: lib/dragonex_web/live/game_live/components.ex:675
 #, elixir-autogen, elixir-format
 msgid "HP %{hp}/%{max_hp}%{temp} · CA %{ac}"
 msgstr "HP %{hp}/%{max_hp}%{temp} · AC %{ac}"
 
-#: lib/dragonex_web/live/game_live/components.ex:273
+#: lib/dragonex_web/live/game_live/components.ex:368
 #, elixir-autogen, elixir-format
 msgid "HP 0/0 · CA ?"
 msgstr "HP 0/0 · AC ?"
@@ -1151,18 +1151,18 @@ msgstr "Skills"
 msgid "Habilidades:"
 msgstr "Skills:"
 
-#: lib/dragonex_web/live/game_live/components.ex:949
+#: lib/dragonex_web/live/game_live/components.ex:1044
 #, elixir-autogen, elixir-format
 msgid "Has alcanzado el límite del historial visible. La crónica completa sigue guardada."
 msgstr "You've reached the limit of the visible history. The full chronicle is still saved."
 
-#: lib/dragonex_web/live/game_live/components.ex:1005
+#: lib/dragonex_web/live/game_live/components.ex:1100
 #, elixir-autogen, elixir-format
 msgid "Has declarado: «%{intent}»"
 msgstr "You declared: “%{intent}”"
 
 #: lib/dragonex_web/live/custom_content_live.ex:238
-#: lib/dragonex_web/live/game_live/components.ex:333
+#: lib/dragonex_web/live/game_live/components.ex:428
 #: lib/dragonex_web/live/hero_live/new/components.ex:336
 #: lib/dragonex_web/live/hero_live/show.ex:158
 #, elixir-autogen, elixir-format
@@ -1199,7 +1199,7 @@ msgstr "Backstory (optional)"
 msgid "Hombre"
 msgstr "Male"
 
-#: lib/dragonex_web/live/game_live/components.ex:1122
+#: lib/dragonex_web/live/game_live/components.ex:1246
 #, elixir-autogen, elixir-format
 msgid "Hueco libre"
 msgstr "Open seat"
@@ -1229,12 +1229,12 @@ msgstr "Hero not found."
 msgid "Héroe no encontrado. Vuelve a elegir uno de tus héroes."
 msgstr "Hero not found. Pick one of your heroes again."
 
-#: lib/dragonex_web/layouts/root.html.heex:599
+#: lib/dragonex_web/layouts/root.html.heex:604
 #, elixir-autogen, elixir-format
 msgid "Héroes"
 msgstr "Heroes"
 
-#: lib/dragonex_web/live/game_live/components.ex:1191
+#: lib/dragonex_web/live/game_live/components.ex:1315
 #, elixir-autogen, elixir-format
 msgid "IA"
 msgstr "AI"
@@ -1244,7 +1244,7 @@ msgstr "AI"
 msgid "Identidad"
 msgstr "Identity"
 
-#: lib/dragonex_web/layouts/root.html.heex:601
+#: lib/dragonex_web/layouts/root.html.heex:606
 #, elixir-autogen, elixir-format
 msgid "Idioma"
 msgstr "Language"
@@ -1269,7 +1269,7 @@ msgstr "Additional languages"
 msgid "Idiomas:"
 msgstr "Languages:"
 
-#: lib/dragonex_web/live/game_live/components.ex:241
+#: lib/dragonex_web/live/game_live/components.ex:280
 #, elixir-autogen, elixir-format
 msgid "Iniciativa"
 msgstr "Initiative"
@@ -1279,12 +1279,12 @@ msgstr "Initiative"
 msgid "Inspirado"
 msgstr "Inspired"
 
-#: lib/dragonex_web/live/game_live/components.ex:395
+#: lib/dragonex_web/live/game_live/components.ex:490
 #, elixir-autogen, elixir-format
 msgid "Inventario"
 msgstr "Inventory"
 
-#: lib/dragonex_web/live/game_live/components.ex:394
+#: lib/dragonex_web/live/game_live/components.ex:489
 #, elixir-autogen, elixir-format
 msgid "Inventario de %{name}"
 msgstr "%{name}'s inventory"
@@ -1294,12 +1294,12 @@ msgstr "%{name}'s inventory"
 msgid "Investiga una torre de mago donde algo salió mal. Misterio y criaturas arcanas."
 msgstr "Investigate a wizard's tower where something went wrong. Mystery and arcane creatures."
 
-#: lib/dragonex_web/live/game_live/components.ex:922
+#: lib/dragonex_web/live/game_live/components.ex:1017
 #, elixir-autogen, elixir-format
 msgid "Invitar"
 msgstr "Invite"
 
-#: lib/dragonex_web/live/game_live/components.ex:1151
+#: lib/dragonex_web/live/game_live/components.ex:1275
 #, elixir-autogen, elixir-format
 msgid "Invitar jugadores"
 msgstr "Invite players"
@@ -1309,7 +1309,7 @@ msgstr "Invite players"
 msgid "Juega solo o con amigos"
 msgstr "Play solo or with friends"
 
-#: lib/dragonex_web/live/game_live/components.ex:1192
+#: lib/dragonex_web/live/game_live/components.ex:1316
 #, elixir-autogen, elixir-format
 msgid "Jugador"
 msgstr "Player"
@@ -1319,7 +1319,7 @@ msgstr "Player"
 msgid "La Cripta del Rey Olvidado"
 msgstr "The Crypt of the Forgotten King"
 
-#: lib/dragonex_web/live/game_live/components.ex:904
+#: lib/dragonex_web/live/game_live/components.ex:999
 #, elixir-autogen, elixir-format
 msgid "La IA juega tu personaje"
 msgstr "The AI plays your character"
@@ -1339,7 +1339,7 @@ msgstr "The Red Dragon Tavern"
 msgid "La Torre de Aldric"
 msgstr "Aldric's Tower"
 
-#: lib/dragonex_web/live/game_live/components.ex:1178
+#: lib/dragonex_web/live/game_live/components.ex:1302
 #, elixir-autogen, elixir-format
 msgid "La aventura"
 msgstr "The adventure"
@@ -1349,7 +1349,7 @@ msgstr "The adventure"
 msgid "La flecha se clava limpia en el lomo de la rata, que cae de costado entre la harina."
 msgstr "The arrow sinks cleanly into the rat's back, and it topples onto its side in the flour."
 
-#: lib/dragonex_web/live/game_live/components.ex:1255
+#: lib/dragonex_web/live/game_live/components.ex:1390
 #, elixir-autogen, elixir-format
 msgid "La partida ha terminado"
 msgstr "The game is over"
@@ -1359,13 +1359,13 @@ msgstr "The game is over"
 msgid "La partida no tiene plazas libres."
 msgstr "The game has no open seats."
 
-#: lib/dragonex_web/live/game_live/components.ex:1169
+#: lib/dragonex_web/live/game_live/components.ex:1293
 #: lib/dragonex_web/live/game_live/show.ex:188
 #, elixir-autogen, elixir-format
 msgid "La partida ya ha empezado."
 msgstr "The game has already started."
 
-#: lib/dragonex_web/live/game_live/show.ex:597
+#: lib/dragonex_web/live/game_live/show.ex:598
 #, elixir-autogen, elixir-format
 msgid "La partida ya no está disponible. Vuelve a tus partidas."
 msgstr "This game is no longer available. Go back to your games."
@@ -1375,7 +1375,7 @@ msgstr "This game is no longer available. Go back to your games."
 msgid "La rata2 se lanza sobre las botas de Thane con un chillido, buscando el tobillo desprotegido."
 msgstr "With a squeal, rata2 lunges at Thane's boots, going for the unprotected ankle."
 
-#: lib/dragonex_web/live/game_live/components.ex:1170
+#: lib/dragonex_web/live/game_live/components.ex:1294
 #, elixir-autogen, elixir-format
 msgid "La sala está completa."
 msgstr "The table is full."
@@ -1385,7 +1385,7 @@ msgstr "The table is full."
 msgid "Linaje"
 msgstr "Heritage"
 
-#: lib/dragonex_web/live/game_live/components.ex:1115
+#: lib/dragonex_web/live/game_live/components.ex:1239
 #, elixir-autogen, elixir-format
 msgid "Listo"
 msgstr "Ready"
@@ -1431,7 +1431,7 @@ msgstr "My content"
 msgid "Mi contenido (custom)"
 msgstr "My content (custom)"
 
-#: lib/dragonex_web/live/game_live/components.ex:919
+#: lib/dragonex_web/live/game_live/components.ex:1014
 #, elixir-autogen, elixir-format
 msgid "Mi personaje"
 msgstr "My character"
@@ -1458,7 +1458,7 @@ msgstr "Model"
 msgid "Modelo personalizado"
 msgstr "Custom model"
 
-#: lib/dragonex_web/live/game_live/components.ex:798
+#: lib/dragonex_web/live/game_live/components.ex:893
 #, elixir-autogen, elixir-format
 msgid "Muerto"
 msgstr "Dead"
@@ -1497,7 +1497,7 @@ msgstr "Level"
 
 #: lib/dragonex_web/live/custom_content_live.ex:305
 #: lib/dragonex_web/live/game_live/action_choice_modal.ex:226
-#: lib/dragonex_web/live/game_live/components.ex:439
+#: lib/dragonex_web/live/game_live/components.ex:534
 #: lib/dragonex_web/live/game_live/condition_badge.ex:81
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:237
 #: lib/dragonex_web/live/hero_live/index.ex:83
@@ -1548,7 +1548,7 @@ msgstr "You can't delete a hero who is already in a game."
 msgid "No se pudieron aplicar los ajustes. Conservamos la configuración anterior; vuelve a abrir la partida."
 msgstr "Couldn't apply the settings. The previous configuration was kept; reopen the game."
 
-#: lib/dragonex_web/live/game_live/show.ex:581
+#: lib/dragonex_web/live/game_live/show.ex:582
 #: lib/dragonex_web/live/hero_live/level_up.ex:177
 #, elixir-autogen, elixir-format
 msgid "No se pudo aplicar la subida de nivel."
@@ -1569,7 +1569,7 @@ msgstr "Couldn't delete."
 msgid "No se pudo crear la partida."
 msgstr "Couldn't create the game."
 
-#: lib/dragonex_web/live/game_live/show.ex:567
+#: lib/dragonex_web/live/game_live/show.ex:568
 #, elixir-autogen, elixir-format
 msgid "No se pudo enviar tu acción. Recarga la partida para volver a intentarlo; tu texto sigue aquí."
 msgstr "Couldn't send your action. Reload the game to try again; your text is still here."
@@ -1594,7 +1594,7 @@ msgstr "Couldn't join the game. Pick your hero again."
 msgid "No tienes héroes todavía."
 msgstr "You don't have any heroes yet."
 
-#: lib/dragonex_web/live/game_live/components.ex:1143
+#: lib/dragonex_web/live/game_live/components.ex:1267
 #, elixir-autogen, elixir-format
 msgid "No tienes héroes."
 msgstr "You have no heroes."
@@ -1651,7 +1651,7 @@ msgstr "ITEMS"
 msgid "Objetos"
 msgstr "Items"
 
-#: lib/dragonex_web/live/game_live/components.ex:396
+#: lib/dragonex_web/live/game_live/components.ex:491
 #, elixir-autogen, elixir-format
 msgid "Objetos de %{name}"
 msgstr "%{name}'s items"
@@ -1676,12 +1676,12 @@ msgstr "Other"
 msgid "Partida aleatoria"
 msgstr "Random game"
 
-#: lib/dragonex_web/layouts/root.html.heex:598
+#: lib/dragonex_web/layouts/root.html.heex:603
 #, elixir-autogen, elixir-format
 msgid "Partidas"
 msgstr "Games"
 
-#: lib/dragonex_web/live/game_live/components.ex:898
+#: lib/dragonex_web/live/game_live/components.ex:993
 #, elixir-autogen, elixir-format
 msgid "Pausa"
 msgstr "Pause"
@@ -1734,12 +1734,12 @@ msgstr "Progression"
 msgid "Propiedades"
 msgstr "Properties"
 
-#: lib/dragonex_web/live/game_live/components.ex:1162
+#: lib/dragonex_web/live/game_live/components.ex:1286
 #, elixir-autogen, elixir-format
 msgid "Puedes empezar aunque queden huecos libres."
 msgstr "You can start even with open slots."
 
-#: lib/dragonex_web/live/game_live/components.ex:818
+#: lib/dragonex_web/live/game_live/components.ex:913
 #: lib/dragonex_web/live/hero_live/new/components.ex:422
 #: lib/dragonex_web/live/hero_live/show.ex:89
 #, elixir-autogen, elixir-format
@@ -1786,7 +1786,7 @@ msgstr "Racial traits:"
 msgid "Raza"
 msgstr "Race"
 
-#: lib/dragonex_web/live/game_live/components.ex:991
+#: lib/dragonex_web/live/game_live/components.ex:1086
 #, elixir-autogen, elixir-format
 msgid "Reanudar"
 msgstr "Resume"
@@ -1801,7 +1801,7 @@ msgstr "Resume demo"
 msgid "Refrescar modelos"
 msgstr "Refresh models"
 
-#: lib/dragonex_web/layouts/root.html.heex:635
+#: lib/dragonex_web/layouts/root.html.heex:640
 #, elixir-autogen, elixir-format
 msgid "Registro"
 msgstr "Sign up"
@@ -1811,7 +1811,7 @@ msgstr "Sign up"
 msgid "Reintentando el turno…"
 msgstr "Retrying the turn…"
 
-#: lib/dragonex_web/live/game_live/components.ex:170
+#: lib/dragonex_web/live/game_live/components.ex:195
 #, elixir-autogen, elixir-format
 msgid "Resolviendo tu acción"
 msgstr "Resolving your action"
@@ -1837,7 +1837,7 @@ msgid "Revisión"
 msgstr "Review"
 
 #: lib/dragonex_web/live/game_live/components.ex:64
-#: lib/dragonex_web/live/game_live/components.ex:241
+#: lib/dragonex_web/live/game_live/components.ex:280
 #, elixir-autogen, elixir-format
 msgid "Ronda %{round}"
 msgstr "Round %{round}"
@@ -1852,12 +1852,12 @@ msgstr "Roll across the table"
 msgid "Rápidos y ligeros"
 msgstr "Fast and light"
 
-#: lib/dragonex_web/live/game_live/components.ex:1096
+#: lib/dragonex_web/live/game_live/components.ex:1220
 #, elixir-autogen, elixir-format
 msgid "Sala de espera"
 msgstr "Waiting room"
 
-#: lib/dragonex_web/live/game_live/components.ex:928
+#: lib/dragonex_web/live/game_live/components.ex:1023
 #, elixir-autogen, elixir-format
 msgid "Salir"
 msgstr "Leave"
@@ -1867,7 +1867,7 @@ msgstr "Leave"
 msgid "Salvaciones"
 msgstr "Saving throws"
 
-#: lib/dragonex_web/live/game_live/components.ex:792
+#: lib/dragonex_web/live/game_live/components.ex:887
 #, elixir-autogen, elixir-format
 msgid "Salvaciones de muerte: %{successes} · %{failures}"
 msgstr "Death saves: %{successes} · %{failures}"
@@ -1888,7 +1888,7 @@ msgstr "Save"
 msgid "Secundaria"
 msgstr "Secondary"
 
-#: lib/dragonex_web/live/game_live/components.ex:475
+#: lib/dragonex_web/live/game_live/components.ex:570
 #, elixir-autogen, elixir-format
 msgid "Segundo aliento"
 msgstr "Second Wind"
@@ -1923,18 +1923,18 @@ msgstr "If everything looks good, save your hero!"
 msgid "Siguiente →"
 msgstr "Next →"
 
-#: lib/dragonex_web/live/game_live/components.ex:221
+#: lib/dragonex_web/live/game_live/components.ex:257
 #, elixir-autogen, elixir-format
 msgid "Silla vacía"
 msgstr "Empty seat"
 
-#: lib/dragonex_web/live/game_live/components.ex:402
+#: lib/dragonex_web/live/game_live/components.ex:497
 #, elixir-autogen, elixir-format
 msgid "Sin objetos registrados."
 msgstr "No items recorded."
 
-#: lib/dragonex_web/live/game_live/components.ex:428
-#: lib/dragonex_web/live/game_live/components.ex:556
+#: lib/dragonex_web/live/game_live/components.ex:523
+#: lib/dragonex_web/live/game_live/components.ex:651
 #, elixir-autogen, elixir-format
 msgid "Sin registrar"
 msgstr "Not recorded"
@@ -2026,7 +2026,7 @@ msgstr "Tap to select or remove. You can't exceed your class limit."
 msgid "Todavía no has empezado ninguna aventura."
 msgstr "You haven't started any adventures yet."
 
-#: lib/dragonex_web/live/game_live/components.ex:1179
+#: lib/dragonex_web/live/game_live/components.ex:1303
 #: lib/dragonex_web/live/game_live/new.ex:363
 #, elixir-autogen, elixir-format
 msgid "Tono"
@@ -2042,15 +2042,15 @@ msgstr "Background"
 msgid "Trasfondo:"
 msgstr "Background:"
 
-#: lib/dragonex/action_choice.ex:803
+#: lib/dragonex/action_choice.ex:820
 #: lib/dragonex_web/live/custom_content_live.ex:304
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:236
 #, elixir-autogen, elixir-format
 msgid "Truco"
 msgstr "Cantrip"
 
-#: lib/dragonex_web/live/game_live/components.ex:1019
-#: lib/dragonex_web/live/game_live/components.ex:1022
+#: lib/dragonex_web/live/game_live/components.ex:1114
+#: lib/dragonex_web/live/game_live/components.ex:1117
 #, elixir-autogen, elixir-format
 msgid "Tu acción"
 msgstr "Your action"
@@ -2083,7 +2083,7 @@ msgid "Turno de %{name}"
 msgstr "%{name}'s turn"
 
 #: lib/dragonex_web/live/game_live/chat.ex:87
-#: lib/dragonex_web/live/game_live/components.ex:172
+#: lib/dragonex_web/live/game_live/components.ex:197
 #, elixir-autogen, elixir-format
 msgid "Turno del DM"
 msgstr "DM's turn"
@@ -2104,14 +2104,14 @@ msgid "Tus personajes compatibles con 5e, listos para la próxima mesa."
 msgstr "Your 5e-compatible characters, ready for the next table."
 
 #: lib/dragonex_web/live/game_live/action_choice_modal.ex:255
-#: lib/dragonex_web/live/game_live/components.ex:195
-#: lib/dragonex_web/live/game_live/components.ex:270
-#: lib/dragonex_web/live/game_live/components.ex:297
+#: lib/dragonex_web/live/game_live/components.ex:231
+#: lib/dragonex_web/live/game_live/components.ex:362
+#: lib/dragonex_web/live/game_live/components.ex:392
 #, elixir-autogen, elixir-format
 msgid "TÚ"
 msgstr "YOU"
 
-#: lib/dragonex_web/live/game_live/components.ex:1115
+#: lib/dragonex_web/live/game_live/components.ex:1239
 #, elixir-autogen, elixir-format
 msgid "TÚ ✓"
 msgstr "YOU ✓"
@@ -2148,27 +2148,27 @@ msgstr "Join"
 msgid "Velocidad"
 msgstr "Speed"
 
-#: lib/dragonex_web/live/game_live/components.ex:915
+#: lib/dragonex_web/live/game_live/components.ex:1010
 #, elixir-autogen, elixir-format
 msgid "Ver la partida como el DM"
 msgstr "View the game as the DM"
 
-#: lib/dragonex_web/live/game_live/components.ex:896
+#: lib/dragonex_web/live/game_live/components.ex:991
 #, elixir-autogen, elixir-format
 msgid "Vista del DM"
 msgstr "DM view"
 
-#: lib/dragonex_web/live/game_live/components.ex:995
+#: lib/dragonex_web/live/game_live/components.ex:1090
 #, elixir-autogen, elixir-format
 msgid "Volver a mi personaje"
 msgstr "Back to my character"
 
-#: lib/dragonex_web/live/game_live/components.ex:928
+#: lib/dragonex_web/live/game_live/components.ex:1023
 #, elixir-autogen, elixir-format
 msgid "Volver a tus partidas"
 msgstr "Back to your games"
 
-#: lib/dragonex_web/live/game_live/components.ex:984
+#: lib/dragonex_web/live/game_live/components.ex:1079
 #, elixir-autogen, elixir-format
 msgid "Volver al último turno ↓"
 msgstr "Jump to latest turn ↓"
@@ -2178,14 +2178,14 @@ msgstr "Jump to latest turn ↓"
 msgid "Vuelve a la mesa, aventurero."
 msgstr "Return to the table, adventurer."
 
-#: lib/dragonex/action_choice.ex:849
-#: lib/dragonex_web/live/game_live/components.ex:338
+#: lib/dragonex/action_choice.ex:866
+#: lib/dragonex_web/live/game_live/components.ex:433
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:269
 #, elixir-autogen, elixir-format
 msgid "Vuelve a tu forma original para lanzar conjuros."
 msgstr "Return to your original form to cast spells."
 
-#: lib/dragonex_web/live/game_live/show.ex:559
+#: lib/dragonex_web/live/game_live/show.ex:560
 #, elixir-autogen, elixir-format
 msgid "Vuelve a tu personaje para declarar una acción."
 msgstr "Return to your character to declare an action."
@@ -2222,8 +2222,8 @@ msgstr "You already have content with that name."
 msgid "a distancia"
 msgstr "ranged"
 
-#: lib/dragonex_web/live/game_live/components.ex:196
-#: lib/dragonex_web/live/game_live/components.ex:266
+#: lib/dragonex_web/live/game_live/components.ex:232
+#: lib/dragonex_web/live/game_live/components.ex:363
 #, elixir-autogen, elixir-format
 msgid "actuando"
 msgstr "acting"
@@ -2248,8 +2248,8 @@ msgstr "attack_ability is required"
 msgid "cargando modelos…"
 msgstr "loading models…"
 
-#: lib/dragonex_web/live/game_live/components.ex:134
-#: lib/dragonex_web/live/game_live/components.ex:270
+#: lib/dragonex_web/live/game_live/components.ex:159
+#: lib/dragonex_web/live/game_live/components.ex:365
 #, elixir-autogen, elixir-format
 msgid "caído"
 msgstr "down"
@@ -2269,7 +2269,7 @@ msgstr "classes must be a list of classes"
 msgid "classes es obligatorio"
 msgstr "classes is required"
 
-#: lib/dragonex_web/live/game_live/components.ex:966
+#: lib/dragonex_web/live/game_live/components.ex:1061
 #: lib/dragonex_web/live/game_live/index.ex:183
 #, elixir-autogen, elixir-format
 msgid "combate"
@@ -2386,7 +2386,7 @@ msgstr "level is required"
 msgid "name_es es obligatorio"
 msgstr "name_es is required"
 
-#: lib/dragonex_web/live/game_live/components.ex:830
+#: lib/dragonex_web/live/game_live/components.ex:925
 #: lib/dragonex_web/live/hero_live/level_up.ex:247
 #: lib/dragonex_web/live/hero_live/show.ex:244
 #, elixir-autogen, elixir-format
@@ -2508,7 +2508,7 @@ msgstr "Welcome back, %{name}!"
 msgid "¡Crítico!"
 msgstr "Critical hit!"
 
-#: lib/dragonex_web/live/game_live/components.ex:1161
+#: lib/dragonex_web/live/game_live/components.ex:1285
 #, elixir-autogen, elixir-format
 msgid "¡Empezar partida!"
 msgstr "Start game!"
@@ -2528,7 +2528,7 @@ msgstr "Can level up to %{level}!"
 msgid "¡Revive!"
 msgstr "Revived!"
 
-#: lib/dragonex_web/live/game_live/components.ex:167
+#: lib/dragonex_web/live/game_live/components.ex:192
 #, elixir-autogen, elixir-format
 msgid "¡Tu turno!"
 msgstr "Your turn!"
@@ -2548,7 +2548,7 @@ msgstr "Delete %{name}? This can't be undone."
 msgid "¿Borrar «%{title}»? No se puede deshacer."
 msgstr "Delete “%{title}”? This can't be undone."
 
-#: lib/dragonex_web/live/game_live/components.ex:1256
+#: lib/dragonex_web/live/game_live/components.ex:1391
 #, elixir-autogen, elixir-format
 msgid "¿Qué haces?"
 msgstr "What do you do?"
@@ -2563,12 +2563,12 @@ msgstr "Already have an account?"
 msgid "Éxito"
 msgstr "Success"
 
-#: lib/dragonex_web/live/game_live/components.ex:1165
+#: lib/dragonex_web/live/game_live/components.ex:1289
 #, elixir-autogen, elixir-format
 msgid "Únete"
 msgstr "Join"
 
-#: lib/dragonex_web/live/game_live/components.ex:1005
+#: lib/dragonex_web/live/game_live/components.ex:1100
 #, elixir-autogen, elixir-format
 msgid "— se resolverá en tu turno"
 msgstr "— will resolve on your turn"
@@ -2601,7 +2601,7 @@ msgstr "← my heroes"
 
 #: lib/dragonex_web/live/account_live.ex:269
 #: lib/dragonex_web/live/custom_content_live.ex:363
-#: lib/dragonex_web/live/game_live/components.ex:1183
+#: lib/dragonex_web/live/game_live/components.ex:1307
 #: lib/dragonex_web/live/hero_live/index.ex:58
 #, elixir-autogen, elixir-format
 msgid "← partidas"
@@ -2612,7 +2612,7 @@ msgstr "← games"
 msgid "← volver"
 msgstr "← back"
 
-#: lib/dragonex_web/live/game_live/components.ex:957
+#: lib/dragonex_web/live/game_live/components.ex:1052
 #, elixir-autogen, elixir-format
 msgid "↑ cargar turnos anteriores"
 msgstr "↑ load earlier turns"
@@ -2699,32 +2699,32 @@ msgstr "Limit reached: %{count} cantrips for %{class}."
 msgid "No se pudo confirmar un perfil compatible. Elige otro modelo; tu partida conserva su IA actual."
 msgstr "Could not confirm a compatible profile. Choose another model; your game keeps its current AI."
 
-#: lib/dragonex_web/live/game_live/components.ex:141
+#: lib/dragonex_web/live/game_live/components.ex:166
 #, elixir-autogen, elixir-format
 msgid "%{pause} · la reanuda quien creó la partida"
 msgstr "%{pause} · resumed by the game's creator"
 
-#: lib/dragonex_web/live/game_live/components.ex:147
+#: lib/dragonex_web/live/game_live/components.ex:172
 #, elixir-autogen, elixir-format
 msgid "En pausa · tu turno"
 msgstr "Paused · your turn"
 
-#: lib/dragonex_web/live/game_live/components.ex:152
+#: lib/dragonex_web/live/game_live/components.ex:177
 #, elixir-autogen, elixir-format
 msgid "En pausa · turno de %{actor}"
 msgstr "Paused · %{actor}'s turn"
 
-#: lib/dragonex_web/live/game_live/components.ex:990
+#: lib/dragonex_web/live/game_live/components.ex:1085
 #, elixir-autogen, elixir-format
 msgid "La partida está en pausa."
 msgstr "The game is paused."
 
-#: lib/dragonex_web/live/game_live/components.ex:1261
+#: lib/dragonex_web/live/game_live/components.ex:1396
 #, elixir-autogen, elixir-format
 msgid "Declara tu intención (turno del DM)…"
 msgstr "Declare your intent (the DM's turn)…"
 
-#: lib/dragonex_web/live/game_live/components.ex:151
+#: lib/dragonex_web/live/game_live/components.ex:176
 #, elixir-autogen, elixir-format
 msgid "En pausa · turno del DM"
 msgstr "Paused · the DM's turn"
@@ -2734,69 +2734,69 @@ msgstr "Paused · the DM's turn"
 msgid "%{name} queda a %{hp}/%{max} PG"
 msgstr "%{name} left at %{hp}/%{max} HP"
 
-#: lib/dragonex_web/live/game_live/components.ex:761
+#: lib/dragonex_web/live/game_live/components.ex:856
 #, elixir-autogen, elixir-format
 msgid ": disponible"
 msgstr ": available"
 
-#: lib/dragonex_web/live/game_live/components.ex:761
+#: lib/dragonex_web/live/game_live/components.ex:856
 #, elixir-autogen, elixir-format
 msgid ": gastada"
 msgstr ": spent"
 
-#: lib/dragonex_web/live/game_live/components.ex:676
-#: lib/dragonex_web/live/game_live/components.ex:750
+#: lib/dragonex_web/live/game_live/components.ex:771
+#: lib/dragonex_web/live/game_live/components.ex:845
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:313
 #, elixir-autogen, elixir-format
 msgid "Acción"
 msgstr "Action"
 
-#: lib/dragonex_web/live/game_live/components.ex:751
+#: lib/dragonex_web/live/game_live/components.ex:846
 #, elixir-autogen, elixir-format
 msgid "Adicional"
 msgstr "Bonus"
 
-#: lib/dragonex_web/live/game_live/components.ex:752
+#: lib/dragonex_web/live/game_live/components.ex:847
 #, elixir-autogen, elixir-format
 msgid "Reacción"
 msgstr "Reaction"
 
-#: lib/dragonex_web/live/game_live/components.ex:660
+#: lib/dragonex_web/live/game_live/components.ex:755
 #, elixir-autogen, elixir-format
 msgid "%{d} d %{h} h"
 msgstr "%{d} d %{h} h"
 
-#: lib/dragonex_web/live/game_live/components.ex:656
+#: lib/dragonex_web/live/game_live/components.ex:751
 #, elixir-autogen, elixir-format
 msgid "%{h} h %{m} min"
 msgstr "%{h} h %{m} min"
 
-#: lib/dragonex_web/live/game_live/components.ex:653
+#: lib/dragonex_web/live/game_live/components.ex:748
 #, elixir-autogen, elixir-format
 msgid "%{m} min"
 msgstr "%{m} min"
 
-#: lib/dragonex_web/live/game_live/components.ex:650
+#: lib/dragonex_web/live/game_live/components.ex:745
 #, elixir-autogen, elixir-format
 msgid "%{s} s"
 msgstr "%{s} s"
 
-#: lib/dragonex_web/live/game_live/components.ex:627
+#: lib/dragonex_web/live/game_live/components.ex:722
 #, elixir-autogen, elixir-format
 msgid "En escena"
 msgstr "In the scene"
 
-#: lib/dragonex_web/live/game_live/components.ex:622
+#: lib/dragonex_web/live/game_live/components.ex:717
 #, elixir-autogen, elixir-format
 msgid "Tiempo transcurrido en la partida"
 msgstr "Time elapsed in the game"
 
-#: lib/dragonex_web/live/game_live/components.ex:1113
+#: lib/dragonex_web/live/game_live/components.ex:1237
 #, elixir-autogen, elixir-format
 msgid "DM"
 msgstr "DM"
 
-#: lib/dragonex_web/live/game_live/components.ex:1190
+#: lib/dragonex_web/live/game_live/components.ex:1314
 #, elixir-autogen, elixir-format
 msgid "Narrador (IA)"
 msgstr "Narrator (AI)"
@@ -2937,7 +2937,7 @@ msgstr "Without keys, your tables use the house model. With a key of your own yo
 msgid "Tu %{provider} (…%{hint})"
 msgstr "Your %{provider} (…%{hint})"
 
-#: lib/dragonex_web/layouts/root.html.heex:609
+#: lib/dragonex_web/layouts/root.html.heex:614
 #: lib/dragonex_web/live/account_live.ex:273
 #: lib/dragonex_web/live/game_live/settings.ex:433
 #, elixir-autogen, elixir-format
@@ -3077,12 +3077,12 @@ msgstr "Sign in with Google"
 msgid "Usa Google para entrar en tu cuenta."
 msgstr "Use Google to sign in to your account."
 
-#: lib/dragonex_web/live/game_live/components.ex:366
+#: lib/dragonex_web/live/game_live/components.ex:461
 #, elixir-autogen, elixir-format
 msgid "Nivel máximo"
 msgstr "Maximum level"
 
-#: lib/dragonex_web/live/game_live/components.ex:384
+#: lib/dragonex_web/live/game_live/components.ex:479
 #, elixir-autogen, elixir-format
 msgid "Subir a nivel %{level}"
 msgstr "Level up to %{level}"
@@ -3097,22 +3097,22 @@ msgstr "← back to the game"
 msgid "Tu héroe subió de nivel, pero no se pudo actualizar esta partida."
 msgstr "Your hero leveled up, but this game could not be updated."
 
-#: lib/dragonex_web/live/game_live/components.ex:499
+#: lib/dragonex_web/live/game_live/components.ex:594
 #, elixir-autogen, elixir-format
 msgid "Aliento de dragón"
 msgstr "Breath Weapon"
 
-#: lib/dragonex_web/live/game_live/components.ex:215
+#: lib/dragonex_web/live/game_live/components.ex:251
 #, elixir-autogen, elixir-format
 msgid "Ficha completa"
 msgstr "Full sheet"
 
-#: lib/dragonex_web/live/game_live/components.ex:520
+#: lib/dragonex_web/live/game_live/components.ex:615
 #, elixir-autogen, elixir-format
 msgid "Furia activa"
 msgstr "Rage active"
 
-#: lib/dragonex_web/live/game_live/components.ex:477
+#: lib/dragonex_web/live/game_live/components.ex:572
 #, elixir-autogen, elixir-format
 msgid "Indomable"
 msgstr "Indomitable"
@@ -3182,7 +3182,7 @@ msgstr "Concentration"
 msgid "Conviertes puntos de hechicería en casillas de conjuro o una casilla en puntos."
 msgstr "Turn sorcery points into spell slots or convert a spell slot into points."
 
-#: lib/dragonex/action_choice.ex:1049
+#: lib/dragonex/action_choice.ex:1061
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:69
 #, elixir-autogen, elixir-format
 msgid "Cuerpo a cuerpo"
@@ -3193,7 +3193,7 @@ msgstr "Melee"
 msgid "Descanso corto o largo"
 msgstr "Short or long rest"
 
-#: lib/dragonex_web/live/game_live/components.ex:726
+#: lib/dragonex_web/live/game_live/components.ex:821
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:320
 #, elixir-autogen, elixir-format
 msgid "Descanso largo"
@@ -3244,13 +3244,13 @@ msgstr "I cast %{spell}"
 msgid "Lanzo %{spell} sobre"
 msgstr "I cast %{spell} at"
 
-#: lib/dragonex/action_choice.ex:834
+#: lib/dragonex/action_choice.ex:851
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:231
 #, elixir-autogen, elixir-format
 msgid "N%{n}"
 msgstr "L%{n}"
 
-#: lib/dragonex/action_choice.ex:852
+#: lib/dragonex/action_choice.ex:869
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:272
 #, elixir-autogen, elixir-format
 msgid "No puedes lanzar conjuros en Furia."
@@ -3286,7 +3286,7 @@ msgstr "Reroll a failed saving throw and use the new result."
 msgid "Si el daño te deja a 0 PG sin matarte, te quedas con 1 PG."
 msgstr "If damage would drop you to 0 HP without killing you, you drop to 1 HP instead."
 
-#: lib/dragonex/action_choice.ex:858
+#: lib/dragonex/action_choice.ex:875
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:276
 #, elixir-autogen, elixir-format
 msgid "Sin casillas disponibles"
@@ -3297,13 +3297,13 @@ msgstr "No spell slots available"
 msgid "Sumas +%{bonus} al daño cuerpo a cuerpo y resistes el daño físico. Pierdes la concentración."
 msgstr "You gain +%{bonus} to melee damage and resist physical damage. You lose concentration."
 
-#: lib/dragonex/action_choice.ex:1051
+#: lib/dragonex/action_choice.ex:1063
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:71
 #, elixir-autogen, elixir-format
 msgid "Sutil"
 msgstr "Finesse"
 
-#: lib/dragonex/action_choice.ex:834
+#: lib/dragonex/action_choice.ex:851
 #: lib/dragonex_web/live/game_live/sheet_chip.ex:231
 #, elixir-autogen, elixir-format
 msgid "T"
@@ -3341,19 +3341,19 @@ msgid_plural "%{count} asaltos"
 msgstr[0] "%{count} round"
 msgstr[1] "%{count} rounds"
 
-#: lib/dragonex_web/live/game_live/components.ex:620
+#: lib/dragonex_web/live/game_live/components.ex:715
 #, elixir-autogen, elixir-format
 msgid "%{count} pista"
 msgid_plural "%{count} pistas"
 msgstr[0] "%{count} clue"
 msgstr[1] "%{count} clues"
 
-#: lib/dragonex_web/live/game_live/components.ex:717
+#: lib/dragonex_web/live/game_live/components.ex:812
 #, elixir-autogen, elixir-format
 msgid "1 hora"
 msgstr "1 hour"
 
-#: lib/dragonex_web/live/game_live/components.ex:728
+#: lib/dragonex_web/live/game_live/components.ex:823
 #, elixir-autogen, elixir-format
 msgid "8 horas"
 msgstr "8 hours"
@@ -3363,12 +3363,12 @@ msgstr "8 hours"
 msgid "Absorben daño antes que tus PG normales y no se acumulan entre sí."
 msgstr "They absorb damage before your regular HP and do not stack."
 
-#: lib/dragonex_web/live/game_live/components.ex:666
+#: lib/dragonex_web/live/game_live/components.ex:761
 #, elixir-autogen, elixir-format
 msgid "Acciones rápidas"
 msgstr "Quick actions"
 
-#: lib/dragonex_web/live/game_live/components.ex:698
+#: lib/dragonex_web/live/game_live/components.ex:793
 #, elixir-autogen, elixir-format
 msgid "Acción · Medicina CD 10"
 msgstr "Action · DC 10 Medicine"
@@ -3403,7 +3403,7 @@ msgstr "You attack with disadvantage. Attacks against you have advantage in mele
 msgid "Atacas con ventaja y te atacan con desventaja."
 msgstr "You attack with advantage. Attacks against you have disadvantage."
 
-#: lib/dragonex_web/live/game_live/components.ex:133
+#: lib/dragonex_web/live/game_live/components.ex:158
 #, elixir-autogen, elixir-format
 msgid "Añadir %{name} al borrador"
 msgstr "Add %{name} to the draft"
@@ -3413,7 +3413,7 @@ msgstr "Add %{name} to the draft"
 msgid "Castigo divino"
 msgstr "Divine Smite"
 
-#: lib/dragonex_web/live/game_live/components.ex:715
+#: lib/dragonex_web/live/game_live/components.ex:810
 #, elixir-autogen, elixir-format
 msgid "Descanso corto"
 msgstr "Short rest"
@@ -3428,13 +3428,13 @@ msgstr "Disadvantage on attack rolls and ability checks."
 msgid "Desventaja en ataques y salvaciones de DES. Te atacan con ventaja."
 msgstr "Disadvantage on attacks and DEX saves. Attacks against you have advantage."
 
-#: lib/dragonex_web/live/game_live/components.ex:617
-#: lib/dragonex_web/live/game_live/components.ex:624
+#: lib/dragonex_web/live/game_live/components.ex:712
+#: lib/dragonex_web/live/game_live/components.ex:719
 #, elixir-autogen, elixir-format
 msgid "Diario de aventura"
 msgstr "Adventure journal"
 
-#: lib/dragonex_web/live/game_live/components.ex:638
+#: lib/dragonex_web/live/game_live/components.ex:733
 #, elixir-autogen, elixir-format
 msgid "Diario de pistas"
 msgstr "Clue journal"
@@ -3469,32 +3469,32 @@ msgstr "The glow gives attacks against you advantage."
 msgid "Esquiva asombrosa"
 msgstr "Uncanny Dodge"
 
-#: lib/dragonex_web/live/game_live/components.ex:674
+#: lib/dragonex_web/live/game_live/components.ex:769
 #, elixir-autogen, elixir-format
 msgid "Esquivar"
 msgstr "Dodge"
 
-#: lib/dragonex_web/live/game_live/components.ex:678
+#: lib/dragonex_web/live/game_live/components.ex:773
 #, elixir-autogen, elixir-format
 msgid "Esquivo los ataques"
 msgstr "I take the Dodge action"
 
-#: lib/dragonex_web/live/game_live/components.ex:696
+#: lib/dragonex_web/live/game_live/components.ex:791
 #, elixir-autogen, elixir-format
 msgid "Estabilizar a %{name}"
 msgstr "Stabilize %{name}"
 
-#: lib/dragonex_web/live/game_live/components.ex:635
+#: lib/dragonex_web/live/game_live/components.ex:730
 #, elixir-autogen, elixir-format
 msgid "Fuera de escena"
 msgstr "Off scene"
 
-#: lib/dragonex_web/live/game_live/components.ex:723
+#: lib/dragonex_web/live/game_live/components.ex:818
 #, elixir-autogen, elixir-format
 msgid "Hacemos un descanso corto"
 msgstr "We take a short rest"
 
-#: lib/dragonex_web/live/game_live/components.ex:734
+#: lib/dragonex_web/live/game_live/components.ex:829
 #, elixir-autogen, elixir-format
 msgid "Hacemos un descanso largo"
 msgstr "We take a long rest"
@@ -3504,7 +3504,7 @@ msgstr "We take a long rest"
 msgid "Hasta tu próximo turno te atacan con desventaja y tienes ventaja en salvaciones de DES."
 msgstr "Until your next turn, attacks against you have disadvantage and you have advantage on DEX saves."
 
-#: lib/dragonex_web/live/game_live/components.ex:704
+#: lib/dragonex_web/live/game_live/components.ex:799
 #, elixir-autogen, elixir-format
 msgid "Intento estabilizar a %{name}"
 msgstr "I try to stabilize %{name}"
@@ -3569,7 +3569,7 @@ msgstr "You lose your first turn and cannot react until the next round."
 msgid "Puedes atacar con el arma espiritual como acción adicional."
 msgstr "You can attack with the spiritual weapon as a bonus action."
 
-#: lib/dragonex_web/live/game_live/components.ex:719
+#: lib/dragonex_web/live/game_live/components.ex:814
 #, elixir-autogen, elixir-format
 msgid "Puedes gastar dados de golpe para curarte y recuperas habilidades de descanso corto."
 msgstr "You can spend Hit Dice to heal and regain abilities that recharge on a short rest."
@@ -3579,7 +3579,7 @@ msgstr "You can spend Hit Dice to heal and regain abilities that recharge on a s
 msgid "Quien mantiene la marca inflige 1d6 de daño adicional al impactar con un arma al objetivo marcado."
 msgstr "The caster deals an extra 1d6 damage when they hit the marked target with a weapon."
 
-#: lib/dragonex_web/live/game_live/components.ex:730
+#: lib/dragonex_web/live/game_live/components.ex:825
 #, elixir-autogen, elixir-format
 msgid "Recuperas todos los PG y casillas de conjuro y la mitad de tus dados de golpe, al menos uno."
 msgstr "Regain all HP and spell slots, plus half your Hit Dice, with a minimum of one."
@@ -3589,7 +3589,7 @@ msgstr "Regain all HP and spell slots, plus half your Hit Dice, with a minimum o
 msgid "Resistes daño físico e infliges más daño cuerpo a cuerpo. No puedes lanzar conjuros."
 msgstr "You resist physical damage and deal extra melee damage. You cannot cast spells."
 
-#: lib/dragonex_web/live/game_live/components.ex:700
+#: lib/dragonex_web/live/game_live/components.ex:795
 #, elixir-autogen, elixir-format
 msgid "Si tienes éxito, el aliado deja de tirar salvaciones de muerte y sigue a 0 PG."
 msgstr "On a success, the ally stops making death saves and remains at 0 HP."
@@ -3664,12 +3664,12 @@ msgstr "Change the password for your account. It must be at least 8 characters."
 msgid "Cambiar contraseña"
 msgstr "Change password"
 
-#: lib/dragonex_web/layouts/root.html.heex:628
+#: lib/dragonex_web/layouts/root.html.heex:633
 #, elixir-autogen, elixir-format
 msgid "Cerrar sesión"
 msgstr "Log out"
 
-#: lib/dragonex_web/layouts/root.html.heex:621
+#: lib/dragonex_web/layouts/root.html.heex:626
 #: lib/dragonex_web/live/account_live.ex:291
 #, elixir-autogen, elixir-format
 msgid "Claves API"
@@ -3715,7 +3715,7 @@ msgstr "Save name"
 msgid "La contraseña actual no es correcta."
 msgstr "Your current password is incorrect."
 
-#: lib/dragonex_web/layouts/root.html.heex:617
+#: lib/dragonex_web/layouts/root.html.heex:622
 #: lib/dragonex_web/live/account_live.ex:287
 #: lib/dragonex_web/live/account_live.ex:297
 #, elixir-autogen, elixir-format
@@ -3859,7 +3859,7 @@ msgstr "Roll automatically"
 msgid "Tu tirada"
 msgstr "Your roll"
 
-#: lib/dragonex/action_choice.ex:809
+#: lib/dragonex/action_choice.ex:826
 #, elixir-autogen, elixir-format
 msgid "Ataque %{bonus}"
 msgstr "Attack %{bonus}"
@@ -3875,17 +3875,17 @@ msgstr "Spell slot"
 msgid "Enviar tal cual"
 msgstr "Send as written"
 
-#: lib/dragonex/action_choice.ex:1208
+#: lib/dragonex/action_choice.ex:1217
 #, elixir-autogen, elixir-format
 msgid "HP %{hp}/%{max_hp} · CA %{ac}"
 msgstr "HP %{hp}/%{max_hp} · AC %{ac}"
 
-#: lib/dragonex/action_choice.ex:800
+#: lib/dragonex/action_choice.ex:817
 #, elixir-autogen, elixir-format
 msgid "Nv %{level}"
 msgstr "Lv %{level}"
 
-#: lib/dragonex/action_choice.ex:798
+#: lib/dragonex/action_choice.ex:815
 #, elixir-autogen, elixir-format
 msgid "Nv %{level} (%{rem})"
 msgstr "Lv %{level} (%{rem})"
@@ -3900,12 +3900,12 @@ msgstr "Target"
 msgid "Opciones"
 msgstr "Options"
 
-#: lib/dragonex/action_choice.ex:788
+#: lib/dragonex/action_choice.ex:805
 #, elixir-autogen, elixir-format
 msgid "Romperá concentración en %{spell}"
 msgstr "Breaks concentration on %{spell}"
 
-#: lib/dragonex/action_choice.ex:814
+#: lib/dragonex/action_choice.ex:831
 #, elixir-autogen, elixir-format
 msgid "Salv. %{ability} CD %{dc}"
 msgstr "%{ability} save DC %{dc}"
@@ -3915,12 +3915,12 @@ msgstr "%{ability} save DC %{dc}"
 msgid "Se encolará para tu turno"
 msgstr "Queued for your turn"
 
-#: lib/dragonex/action_choice.ex:1033
+#: lib/dragonex/action_choice.ex:1045
 #, elixir-autogen, elixir-format
 msgid "Sin %{ammo}"
 msgstr "Out of %{ammo}"
 
-#: lib/dragonex/action_choice.ex:855
+#: lib/dragonex/action_choice.ex:872
 #, elixir-autogen, elixir-format
 msgid "Solo puede lanzarse en combate."
 msgstr "Can only be cast in combat."
@@ -3969,3 +3969,48 @@ msgstr "Who do you target?"
 #, elixir-autogen, elixir-format
 msgid "¿Sobre quién?"
 msgstr "Who do you target?"
+
+#: lib/dragonex_web/live/game_live/components.ex:285
+#, elixir-autogen, elixir-format
+msgid "%{count} aliado"
+msgid_plural "%{count} aliados"
+msgstr[0] "%{count} ally"
+msgstr[1] "%{count} allies"
+
+#: lib/dragonex_web/live/game_live/components.ex:289
+#, elixir-autogen, elixir-format
+msgid "%{count} enemigo"
+msgid_plural "%{count} enemigos"
+msgstr[0] "%{count} enemy"
+msgstr[1] "%{count} enemies"
+
+#: lib/dragonex_web/live/game_live/components.ex:1147
+#: lib/dragonex_web/live/game_live/components.ex:1170
+#, elixir-autogen, elixir-format
+msgid "Enemigos"
+msgstr "Enemies"
+
+#: lib/dragonex_web/live/game_live/components.ex:119
+#, elixir-autogen, elixir-format
+msgid "Iniciativa %{n}"
+msgstr "Initiative %{n}"
+
+#: lib/dragonex_web/live/game_live/components.ex:282
+#, elixir-autogen, elixir-format
+msgid "Resumen del combate"
+msgstr "Combat summary"
+
+#: lib/dragonex_web/live/game_live/components.ex:123
+#, elixir-autogen, elixir-format
+msgid "Turno %{n}"
+msgstr "Turn %{n}"
+
+#: lib/dragonex_web/live/game_live/components.ex:364
+#, elixir-autogen, elixir-format
+msgid "Ya actuó esta ronda"
+msgstr "Already acted this round"
+
+#: lib/dragonex_web/live/game_live/components.ex:364
+#, elixir-autogen, elixir-format
+msgid "ya actuó"
+msgstr "acted"

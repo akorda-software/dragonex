@@ -33,6 +33,7 @@ defmodule Dragonex.Codec do
       "absent_characters" => Map.get(w, :absent_characters, %{}),
       "conversation" => Map.get(w, :conversation),
       "initiative_order" => w.initiative_order,
+      "initiative_scores" => Map.get(w, :initiative_scores, %{}),
       "log" => Enum.map(w.log, fn {actor, entry} -> [actor, entry] end),
       "spell_slots" => w.spell_slots,
       "facts" => w.facts,
@@ -74,6 +75,7 @@ defmodule Dragonex.Codec do
         if(is_map(m["absent_characters"]), do: m["absent_characters"], else: %{}),
       conversation: Dragonex.Conversation.decode(m["conversation"]),
       initiative_order: m["initiative_order"] || [],
+      initiative_scores: decode_initiative_scores(m["initiative_scores"]),
       log: Enum.map(m["log"] || [], fn [actor, entry] -> {actor, entry} end),
       spell_slots: decode_spell_slots(m["spell_slots"]),
       facts: m["facts"] || [],
@@ -92,6 +94,12 @@ defmodule Dragonex.Codec do
     w = if Map.has_key?(m, "effect_expiries"), do: w, else: Dragonex.WorldClock.seed_legacy(w)
     Dragonex.WorldClock.seed_stable_recovery(w)
   end
+
+  defp decode_initiative_scores(map) when is_map(map) do
+    for {k, v} <- map, is_binary(k) and is_integer(v), into: %{}, do: {k, v}
+  end
+
+  defp decode_initiative_scores(_), do: %{}
 
   defp decode_wait_resolution(
          %{

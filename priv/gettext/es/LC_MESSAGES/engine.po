@@ -51,7 +51,7 @@ msgstr ""
 msgid "los objetivos de %{spell} han cambiado; vuelve a resolver el hechizo"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4056
+#: lib/dragonex/actions.ex:4057
 #: lib/dragonex/actions/lay_on_hands_purify.ex:62
 #: lib/dragonex/actions/lesser_restoration.ex:80
 #: lib/dragonex/tools.ex:270
@@ -69,92 +69,92 @@ msgstr ""
 msgid "no tiene ninguna condición que %{spell} pueda eliminar"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6472
+#: lib/dragonex/actions.ex:6473
 #, elixir-autogen, elixir-format
 msgid " %{aura} aura"
 msgstr ""
 
-#: lib/dragonex/world.ex:967
+#: lib/dragonex/world.ex:970
 #, elixir-autogen, elixir-format
 msgid " %{bonus} aura"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3985
-#: lib/dragonex/actions.ex:4006
+#: lib/dragonex/actions.ex:3986
+#: lib/dragonex/actions.ex:4007
 #, elixir-autogen, elixir-format
 msgid " %{caster} concentra en %{spell}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5663
+#: lib/dragonex/actions.ex:5664
 #, elixir-autogen, elixir-format
 msgid " (%{aura} aura)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5606
+#: lib/dragonex/actions.ex:5607
 #, elixir-autogen, elixir-format
 msgid " (%{count} dardos de fuerza)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6342
+#: lib/dragonex/actions.ex:6343
 #, elixir-autogen, elixir-format
 msgid " (+%{amount} smite %{dice}d8 radiante, adicional)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5668
+#: lib/dragonex/actions.ex:5669
 #, elixir-autogen, elixir-format
 msgid " (+%{bardic} inspiración)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5610
+#: lib/dragonex/actions.ex:5611
 #, elixir-autogen, elixir-format
 msgid " (3 dardos de fuerza)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4208
-#: lib/dragonex/actions.ex:5423
+#: lib/dragonex/actions.ex:4209
+#: lib/dragonex/actions.ex:5424
 #, elixir-autogen, elixir-format
 msgid " (Astucia gnoma: ventaja)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5174
+#: lib/dragonex/actions.ex:5175
 #, elixir-autogen, elixir-format
 msgid " (Metamagia: Empowered)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4096
-#: lib/dragonex/actions.ex:5280
+#: lib/dragonex/actions.ex:4097
+#: lib/dragonex/actions.ex:5281
 #, elixir-autogen, elixir-format
 msgid " (Metamagia: Heightened)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3877
-#: lib/dragonex/actions.ex:3979
-#: lib/dragonex/actions.ex:4000
+#: lib/dragonex/actions.ex:3878
+#: lib/dragonex/actions.ex:3980
+#: lib/dragonex/actions.ex:4001
 #, elixir-autogen, elixir-format
 msgid " (Metamagia: Twinned)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5426
+#: lib/dragonex/actions.ex:5427
 #, elixir-autogen, elixir-format
 msgid " (Resistencia enana: ventaja)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6348
+#: lib/dragonex/actions.ex:6349
 #, elixir-autogen, elixir-format
 msgid " (ataque: incluye %{bardic} inspiración)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6800
+#: lib/dragonex/actions.ex:6801
 #, elixir-autogen, elixir-format
 msgid " (desventaja)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6205
+#: lib/dragonex/actions.ex:6206
 #, elixir-autogen, elixir-format
 msgid " (incluye %{items})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4650
+#: lib/dragonex/actions.ex:4651
 #, elixir-autogen, elixir-format
 msgid " (la mitad)"
 msgstr ""
@@ -164,137 +164,137 @@ msgstr ""
 msgid " (nivel %{level})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6799
+#: lib/dragonex/actions.ex:6800
 #, elixir-autogen, elixir-format
 msgid " (ventaja)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3207
-#: lib/dragonex/actions.ex:4203
-#: lib/dragonex/actions.ex:5410
+#: lib/dragonex/actions.ex:3208
+#: lib/dragonex/actions.ex:4204
+#: lib/dragonex/actions.ex:5411
 #, elixir-autogen, elixir-format
 msgid " +%{bardic} inspiración"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3414
+#: lib/dragonex/actions.ex:3415
 #, elixir-autogen, elixir-format
 msgid " Casillas de pacto recuperadas."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4358
+#: lib/dragonex/actions.ex:4359
 #, elixir-autogen, elixir-format
 msgid " El arma espiritual lo acompañará durante 1 minuto."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2879
+#: lib/dragonex/actions.ex:2880
 #, elixir-autogen, elixir-format
 msgid " El exceso se disipa en la Fuente."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5235
+#: lib/dragonex/actions.ex:5236
 #, elixir-autogen, elixir-format
 msgid " sobre "
 msgstr ""
 
-#: lib/dragonex/actions.ex:2996
+#: lib/dragonex/actions.ex:2997
 #, elixir-autogen, elixir-format
 msgid " sobre %{target}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4494
+#: lib/dragonex/actions.ex:4495
 #, elixir-autogen, elixir-format
 msgid "%{actor} %{verb} a %{target} con su arma espiritual (d20 %{d20}%{bless}: %{total} vs CA %{ac}) por %{amount} de %{damage}%{mode}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2106
+#: lib/dragonex/actions.ex:2107
 #, elixir-autogen, elixir-format
 msgid "%{actor} adopta la forma de un %{beast} (usos de forma salvaje restantes: %{remaining})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2999
+#: lib/dragonex/actions.ex:3000
 #, elixir-autogen, elixir-format
 msgid "%{actor} arma Metamagia: %{option} (%{points}, quedan %{remaining})%{target_note}. El próximo hechizo que califique la aplicará."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2661
+#: lib/dragonex/actions.ex:2662
 #, elixir-autogen, elixir-format
 msgid "%{actor} aún no tiene Expertise (llega a nivel 3)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2883
+#: lib/dragonex/actions.ex:2884
 #, elixir-autogen, elixir-format
 msgid "%{actor} drena una casilla de nivel %{level} y recupera %{count} punto de hechicería (%{points}/%{max} máx).%{note}"
 msgid_plural "%{actor} drena una casilla de nivel %{level} y recupera %{count} puntos de hechicería (%{points}/%{max} máx).%{note}"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/dragonex/actions.ex:2274
+#: lib/dragonex/actions.ex:2275
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede atacar"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2651
+#: lib/dragonex/actions.ex:2652
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede elegir Expertise"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2476
+#: lib/dragonex/actions.ex:2477
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede esconderse"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3666
+#: lib/dragonex/actions.ex:3667
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede hacer chequeos"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2400
+#: lib/dragonex/actions.ex:2401
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede marcar presa"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2603
+#: lib/dragonex/actions.ex:2604
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede prepararse para esquivar"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2056
+#: lib/dragonex/actions.ex:2057
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede transformarse"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2782
-#: lib/dragonex/actions.ex:2847
+#: lib/dragonex/actions.ex:2783
+#: lib/dragonex/actions.ex:2848
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede usar Fuente de magia"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2933
+#: lib/dragonex/actions.ex:2934
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede usar Metamagia"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3074
+#: lib/dragonex/actions.ex:3075
 #, elixir-autogen, elixir-format
 msgid "%{actor} está caído (0 pg) y no puede usar su aliento"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3275
+#: lib/dragonex/actions.ex:3276
 #, elixir-autogen, elixir-format
 msgid "%{actor} exhala aliento de dragón (fuego, usos restantes: 0): %{target} %{verdict} — %{amount} de %{damage}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3123
+#: lib/dragonex/actions.ex:3124
 #, elixir-autogen, elixir-format
 msgid "%{actor} exhala aliento de dragón (fuego, usos restantes: 0): %{target} falla automáticamente la salvación de Destreza vs CD %{dc} — %{amount} de %{damage}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3725
+#: lib/dragonex/actions.ex:3726
 #, elixir-autogen, elixir-format
 msgid "%{actor} hace un chequeo de %{label}%{mode}: %{parts} = %{total} vs CD %{dc} — %{verdict}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1933
+#: lib/dragonex/actions.ex:1934
 #, elixir-autogen, elixir-format
 msgid "%{actor} inspira a %{target} (Inspiración bárdica d6, usos restantes %{remaining})."
 msgstr ""
@@ -304,209 +304,209 @@ msgstr ""
 msgid "%{actor} interrumpe."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4518
+#: lib/dragonex/actions.ex:4519
 #, elixir-autogen, elixir-format
 msgid "%{actor} lanza su arma espiritual contra %{target} — fallo (d20 %{d20}%{bless}: %{total} vs CA %{ac})%{mode}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2434
+#: lib/dragonex/actions.ex:2435
 #, elixir-autogen, elixir-format
 msgid "%{actor} marca a %{target} como presa (Hunter's Mark, concentración, casilla nivel 1 gastada)."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1911
+#: lib/dragonex/actions.ex:1912
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es bardo y no puede usar Inspiración bárdica"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1695
+#: lib/dragonex/actions.ex:1696
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es clérigo y no puede usar Expulsar no-muertos"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3078
+#: lib/dragonex/actions.ex:3079
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es dragontino y no tiene aliento de dragón"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2060
+#: lib/dragonex/actions.ex:2061
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es druida y no puede usar Forma salvaje"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2404
+#: lib/dragonex/actions.ex:2405
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es explorador y no puede usar Marca del cazador"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2205
+#: lib/dragonex/actions.ex:2206
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es guerrero y no puede usar Oleada de acción"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1428
+#: lib/dragonex/actions.ex:1429
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es guerrero y no puede usar Segundo aliento"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2788
-#: lib/dragonex/actions.ex:2853
+#: lib/dragonex/actions.ex:2789
+#: lib/dragonex/actions.ex:2854
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es hechicero y no puede usar Fuente de magia"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2937
+#: lib/dragonex/actions.ex:2938
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es hechicero y no puede usar Metamagia"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1964
+#: lib/dragonex/actions.ex:1965
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es mago y no puede usar Recuperación arcana"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2278
+#: lib/dragonex/actions.ex:2279
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es monje y no puede usar Ráfaga de golpes"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1523
+#: lib/dragonex/actions.ex:1524
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es paladín y no puede usar Manos impositoras"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1610
+#: lib/dragonex/actions.ex:1611
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es paladín y no puede usar Sentido divino"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2480
+#: lib/dragonex/actions.ex:2481
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es pícaro y no puede usar Astucia de pícaro"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2609
+#: lib/dragonex/actions.ex:2610
 #, elixir-autogen, elixir-format
 msgid "%{actor} no es pícaro y no puede usar Esquiva asombrosa"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2136
+#: lib/dragonex/actions.ex:2137
 #, elixir-autogen, elixir-format
 msgid "%{actor} no está en forma de bestia"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2866
+#: lib/dragonex/actions.ex:2867
 #, elixir-autogen, elixir-format
 msgid "%{actor} no le quedan casillas de nivel %{level}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2083
+#: lib/dragonex/actions.ex:2084
 #, elixir-autogen, elixir-format
 msgid "%{actor} no puede adoptar la forma de %{beast} (ND %{cr}) a nivel %{level} (máximo ND %{max_cr})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2655
+#: lib/dragonex/actions.ex:2656
 #, elixir-autogen, elixir-format
 msgid "%{actor} no puede elegir Expertise (sólo pícaros y bardos)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2483
+#: lib/dragonex/actions.ex:2484
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Astucia de pícaro (nivel 2)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2612
+#: lib/dragonex/actions.ex:2613
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Esquiva asombrosa (nivel 5)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1701
+#: lib/dragonex/actions.ex:1702
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Expulsar no-muertos (nivel 2)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2063
+#: lib/dragonex/actions.ex:2064
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Forma salvaje (nivel 2)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2793
-#: lib/dragonex/actions.ex:2858
+#: lib/dragonex/actions.ex:2794
+#: lib/dragonex/actions.ex:2859
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Fuente de magia (nivel 2)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2409
+#: lib/dragonex/actions.ex:2410
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Marca del cazador (nivel 2)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2940
+#: lib/dragonex/actions.ex:2941
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Metamagia (nivel 3)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2210
+#: lib/dragonex/actions.ex:2211
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Oleada de acción (nivel 2)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2281
+#: lib/dragonex/actions.ex:2282
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene Ráfaga de golpes (nivel 2)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2668
+#: lib/dragonex/actions.ex:2669
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene competencia en %{skill} (Expertise sólo aplica a skills entrenadas)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2285
+#: lib/dragonex/actions.ex:2286
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene ki (se recarga con un descanso)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1537
+#: lib/dragonex/actions.ex:1538
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene puntos de Manos impositoras"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1541
+#: lib/dragonex/actions.ex:1542
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene suficientes puntos de Manos impositoras (pide %{amount}, quedan %{pool})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2961
+#: lib/dragonex/actions.ex:2962
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene suficientes puntos de hechicería (le quedan %{points}; %{option} cuesta %{cost})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2801
+#: lib/dragonex/actions.ex:2802
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene suficientes puntos de hechicería (le quedan %{points}; la casilla de nivel %{level} cuesta %{cost})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4392
+#: lib/dragonex/actions.ex:4393
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene un arma espiritual activa (lanza spiritual weapon primero)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2095
+#: lib/dragonex/actions.ex:2096
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene usos de Forma salvaje (se recargan con un descanso)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1927
+#: lib/dragonex/actions.ex:1928
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene usos de Inspiración bárdica"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1616
+#: lib/dragonex/actions.ex:1617
 #, elixir-autogen, elixir-format
 msgid "%{actor} no tiene usos de Sentido divino"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2696
+#: lib/dragonex/actions.ex:2697
 #, elixir-autogen, elixir-format
 msgid "%{actor} profundiza su dominio de %{skill} (Expertise %{position}/%{cap})."
 msgstr ""
@@ -516,137 +516,137 @@ msgstr ""
 msgid "%{actor} reacciona."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2539
+#: lib/dragonex/actions.ex:2540
 #, elixir-autogen, elixir-format
 msgid "%{actor} se esconde: %{breakdown}=%{total} vs %{dc} — %{verdict}%{lucky}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2619
+#: lib/dragonex/actions.ex:2620
 #, elixir-autogen, elixir-format
 msgid "%{actor} se prepara para esquivar (Uncanny Dodge armado: el próximo daño se reduce a la mitad)."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2814
+#: lib/dragonex/actions.ex:2815
 #, elixir-autogen, elixir-format
 msgid "%{actor} teje magia: convierte %{cost} puntos de hechicería en 1 casilla de nivel %{level} (quedan %{remaining} puntos)."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1802
+#: lib/dragonex/actions.ex:1803
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Expulsar no-muertos (CD %{dc}) y no hay no-muertos que Expulsar no-muertos pueda afectar (usos restantes 0)."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1815
+#: lib/dragonex/actions.ex:1816
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Expulsar no-muertos (CD %{dc}): %{effects} (usos restantes 0)."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1569
+#: lib/dragonex/actions.ex:1570
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Manos impositoras en %{target} y cura %{amount} pg (ahora %{new_hp}/%{max_hp}, pool %{remaining})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2222
+#: lib/dragonex/actions.ex:2223
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Oleada de acción. %{result}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1987
+#: lib/dragonex/actions.ex:1988
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Recuperación arcana y recupera %{slots}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2339
+#: lib/dragonex/actions.ex:2340
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Ráfaga de golpes (ki restantes %{remaining}). %{attack}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1456
+#: lib/dragonex/actions.ex:1457
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Segundo aliento y se cura %{amount} pg (1d10+%{level} = %{total}, ahora %{new_hp}/%{max_hp})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1650
+#: lib/dragonex/actions.ex:1651
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Sentido divino y no percibe celestiales, infernales ni no-muertos (usos restantes %{remaining})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1664
+#: lib/dragonex/actions.ex:1665
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa Sentido divino y percibe: %{detected} (usos restantes %{remaining})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2140
+#: lib/dragonex/actions.ex:2141
 #, elixir-autogen, elixir-format
 msgid "%{actor} vuelve a su forma original (PG %{hp})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2425
+#: lib/dragonex/actions.ex:2426
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya concentra en %{effect} — debe soltar la concentración antes (drop_concentration)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2066
+#: lib/dragonex/actions.ex:2067
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya está en forma de bestia"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2486
+#: lib/dragonex/actions.ex:2487
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya está oculto"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2684
+#: lib/dragonex/actions.ex:2685
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya ha elegido sus %{count} expertises (%{skills})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1705
+#: lib/dragonex/actions.ex:1706
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya ha usado Canalizar divinidad (se recarga con un descanso)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2214
+#: lib/dragonex/actions.ex:2215
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya ha usado Oleada de acción (se recarga con un descanso)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1968
+#: lib/dragonex/actions.ex:1969
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya ha usado Recuperación arcana (se recarga con un descanso largo)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1432
+#: lib/dragonex/actions.ex:1433
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya ha usado Segundo aliento (se recarga con un descanso)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3082
+#: lib/dragonex/actions.ex:3083
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya ha usado su aliento de dragón (se recarga con un descanso)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2615
+#: lib/dragonex/actions.ex:2616
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya tiene Esquiva asombrosa armada"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2677
+#: lib/dragonex/actions.ex:2678
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya tiene Expertise en %{skill}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2952
+#: lib/dragonex/actions.ex:2953
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya tiene Metamagia armada: %{option} — se consume con su próximo hechizo que califique (espera a que se consuma antes de armar otra)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5921
+#: lib/dragonex/actions.ex:5922
 #, elixir-autogen, elixir-format
 msgid "%{attacker} %{verb} a %{target} (d20 %{d20}%{lucky}: %{total} vs CA %{ac}) por %{amount} de %{damage} en total%{inclusions}%{smite}%{bardic}%{mode}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5943
+#: lib/dragonex/actions.ex:5944
 #, elixir-autogen, elixir-format
 msgid "%{attacker} ataca a %{target} (%{count} golpes)%{mode}: %{parts}."
 msgstr ""
@@ -656,40 +656,40 @@ msgstr ""
 msgid "%{attacker} está caído (0 pg) y no puede atacar"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5903
+#: lib/dragonex/actions.ex:5904
 #, elixir-autogen, elixir-format
 msgid "%{attacker} lanza un golpe a %{target} — fallo (d20 %{d20}%{lucky}: %{total} vs CA %{ac})%{bardic}%{mode}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3845
+#: lib/dragonex/actions.ex:3846
 #, elixir-autogen, elixir-format
 msgid "%{bardic} (inspiración)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3838
+#: lib/dragonex/actions.ex:3839
 #, elixir-autogen, elixir-format
 msgid "%{bonus} (competencia)"
 msgstr ""
 
 #: lib/dragonex/actions.ex:989
-#: lib/dragonex/actions.ex:5230
+#: lib/dragonex/actions.ex:5231
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5217
+#: lib/dragonex/actions.ex:5218
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell} (Metamagia: Twinned): %{first}; %{second}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4779
+#: lib/dragonex/actions.ex:4780
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell} (pool %{pool}): %{names} cae inconsciente (%{spent} pg del pool)%{detail}."
 msgid_plural "%{caster} conjura %{spell} (pool %{pool}): %{names} caen inconscientes (%{spent} pg del pool)%{detail}."
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/dragonex/actions.ex:4755
+#: lib/dragonex/actions.ex:4756
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell} (pool %{pool}): no hay enemigos que duerman."
 msgstr ""
@@ -704,68 +704,68 @@ msgstr ""
 msgid "%{caster} conjura %{spell} sobre %{targets}: +2 CA durante 10 minutos. %{caster} concentra en %{spell}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4977
+#: lib/dragonex/actions.ex:4978
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell} sobre %{target}. %{effect}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3880
+#: lib/dragonex/actions.ex:3881
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}%{twin} sobre %{targets}: CA 13 + DES durante 8 horas, sin concentración."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3990
-#: lib/dragonex/actions.ex:4011
+#: lib/dragonex/actions.ex:3991
+#: lib/dragonex/actions.ex:4012
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}%{twin}: %{effects}.%{concentration}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3917
+#: lib/dragonex/actions.ex:3918
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}: %{effects}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4543
+#: lib/dragonex/actions.ex:4544
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}: espíritus revolotean a su alrededor y golpearán a sus enemigos al inicio de cada uno de sus turnos (SAB vs CD %{dc}, la mitad al superararla). %{caster} concentra en %{spell}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5497
+#: lib/dragonex/actions.ex:5498
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}; %{target} %{verdict} — %{amount} de %{damage}%{empowered}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5305
+#: lib/dragonex/actions.ex:5306
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}; %{target} falla automáticamente la salvación de %{ability} vs CD %{dc}%{heightened} — %{amount} de %{damage}%{empowered}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4952
+#: lib/dragonex/actions.ex:4953
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}; %{target} recibe %{amount} de %{damage}%{verb}%{empowered}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4925
+#: lib/dragonex/actions.ex:4926
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}; %{target} se cura %{total} pg (%{amount} + %{modifier})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5088
+#: lib/dragonex/actions.ex:5089
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}; falla contra %{target} (d20 %{d20}%{bless}: %{total} vs CA %{ac})%{mode}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4710
+#: lib/dragonex/actions.ex:4711
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}; genera %{total} pg temporales durante 1 hora (no se acumulan; conserva el mayor valor)."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5058
+#: lib/dragonex/actions.ex:5059
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}; impacta a %{target} (d20 %{d20}%{bless}: %{total} vs CA %{ac}) por %{amount} de %{damage}%{empowered}%{mode}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:4903
+#: lib/dragonex/actions.ex:4904
 #, elixir-autogen, elixir-format
 msgid "%{caster} conjura %{spell}; los dardos se disipan contra el escudo arcano de %{target} — 0 de %{damage}."
 msgstr ""
@@ -790,7 +790,7 @@ msgstr ""
 msgid "%{caster} no puede conjurar en forma de bestia"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4838
+#: lib/dragonex/actions.ex:4839
 #, elixir-autogen, elixir-format
 msgid "%{caster} teje un escudo arcano: +5 CA hasta el inicio de su siguiente turno; los dardos de magic missile no le dañarán."
 msgstr ""
@@ -800,50 +800,50 @@ msgstr ""
 msgid "%{caster} usa Manos impositoras en %{target}: elimina %{conditions}, cura %{amount} pg y gasta %{cost} puntos (pool %{remaining})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2993
+#: lib/dragonex/actions.ex:2994
 #, elixir-autogen, elixir-format
 msgid "%{cost} puntos de hechicería"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2019
+#: lib/dragonex/actions.ex:2020
 #, elixir-autogen, elixir-format
 msgid "%{count} hueco de nivel %{level}"
 msgid_plural "%{count} huecos de nivel %{level}"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/dragonex/actions.ex:5855
+#: lib/dragonex/actions.ex:5856
 #: lib/dragonex_web/live/home_demo.ex:128
 #, elixir-autogen, elixir-format
 msgid "%{damage} a %{target}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2005
+#: lib/dragonex/actions.ex:2006
 #, elixir-autogen, elixir-format
 msgid "%{first} y %{last}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2010
+#: lib/dragonex/actions.ex:2011
 #, elixir-autogen, elixir-format
 msgid "%{first}, %{middle} y %{last}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1836
+#: lib/dragonex/actions.ex:1837
 #, elixir-autogen, elixir-format
 msgid "%{names} quedan asustados"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1862
+#: lib/dragonex/actions.ex:1863
 #, elixir-autogen, elixir-format
 msgid "%{names} son inmunes al miedo (Aura de Coraje)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1849
+#: lib/dragonex/actions.ex:1850
 #, elixir-autogen, elixir-format
 msgid "%{names} superan la salvación"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4666
+#: lib/dragonex/actions.ex:4667
 #, elixir-autogen, elixir-format
 msgid "%{name} %{verb} la salvación de Sabiduría de spirit guardians (d20 %{d20}: %{total} vs CD %{dc}%{tail})"
 msgstr ""
@@ -853,18 +853,18 @@ msgstr ""
 msgid "%{name} aparece (%{hp} pg)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1858
+#: lib/dragonex/actions.ex:1859
 #, elixir-autogen, elixir-format
 msgid "%{name} es inmune al miedo (Aura de Coraje)"
 msgstr ""
 
-#: lib/dragonex/world.ex:204
+#: lib/dragonex/world.ex:206
 #, elixir-autogen, elixir-format
 msgid "%{name} está caído (0 pg) y no puede actuar"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3375
-#: lib/dragonex/actions.ex:3487
+#: lib/dragonex/actions.ex:3376
+#: lib/dragonex/actions.ex:3488
 #, elixir-autogen, elixir-format
 msgid "%{name} está caído y no puede descansar"
 msgstr ""
@@ -874,12 +874,12 @@ msgstr ""
 msgid "%{name} está caído — elige a otro"
 msgstr ""
 
-#: lib/dragonex/world.ex:2661
+#: lib/dragonex/world.ex:2676
 #, elixir-autogen, elixir-format
 msgid "%{name} está fuera de escena"
 msgstr ""
 
-#: lib/dragonex/world.ex:197
+#: lib/dragonex/world.ex:199
 #, elixir-autogen, elixir-format
 msgid "%{name} está fuera de escena y no puede actuar"
 msgstr ""
@@ -889,12 +889,12 @@ msgstr ""
 msgid "%{name} está fuera de escena — elige un combatiente presente"
 msgstr ""
 
-#: lib/dragonex/world.ex:213
+#: lib/dragonex/world.ex:215
 #, elixir-autogen, elixir-format
 msgid "%{name} está incapacitado y no puede actuar"
 msgstr ""
 
-#: lib/dragonex/world.ex:201
+#: lib/dragonex/world.ex:203
 #, elixir-autogen, elixir-format
 msgid "%{name} está muerto y no puede actuar"
 msgstr ""
@@ -909,22 +909,22 @@ msgstr ""
 msgid "%{name} está muerto; la curación no resucita"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4258
+#: lib/dragonex/actions.ex:4259
 #, elixir-autogen, elixir-format
 msgid "%{name} falla Hold Person (d20 %{d20}: %{total} vs CD %{dc}%{tail}) y sigue paralizado"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4164
+#: lib/dragonex/actions.ex:4165
 #, elixir-autogen, elixir-format
 msgid "%{name} falla automáticamente la salvación de %{ability} vs CD %{dc} y %{effect}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4186
+#: lib/dragonex/actions.ex:4187
 #, elixir-autogen, elixir-format
 msgid "%{name} falla la salvación de %{ability} (d20 %{d20}: %{total} vs CD %{dc}%{tail}) y %{effect}"
 msgstr ""
 
-#: lib/dragonex/world.ex:952
+#: lib/dragonex/world.ex:955
 #, elixir-autogen, elixir-format
 msgid "%{name} falla la salvación de Furia implacable (CON d20 %{d20}: %{total} vs CD %{dc}%{aura})"
 msgstr ""
@@ -934,52 +934,52 @@ msgstr ""
 msgid "%{name} ha cambiado desde la resolución del daño; vuelve a resolver la acción"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3399
+#: lib/dragonex/actions.ex:3400
 #, elixir-autogen, elixir-format
 msgid "%{name} hace un descanso corto y recupera %{amount} pg (%{count} dados de golpe d%{hit_die}, CON %{con} por dado = %{total}, ahora %{new_hp}/%{max_hp})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3492
+#: lib/dragonex/actions.ex:3493
 #, elixir-autogen, elixir-format
 msgid "%{name} hace un descanso largo y recupera %{healed} pg (%{hp} → %{max_hp}, recuperación completa). Casillas de hechizo recuperadas."
 msgstr ""
 
-#: lib/dragonex/world.ex:1484
+#: lib/dragonex/world.ex:1487
 #, elixir-autogen, elixir-format
 msgid "%{name} no es bárbaro y no puede atacar de forma temeraria"
 msgstr ""
 
-#: lib/dragonex/world.ex:1431
+#: lib/dragonex/world.ex:1434
 #, elixir-autogen, elixir-format
 msgid "%{name} no es bárbaro y no puede entrar en furia"
 msgstr ""
 
-#: lib/dragonex/world.ex:2326
+#: lib/dragonex/world.ex:2329
 #, elixir-autogen, elixir-format
 msgid "%{name} no es guerrero y no puede usar Segundo aliento"
 msgstr ""
 
-#: lib/dragonex/world.ex:1920
+#: lib/dragonex/world.ex:1923
 #, elixir-autogen, elixir-format
 msgid "%{name} no es hechicero y no puede ganar puntos de hechicería"
 msgstr ""
 
-#: lib/dragonex/world.ex:1883
+#: lib/dragonex/world.ex:1886
 #, elixir-autogen, elixir-format
 msgid "%{name} no es hechicero y no puede gastar puntos de hechicería"
 msgstr ""
 
-#: lib/dragonex/world.ex:1829
+#: lib/dragonex/world.ex:1832
 #, elixir-autogen, elixir-format
 msgid "%{name} no es monje y no puede gastar ki"
 msgstr ""
 
-#: lib/dragonex/world.ex:2391
+#: lib/dragonex/world.ex:2394
 #, elixir-autogen, elixir-format
 msgid "%{name} no es paladín y no puede usar Castigo divino"
 msgstr ""
 
-#: lib/dragonex/world.ex:1803
+#: lib/dragonex/world.ex:1806
 #, elixir-autogen, elixir-format
 msgid "%{name} no es paladín y no puede usar Sentido divino"
 msgstr ""
@@ -999,12 +999,12 @@ msgstr ""
 msgid "%{name} no es un participante válido"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1250
+#: lib/dragonex/actions.ex:1251
 #, elixir-autogen, elixir-format
 msgid "%{name} no está caído (pg %{hp})"
 msgstr ""
 
-#: lib/dragonex/world.ex:2018
+#: lib/dragonex/world.ex:2021
 #, elixir-autogen, elixir-format
 msgid "%{name} no está en forma de bestia"
 msgstr ""
@@ -1014,132 +1014,132 @@ msgstr ""
 msgid "%{name} no existe en la escena"
 msgstr ""
 
-#: lib/dragonex/world.ex:1418
+#: lib/dragonex/world.ex:1421
 #, elixir-autogen, elixir-format
 msgid "%{name} no le quedan furias hoy (%{max}/%{max} usadas)"
 msgstr ""
 
-#: lib/dragonex/world.ex:1489
+#: lib/dragonex/world.ex:1492
 #, elixir-autogen, elixir-format
 msgid "%{name} no tiene Ataque temerario (nivel 2)"
 msgstr ""
 
-#: lib/dragonex/world.ex:2144
+#: lib/dragonex/world.ex:2147
 #, elixir-autogen, elixir-format
 msgid "%{name} no tiene huecos gastados que Recuperación arcana pueda restaurar"
 msgstr ""
 
-#: lib/dragonex/world.ex:1836
+#: lib/dragonex/world.ex:1839
 #, elixir-autogen, elixir-format
 msgid "%{name} no tiene suficiente ki (le quedan %{ki})"
 msgstr ""
 
-#: lib/dragonex/world.ex:1892
+#: lib/dragonex/world.ex:1895
 #, elixir-autogen, elixir-format
 msgid "%{name} no tiene suficientes puntos de hechicería (le quedan %{points})"
 msgstr ""
 
-#: lib/dragonex/world.ex:1809
+#: lib/dragonex/world.ex:1812
 #, elixir-autogen, elixir-format
 msgid "%{name} no tiene usos de Sentido divino"
 msgstr ""
 
-#: lib/dragonex/world.ex:1019
+#: lib/dragonex/world.ex:1022
 #, elixir-autogen, elixir-format
 msgid "%{name} recibe daño estando caído: dos fallos de salvación de muerte"
 msgstr ""
 
-#: lib/dragonex/world.ex:1025
+#: lib/dragonex/world.ex:1028
 #, elixir-autogen, elixir-format
 msgid "%{name} recibe daño estando caído: un fallo de salvación de muerte"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5634
+#: lib/dragonex/actions.ex:5635
 #, elixir-autogen, elixir-format
 msgid "%{name} saca %{d20}%{aura}%{bardic} — un fallo de salvación de muerte."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5643
+#: lib/dragonex/actions.ex:5644
 #, elixir-autogen, elixir-format
 msgid "%{name} saca %{d20}%{aura}%{bardic} — un éxito de salvación de muerte."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5624
+#: lib/dragonex/actions.ex:5625
 #, elixir-autogen, elixir-format
 msgid "%{name} saca un 1 natural%{aura}%{bardic} — ¡dos fallos de salvación de muerte!"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5616
+#: lib/dragonex/actions.ex:5617
 #, elixir-autogen, elixir-format
 msgid "%{name} saca un 20 natural%{aura}%{bardic} — ¡revive con 1 pg!"
 msgstr ""
 
-#: lib/dragonex/world.ex:684
+#: lib/dragonex/world.ex:687
 #, elixir-autogen, elixir-format
 msgid "%{name} sale de escena: %{cleaned}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4248
+#: lib/dragonex/actions.ex:4249
 #, elixir-autogen, elixir-format
 msgid "%{name} supera Hold Person (d20 %{d20}: %{total} vs CD %{dc}%{tail}) y deja de estar paralizado"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4174
+#: lib/dragonex/actions.ex:4175
 #, elixir-autogen, elixir-format
 msgid "%{name} supera la salvación de %{ability} (d20 %{d20}: %{total} vs CD %{dc}%{tail})"
 msgstr ""
 
-#: lib/dragonex/world.ex:710
+#: lib/dragonex/world.ex:713
 #, elixir-autogen, elixir-format
 msgid "%{name} vuelve a la escena"
 msgstr ""
 
-#: lib/dragonex/world.ex:3068
+#: lib/dragonex/world.ex:3083
 #, elixir-autogen, elixir-format
 msgid "%{name} ya está en el nivel máximo (20)"
 msgstr ""
 
-#: lib/dragonex/world.ex:1998
+#: lib/dragonex/world.ex:2001
 #, elixir-autogen, elixir-format
 msgid "%{name} ya está en forma de bestia"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1262
+#: lib/dragonex/actions.ex:1263
 #, elixir-autogen, elixir-format
 msgid "%{name} ya está estable (3 salvaciones de muerte) — no necesita tirar más salvaciones"
 msgstr ""
 
-#: lib/dragonex/world.ex:653
+#: lib/dragonex/world.ex:655
 #, elixir-autogen, elixir-format
 msgid "%{name} ya está fuera de escena"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1254
+#: lib/dragonex/actions.ex:1255
 #, elixir-autogen, elixir-format
 msgid "%{name} ya está muerto (3 fallos de salvación de muerte) — no puede tirar más salvaciones"
 msgstr ""
 
-#: lib/dragonex/world.ex:702
+#: lib/dragonex/world.ex:705
 #, elixir-autogen, elixir-format
 msgid "%{name} ya está presente en la escena"
 msgstr ""
 
-#: lib/dragonex/world.ex:2332
+#: lib/dragonex/world.ex:2335
 #, elixir-autogen, elixir-format
 msgid "%{name} ya ha usado Segundo aliento (se recarga con un descanso)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1830
+#: lib/dragonex/actions.ex:1831
 #, elixir-autogen, elixir-format
 msgid "%{name}%{indomitable} queda asustado"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1843
+#: lib/dragonex/actions.ex:1844
 #, elixir-autogen, elixir-format
 msgid "%{name}%{indomitable} supera la salvación"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2029
+#: lib/dragonex/actions.ex:2030
 #, elixir-autogen, elixir-format
 msgid "%{n} de nivel %{level}"
 msgstr ""
@@ -1154,7 +1154,7 @@ msgstr ""
 msgid "%{race} %{class} de origen %{background}, que se lanza a la aventura."
 msgstr ""
 
-#: lib/dragonex/actions.ex:6030
+#: lib/dragonex/actions.ex:6031
 #, elixir-autogen, elixir-format
 msgid "%{result} %{caster} concentra en %{spell}."
 msgstr ""
@@ -1165,23 +1165,23 @@ msgstr ""
 msgid "%{spell} no afecta a constructos ni no-muertos: %{target}"
 msgstr ""
 
-#: lib/dragonex/world.ex:1192
+#: lib/dragonex/world.ex:1195
 #, elixir-autogen, elixir-format
 msgid "%{spell} permite hasta %{max} objetivos a nivel %{level}"
 msgstr ""
 
-#: lib/dragonex/world.ex:1211
-#: lib/dragonex/world.ex:1252
+#: lib/dragonex/world.ex:1214
+#: lib/dragonex/world.ex:1255
 #, elixir-autogen, elixir-format
 msgid "%{spell} requiere objetivos existentes y no muertos"
 msgstr ""
 
-#: lib/dragonex/world.ex:1183
+#: lib/dragonex/world.ex:1186
 #, elixir-autogen, elixir-format
 msgid "%{spell} requiere una lista de objetivos"
 msgstr ""
 
-#: lib/dragonex/world.ex:1235
+#: lib/dragonex/world.ex:1238
 #, elixir-autogen, elixir-format
 msgid "%{spell} requiere uno o dos objetivos (con Twinned)"
 msgstr ""
@@ -1191,7 +1191,7 @@ msgstr ""
 msgid "%{target} ahora está %{condition}"
 msgstr ""
 
-#: lib/dragonex/world.ex:2909
+#: lib/dragonex/world.ex:2924
 #, elixir-autogen, elixir-format
 msgid "%{target} debe estar a 0 pg para estabilizarse"
 msgstr ""
@@ -1206,42 +1206,42 @@ msgstr ""
 msgid "%{target} es un jugador humano: debe subir de nivel desde su ficha (/heroes/:id/level-up), no por la mesa."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2413
+#: lib/dragonex/actions.ex:2414
 #, elixir-autogen, elixir-format
 msgid "%{target} está caído (0 pg) y no puede ser presa"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4402
-#: lib/dragonex/world.ex:2857
+#: lib/dragonex/actions.ex:4403
+#: lib/dragonex/world.ex:2872
 #, elixir-autogen, elixir-format
 msgid "%{target} está muerto"
 msgstr ""
 
-#: lib/dragonex/world.ex:2897
+#: lib/dragonex/world.ex:2912
 #, elixir-autogen, elixir-format
 msgid "%{target} está muerto; estabilizar no resucita"
 msgstr ""
 
 #: lib/dragonex/actions.ex:914
-#: lib/dragonex/actions.ex:1378
-#: lib/dragonex/actions.ex:1511
+#: lib/dragonex/actions.ex:1379
+#: lib/dragonex/actions.ex:1512
 #: lib/dragonex/rules/healing_potion.ex:80
-#: lib/dragonex/world.ex:2477
+#: lib/dragonex/world.ex:2480
 #, elixir-autogen, elixir-format
 msgid "%{target} está muerto; la curación no resucita"
 msgstr ""
 
-#: lib/dragonex/world.ex:2854
+#: lib/dragonex/world.ex:2869
 #, elixir-autogen, elixir-format
 msgid "%{target} no está caído"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1551
+#: lib/dragonex/actions.ex:1552
 #, elixir-autogen, elixir-format
 msgid "%{target} no puede recibir Manos impositoras (no-muerto o constructo)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3575
+#: lib/dragonex/actions.ex:3576
 #: lib/dragonex/actions/spare_the_dying.ex:40
 #, elixir-autogen, elixir-format
 msgid "%{target} queda estable a 0 pg"
@@ -1262,24 +1262,24 @@ msgstr ""
 msgid "%{target} recupera %{amount} pg; elimina %{conditions}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1396
+#: lib/dragonex/actions.ex:1397
 #, elixir-autogen, elixir-format
 msgid "%{target} se cura %{amount} pg (%{hp} → %{new_hp})."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1564
+#: lib/dragonex/actions.ex:1565
 #, elixir-autogen, elixir-format
 msgid "%{target} ya está a tope de puntos de golpe"
 msgstr ""
 
-#: lib/dragonex/world.ex:2860
-#: lib/dragonex/world.ex:2913
+#: lib/dragonex/world.ex:2875
+#: lib/dragonex/world.ex:2928
 #, elixir-autogen, elixir-format
 msgid "%{target} ya está estable"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1923
-#: lib/dragonex/world.ex:2237
+#: lib/dragonex/actions.ex:1924
+#: lib/dragonex/world.ex:2240
 #, elixir-autogen, elixir-format
 msgid "%{target} ya está inspirado"
 msgstr ""
@@ -1299,12 +1299,12 @@ msgstr ""
 msgid "%{to} reacciona"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5968
+#: lib/dragonex/actions.ex:5969
 #, elixir-autogen, elixir-format
 msgid "%{verb} (d20 %{d20}%{lucky}: %{total} vs CA %{ac}) por %{amount} de %{damage} en total%{inclusions}%{smite}%{bardic}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4644
+#: lib/dragonex/actions.ex:4645
 #, elixir-autogen, elixir-format
 msgid "%{verb}%{tail} — recibe %{amount} de %{damage}"
 msgstr ""
@@ -1369,12 +1369,12 @@ msgstr ""
 msgid "%{who} gana %{amount} XP (total %{xp}; umbral siguiente nivel %{threshold}; puede subir de nivel)."
 msgstr ""
 
-#: lib/dragonex/world.ex:2227
+#: lib/dragonex/world.ex:2230
 #, elixir-autogen, elixir-format
 msgid "%{who} no es bardo y no puede usar Inspiración bárdica"
 msgstr ""
 
-#: lib/dragonex/world.ex:2281
+#: lib/dragonex/world.ex:2284
 #, elixir-autogen, elixir-format
 msgid "%{who} no es paladín y no puede usar Manos impositoras"
 msgstr ""
@@ -1389,12 +1389,12 @@ msgstr ""
 msgid "%{who} no está presente en la escena."
 msgstr ""
 
-#: lib/dragonex/world.ex:2285
+#: lib/dragonex/world.ex:2288
 #, elixir-autogen, elixir-format
 msgid "%{who} no tiene suficientes puntos de Manos impositoras"
 msgstr ""
 
-#: lib/dragonex/world.ex:2241
+#: lib/dragonex/world.ex:2244
 #, elixir-autogen, elixir-format
 msgid "%{who} no tiene usos de Inspiración bárdica"
 msgstr ""
@@ -1419,7 +1419,7 @@ msgstr ""
 msgid "%{who} vuelve a la escena con su ficha conservada."
 msgstr ""
 
-#: lib/dragonex/actions.ex:6390
+#: lib/dragonex/actions.ex:6391
 #, elixir-autogen, elixir-format
 msgid "(Indomitable: %{before}→%{after})"
 msgstr ""
@@ -1429,27 +1429,27 @@ msgstr ""
 msgid "(Lucky: 1→%{reroll})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2527
+#: lib/dragonex/actions.ex:2528
 #, elixir-autogen, elixir-format
 msgid "+%{bonus} (experto)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2992
+#: lib/dragonex/actions.ex:2993
 #, elixir-autogen, elixir-format
 msgid "1 punto de hechicería"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4767
+#: lib/dragonex/actions.ex:4768
 #, elixir-autogen, elixir-format
 msgid "; %{name} (%{hp} pg) resiste — el resto del pool (%{leftover}) no alcanza"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4776
+#: lib/dragonex/actions.ex:4777
 #, elixir-autogen, elixir-format
 msgid "; queda %{leftover} de pool sin gastar"
 msgstr ""
 
-#: lib/dragonex/world.ex:623
+#: lib/dragonex/world.ex:625
 #, elixir-autogen, elixir-format
 msgid "; usa return_to_scene para conservar su ficha"
 msgstr ""
@@ -1459,14 +1459,14 @@ msgstr ""
 msgid "Actores disponibles que controlas: %{actors}. Usa su nombre canónico y respeta el slot actual de iniciativa."
 msgstr ""
 
-#: lib/dragonex/world.ex:1470
+#: lib/dragonex/world.ex:1473
 #, elixir-autogen, elixir-format
 msgid "Ataque temerario se decide antes del primer ataque del turno"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4491
-#: lib/dragonex/actions.ex:5919
-#: lib/dragonex/actions.ex:5966
+#: lib/dragonex/actions.ex:4492
+#: lib/dragonex/actions.ex:5920
+#: lib/dragonex/actions.ex:5967
 #, elixir-autogen, elixir-format
 msgid "CRÍTICO"
 msgstr ""
@@ -1476,13 +1476,13 @@ msgstr ""
 msgid "Cantidad insuficiente: tiene %{stock} unidades."
 msgstr ""
 
-#: lib/dragonex/actions.ex:6260
+#: lib/dragonex/actions.ex:6261
 #, elixir-autogen, elixir-format
 msgid "Castigo divino (radiante) a %{target}"
 msgstr ""
 
 #: lib/dragonex/tools.ex:779
-#: lib/dragonex/world.ex:493
+#: lib/dragonex/world.ex:495
 #, elixir-autogen, elixir-format
 msgid "El destinatario debe ser un personaje jugador presente."
 msgstr ""
@@ -1492,7 +1492,7 @@ msgstr ""
 msgid "El inventario admite hasta %{max} entradas."
 msgstr ""
 
-#: lib/dragonex/world.ex:490
+#: lib/dragonex/world.ex:492
 #, elixir-autogen, elixir-format
 msgid "El inventario narrativo solo se confirma en exploración."
 msgstr ""
@@ -1585,7 +1585,7 @@ msgstr ""
 msgid "Indica una fuente PNJ y su afirmación como textos."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1188
+#: lib/dragonex/actions.ex:1189
 #, elixir-autogen, elixir-format
 msgid "Iniciativa — %{summary}."
 msgstr ""
@@ -1621,7 +1621,7 @@ msgstr ""
 msgid "La intención de %{name} ya no aplica."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1179
+#: lib/dragonex/actions.ex:1180
 #, elixir-autogen, elixir-format
 msgid "La lista de combatientes, su Destreza o su rasgo Lucky cambió después de preparar la iniciativa. Vuelve a pedir iniciativa con el estado actual; esta tirada no se aplicó."
 msgstr ""
@@ -1888,7 +1888,7 @@ msgstr ""
 msgid "Resultado ya aplicado antes del fallo; no repitas la acción: %{result}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6208
+#: lib/dragonex/actions.ex:6209
 #, elixir-autogen, elixir-format
 msgid "Savage"
 msgstr ""
@@ -1898,12 +1898,12 @@ msgstr ""
 msgid "Se recupera el orden de combate: %{joined} se incorpora al final. Los turnos ya jugados se conservan."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1447
+#: lib/dragonex/actions.ex:1448
 #, elixir-autogen, elixir-format
 msgid "Segundo aliento (1d10+%{level})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4835
+#: lib/dragonex/actions.ex:4836
 #, elixir-autogen, elixir-format
 msgid "Shield solo puede tejerse en combate (reacción abstracta)"
 msgstr ""
@@ -1918,7 +1918,7 @@ msgstr ""
 msgid "Si introduces un monstruo nuevo, registra su ficha con spawn_monster antes de iniciativa o ataques."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2504
+#: lib/dragonex/actions.ex:2505
 #, elixir-autogen, elixir-format
 msgid "Sigilo para esconderse"
 msgstr ""
@@ -1983,7 +1983,7 @@ msgstr ""
 msgid "Ya hay una pregunta pendiente. Responde primero; no encadenes otra conversación."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2417
+#: lib/dragonex/actions.ex:2418
 #, elixir-autogen, elixir-format
 msgid "a %{actor} no le quedan casillas de hechizo de nivel 1 (debe descansar para recuperarlas)."
 msgstr ""
@@ -1994,16 +1994,16 @@ msgstr ""
 msgid "a %{caster} no le quedan casillas de hechizo de nivel %{level} (debe descansar para recuperarlas). Los trucos siempre están disponibles."
 msgstr ""
 
-#: lib/dragonex/world.ex:2399
-#: lib/dragonex/world.ex:2408
-#: lib/dragonex/world.ex:2993
+#: lib/dragonex/world.ex:2402
+#: lib/dragonex/world.ex:2411
+#: lib/dragonex/world.ex:3008
 #, elixir-autogen, elixir-format
 msgid "a %{name} no le quedan casillas de hechizo de nivel %{slot_level}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4491
-#: lib/dragonex/actions.ex:5919
-#: lib/dragonex/actions.ex:5966
+#: lib/dragonex/actions.ex:4492
+#: lib/dragonex/actions.ex:5920
+#: lib/dragonex/actions.ex:5967
 #, elixir-autogen, elixir-format
 msgid "acierta"
 msgstr ""
@@ -2023,39 +2023,39 @@ msgstr ""
 msgid "amount debe ser un entero >= 0 al purificar"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5813
+#: lib/dragonex/actions.ex:5814
 #: lib/dragonex_web/live/home_demo.ex:113
 #, elixir-autogen, elixir-format
 msgid "ataque a %{target} con %{weapon}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5009
+#: lib/dragonex/actions.ex:5010
 #: lib/dragonex_web/live/home_demo.ex:56
 #, elixir-autogen, elixir-format
 msgid "ataque con %{spell}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4439
+#: lib/dragonex/actions.ex:4440
 #, elixir-autogen, elixir-format
 msgid "ataque con arma espiritual"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2076
+#: lib/dragonex/actions.ex:2077
 #, elixir-autogen, elixir-format
 msgid "bestia desconocida: %{beast} (disponibles: %{options})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3813
+#: lib/dragonex/actions.ex:3814
 #, elixir-autogen, elixir-format
 msgid "característica o skill desconocidos: %{input} — usa un skill (%{examples}, …) o una característica str/dex/con/int/wis/cha"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1642
+#: lib/dragonex/actions.ex:1643
 #, elixir-autogen, elixir-format
 msgid "celestial"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3681
+#: lib/dragonex/actions.ex:3682
 #, elixir-autogen, elixir-format
 msgid "chequeo de %{label}"
 msgstr ""
@@ -2080,23 +2080,23 @@ msgstr ""
 msgid "conditions_to_remove solo admite poisoned y diseased sin duplicados"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4696
-#: lib/dragonex/actions.ex:4876
+#: lib/dragonex/actions.ex:4697
+#: lib/dragonex/actions.ex:4877
 #, elixir-autogen, elixir-format
 msgid "conjura %{spell}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4733
+#: lib/dragonex/actions.ex:4734
 #, elixir-autogen, elixir-format
 msgid "conjura %{spell} (%{dice})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1387
+#: lib/dragonex/actions.ex:1388
 #, elixir-autogen, elixir-format
 msgid "curación (%{dice})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4919
+#: lib/dragonex/actions.ex:4920
 #, elixir-autogen, elixir-format
 msgid "curación de %{spell}"
 msgstr ""
@@ -2106,32 +2106,32 @@ msgstr ""
 msgid "cut_in/react solo en combate"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3356
+#: lib/dragonex/actions.ex:3357
 #, elixir-autogen, elixir-format
 msgid "dados de golpe inválidos; disponibles %{available}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4895
+#: lib/dragonex/actions.ex:4896
 #, elixir-autogen, elixir-format
 msgid "dardos de %{spell} contra escudo"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4627
-#: lib/dragonex/actions.ex:4943
-#: lib/dragonex/actions.ex:5033
-#: lib/dragonex/actions.ex:5294
-#: lib/dragonex/actions.ex:5385
+#: lib/dragonex/actions.ex:4628
+#: lib/dragonex/actions.ex:4944
+#: lib/dragonex/actions.ex:5034
+#: lib/dragonex/actions.ex:5295
+#: lib/dragonex/actions.ex:5386
 #, elixir-autogen, elixir-format
 msgid "daño de %{spell} (%{damage_type})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3112
-#: lib/dragonex/actions.ex:3184
+#: lib/dragonex/actions.ex:3113
+#: lib/dragonex/actions.ex:3185
 #, elixir-autogen, elixir-format
 msgid "daño de aliento de dragón (%{damage_type})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4472
+#: lib/dragonex/actions.ex:4473
 #, elixir-autogen, elixir-format
 msgid "daño de arma espiritual (%{damage_type})"
 msgstr ""
@@ -2153,12 +2153,12 @@ msgstr ""
 msgid "del DM"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3386
+#: lib/dragonex/actions.ex:3387
 #, elixir-autogen, elixir-format
 msgid "descanso corto (1d%{hit_die})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3514
+#: lib/dragonex/actions.ex:3515
 #, elixir-autogen, elixir-format
 msgid "descanso inválido: short o long"
 msgstr ""
@@ -2168,7 +2168,7 @@ msgstr ""
 msgid "desconocido"
 msgstr ""
 
-#: lib/dragonex/world.ex:1089
+#: lib/dragonex/world.ex:1092
 #, elixir-autogen, elixir-format
 msgid "duración inválida"
 msgstr ""
@@ -2178,7 +2178,7 @@ msgstr ""
 msgid "el ASI reparte %{used} puntos (máximo %{max})"
 msgstr ""
 
-#: lib/dragonex/world.ex:3417
+#: lib/dragonex/world.ex:3432
 #, elixir-autogen, elixir-format
 msgid "el arma espiritual de %{name} se desvanece (1 minuto)"
 msgstr ""
@@ -2189,12 +2189,12 @@ msgstr ""
 msgid "el combate termina"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4066
+#: lib/dragonex/actions.ex:4067
 #, elixir-autogen, elixir-format
 msgid "el conjuro solo afecta a humanoides"
 msgstr ""
 
-#: lib/dragonex/world.ex:758
+#: lib/dragonex/world.ex:761
 #, elixir-autogen, elixir-format
 msgid "el daño debe ser un entero no negativo (recibió %{amount})"
 msgstr ""
@@ -2205,12 +2205,12 @@ msgstr ""
 msgid "el modelo no devolvió una respuesta válida"
 msgstr ""
 
-#: lib/dragonex/world.ex:2371
+#: lib/dragonex/world.ex:2374
 #, elixir-autogen, elixir-format
 msgid "el nivel de casilla del Castigo divino debe estar entre 1 y 5"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4062
+#: lib/dragonex/actions.ex:4063
 #, elixir-autogen, elixir-format
 msgid "el objetivo está muerto"
 msgstr ""
@@ -2225,12 +2225,12 @@ msgstr ""
 msgid "el objetivo no tiene todas las condiciones seleccionadas"
 msgstr ""
 
-#: lib/dragonex/world.ex:2502
+#: lib/dragonex/world.ex:2506
 #, elixir-autogen, elixir-format
 msgid "el orden de iniciativa está vacío"
 msgstr ""
 
-#: lib/dragonex/world.ex:2505
+#: lib/dragonex/world.ex:2509
 #, elixir-autogen, elixir-format
 msgid "el orden de iniciativa incluye personajes desconocidos"
 msgstr ""
@@ -2240,7 +2240,7 @@ msgstr ""
 msgid "el personaje ya está en el nivel máximo (20)"
 msgstr ""
 
-#: lib/dragonex/world.ex:625
+#: lib/dragonex/world.ex:627
 #, elixir-autogen, elixir-format
 msgid "el personaje ya existe: %{name}"
 msgstr ""
@@ -2255,13 +2255,13 @@ msgstr ""
 msgid "el proveedor rechazó la petición"
 msgstr ""
 
-#: lib/dragonex/world.ex:3503
-#: lib/dragonex/world.ex:3523
+#: lib/dragonex/world.ex:3518
+#: lib/dragonex/world.ex:3538
 #, elixir-autogen, elixir-format
 msgid "el tiempo de combate avanza por rondas"
 msgstr ""
 
-#: lib/dragonex/world.ex:3500
+#: lib/dragonex/world.ex:3515
 #, elixir-autogen, elixir-format
 msgid "el tiempo debe ser un entero no negativo"
 msgstr ""
@@ -2277,10 +2277,10 @@ msgstr ""
 msgid "el turno falló: %{reason}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3909
-#: lib/dragonex/actions.ex:3942
-#: lib/dragonex/actions.ex:3966
-#: lib/dragonex/actions.ex:5254
+#: lib/dragonex/actions.ex:3910
+#: lib/dragonex/actions.ex:3943
+#: lib/dragonex/actions.ex:3967
+#: lib/dragonex/actions.ex:5255
 #, elixir-autogen, elixir-format
 msgid "en %{name}: %{result}"
 msgstr ""
@@ -2305,47 +2305,47 @@ msgstr ""
 msgid "escena establecida"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1360
+#: lib/dragonex/actions.ex:1361
 #, elixir-autogen, elixir-format
 msgid "expresión de dados inválida: %{dice} — usa NdM o NdM±K (p. ej. \"1d8+3\")"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4640
+#: lib/dragonex/actions.ex:4641
 #, elixir-autogen, elixir-format
 msgid "falla"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5480
+#: lib/dragonex/actions.ex:5481
 #, elixir-autogen, elixir-format
 msgid "falla la salvación (d20 %{d20}%{lucky}%{indomitable}: %{total} vs CD %{dc}%{aura}%{bardic})%{mode}%{heightened}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5465
+#: lib/dragonex/actions.ex:5466
 #, elixir-autogen, elixir-format
 msgid "falla la salvación (d20 %{d20}%{lucky}%{indomitable}: %{total} vs CD %{dc}%{aura}%{bardic})%{mode}%{heightened} (Evasión: mitad)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3259
+#: lib/dragonex/actions.ex:3260
 #, elixir-autogen, elixir-format
 msgid "falla la salvación de Destreza (d20 %{d20}%{lucky}%{indomitable}: %{total} vs CD %{dc}%{aura}%{bardic})%{mode}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3245
+#: lib/dragonex/actions.ex:3246
 #, elixir-autogen, elixir-format
 msgid "falla la salvación de Destreza (d20 %{d20}%{lucky}%{indomitable}: %{total} vs CD %{dc}%{aura}%{bardic})%{mode} (Evasión: mitad)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2536
+#: lib/dragonex/actions.ex:2537
 #, elixir-autogen, elixir-format
 msgid "falla y sigue a la vista"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3701
+#: lib/dragonex/actions.ex:3702
 #, elixir-autogen, elixir-format
 msgid "fallo"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5955
+#: lib/dragonex/actions.ex:5956
 #, elixir-autogen, elixir-format
 msgid "fallo (d20 %{d20}%{lucky}: %{total} vs CA %{ac})%{bardic}"
 msgstr ""
@@ -2355,7 +2355,7 @@ msgstr ""
 msgid "falló la petición al proveedor"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6210
+#: lib/dragonex/actions.ex:6211
 #, elixir-autogen, elixir-format
 msgid "furia"
 msgstr ""
@@ -2365,7 +2365,7 @@ msgstr ""
 msgid "ha cambiado el turno o el tiempo; vuelve a resolver la acción"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3535
+#: lib/dragonex/actions.ex:3536
 #, elixir-autogen, elixir-format
 msgid "ha transcurrido tiempo desde la preparación del descanso"
 msgstr ""
@@ -2398,52 +2398,52 @@ msgstr ""
 msgid "hecho registrado"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2971
+#: lib/dragonex/actions.ex:2972
 #, elixir-autogen, elixir-format
 msgid "heightened requiere un objetivo (target)"
 msgstr ""
 
-#: lib/dragonex/world.ex:656
+#: lib/dragonex/world.ex:658
 #, elixir-autogen, elixir-format
 msgid "indica un motivo de salida de la escena"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3508
+#: lib/dragonex/actions.ex:3509
 #, elixir-autogen, elixir-format
 msgid "indica una lista de personajes"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1643
+#: lib/dragonex/actions.ex:1644
 #, elixir-autogen, elixir-format
 msgid "infernal"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3866
+#: lib/dragonex/actions.ex:3867
 #, elixir-autogen, elixir-format
 msgid "inspiración %{bardic}"
 msgstr ""
 
-#: lib/dragonex/world.ex:809
+#: lib/dragonex/world.ex:812
 #, elixir-autogen, elixir-format
 msgid "la bestia cae y %{target} vuelve a su forma (PG %{final_hp})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1533
+#: lib/dragonex/actions.ex:1534
 #, elixir-autogen, elixir-format
 msgid "la cantidad de Manos impositoras debe ser un entero ≥ 1"
 msgstr ""
 
-#: lib/dragonex/world.ex:2445
+#: lib/dragonex/world.ex:2448
 #, elixir-autogen, elixir-format
 msgid "la cantidad de XP debe ser un entero positivo (recibió %{amount})"
 msgstr ""
 
-#: lib/dragonex/world.ex:1046
+#: lib/dragonex/world.ex:1049
 #, elixir-autogen, elixir-format
 msgid "la cantidad de temp_hp debe ser positiva (recibido %{amount})"
 msgstr ""
 
-#: lib/dragonex/world.ex:2434
+#: lib/dragonex/world.ex:2437
 #, elixir-autogen, elixir-format
 msgid "la cantidad de xp debe ser positiva (recibido %{amount})"
 msgstr ""
@@ -2453,37 +2453,37 @@ msgstr ""
 msgid "la clase es obligatoria"
 msgstr ""
 
-#: lib/dragonex/world.ex:2473
+#: lib/dragonex/world.ex:2476
 #, elixir-autogen, elixir-format
 msgid "la curación debe ser un entero no negativo"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5765
+#: lib/dragonex/actions.ex:5766
 #, elixir-autogen, elixir-format
 msgid "la defensa de %{target} ha cambiado; vuelve a resolver el ataque"
 msgstr ""
 
-#: lib/dragonex/world.ex:3223
+#: lib/dragonex/world.ex:3238
 #, elixir-autogen, elixir-format
 msgid "la duración debe ser un entero positivo"
 msgstr ""
 
-#: lib/dragonex/world.ex:3520
+#: lib/dragonex/world.ex:3535
 #, elixir-autogen, elixir-format
 msgid "la espera requiere un origen y una duración transcurrida válida"
 msgstr ""
 
-#: lib/dragonex/world.ex:941
+#: lib/dragonex/world.ex:944
 #, elixir-autogen, elixir-format
 msgid "la furia mantiene a %{name} en pie con 1 pg (Furia implacable: salvación CON d20 %{d20}: %{total} vs CD %{dc}%{aura})"
 msgstr ""
 
-#: lib/dragonex/world.ex:985
+#: lib/dragonex/world.ex:988
 #, elixir-autogen, elixir-format
 msgid "la furia semi-orca mantiene a %{name} en pie con 1 pg (Resistencia implacable)"
 msgstr ""
 
-#: lib/dragonex/world.ex:2508
+#: lib/dragonex/world.ex:2512
 #, elixir-autogen, elixir-format
 msgid "la iniciativa incluye personajes fuera de escena"
 msgstr ""
@@ -2503,17 +2503,17 @@ msgstr ""
 msgid "la respuesta del modelo superó el tamaño permitido"
 msgstr ""
 
-#: lib/dragonex/world.ex:650
+#: lib/dragonex/world.ex:652
 #, elixir-autogen, elixir-format
 msgid "los PCs conservan su presencia en el grupo"
 msgstr ""
 
-#: lib/dragonex/world.ex:1241
+#: lib/dragonex/world.ex:1244
 #, elixir-autogen, elixir-format
 msgid "los objetivos de %{spell} deben ser distintos"
 msgstr ""
 
-#: lib/dragonex/world.ex:1200
+#: lib/dragonex/world.ex:1203
 #, elixir-autogen, elixir-format
 msgid "los objetivos de %{spell} no pueden repetirse"
 msgstr ""
@@ -2533,13 +2533,13 @@ msgstr ""
 msgid "los pg temporales"
 msgstr ""
 
-#: lib/dragonex/world.ex:1057
+#: lib/dragonex/world.ex:1060
 #, elixir-autogen, elixir-format
 msgid "los pg temporales deben ser un entero positivo (recibió %{amount})"
 msgstr ""
 
 #: lib/dragonex/actions.ex:73
-#: lib/dragonex/actions.ex:3449
+#: lib/dragonex/actions.ex:3450
 #, elixir-autogen, elixir-format
 msgid "los recursos de %{actor} han cambiado; vuelve a resolver la acción"
 msgstr ""
@@ -2549,13 +2549,13 @@ msgstr ""
 msgid "los trucos (nivel 0) no se pueden lanzar a nivel superior"
 msgstr ""
 
-#: lib/dragonex/world.ex:1188
+#: lib/dragonex/world.ex:1191
 #, elixir-autogen, elixir-format
 msgid "nivel de %{spell} inválido"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2797
-#: lib/dragonex/actions.ex:2862
+#: lib/dragonex/actions.ex:2798
+#: lib/dragonex/actions.ex:2863
 #, elixir-autogen, elixir-format
 msgid "nivel de casilla inválido: %{level} (1 a 5)"
 msgstr ""
@@ -2592,13 +2592,13 @@ msgstr ""
 
 #: lib/dragonex/actions.ex:236
 #: lib/dragonex/actions.ex:660
-#: lib/dragonex/actions.ex:2271
-#: lib/dragonex/actions.ex:2396
-#: lib/dragonex/actions.ex:2977
-#: lib/dragonex/actions.ex:3070
-#: lib/dragonex/actions.ex:4399
-#: lib/dragonex/actions.ex:5772
-#: lib/dragonex/world.ex:2893
+#: lib/dragonex/actions.ex:2272
+#: lib/dragonex/actions.ex:2397
+#: lib/dragonex/actions.ex:2978
+#: lib/dragonex/actions.ex:3071
+#: lib/dragonex/actions.ex:4400
+#: lib/dragonex/actions.ex:5773
+#: lib/dragonex/world.ex:2908
 #, elixir-autogen, elixir-format
 msgid "no existe el objetivo: %{target}"
 msgstr ""
@@ -2608,110 +2608,110 @@ msgstr ""
 msgid "no existe el paladín"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1424
-#: lib/dragonex/actions.ex:1502
-#: lib/dragonex/actions.ex:1606
-#: lib/dragonex/actions.ex:1691
-#: lib/dragonex/actions.ex:1907
-#: lib/dragonex/actions.ex:1957
-#: lib/dragonex/actions.ex:2052
-#: lib/dragonex/actions.ex:2133
-#: lib/dragonex/actions.ex:2201
-#: lib/dragonex/actions.ex:2268
-#: lib/dragonex/actions.ex:2393
-#: lib/dragonex/actions.ex:2472
-#: lib/dragonex/actions.ex:2599
-#: lib/dragonex/actions.ex:2647
-#: lib/dragonex/actions.ex:2778
-#: lib/dragonex/actions.ex:2843
-#: lib/dragonex/actions.ex:2929
-#: lib/dragonex/actions.ex:3067
-#: lib/dragonex/actions.ex:3660
+#: lib/dragonex/actions.ex:1425
+#: lib/dragonex/actions.ex:1503
+#: lib/dragonex/actions.ex:1607
+#: lib/dragonex/actions.ex:1692
+#: lib/dragonex/actions.ex:1908
+#: lib/dragonex/actions.ex:1958
+#: lib/dragonex/actions.ex:2053
+#: lib/dragonex/actions.ex:2134
+#: lib/dragonex/actions.ex:2202
+#: lib/dragonex/actions.ex:2269
+#: lib/dragonex/actions.ex:2394
+#: lib/dragonex/actions.ex:2473
+#: lib/dragonex/actions.ex:2600
+#: lib/dragonex/actions.ex:2648
+#: lib/dragonex/actions.ex:2779
+#: lib/dragonex/actions.ex:2844
+#: lib/dragonex/actions.ex:2930
+#: lib/dragonex/actions.ex:3068
+#: lib/dragonex/actions.ex:3661
 #, elixir-autogen, elixir-format
 msgid "no existe el personaje: %{actor}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1247
-#: lib/dragonex/actions.ex:3368
-#: lib/dragonex/actions.ex:3480
+#: lib/dragonex/actions.ex:1248
+#: lib/dragonex/actions.ex:3369
+#: lib/dragonex/actions.ex:3481
 #: lib/dragonex/damage.ex:52
-#: lib/dragonex/world.ex:198
-#: lib/dragonex/world.ex:647
-#: lib/dragonex/world.ex:699
-#: lib/dragonex/world.ex:768
-#: lib/dragonex/world.ex:1067
-#: lib/dragonex/world.ex:1103
-#: lib/dragonex/world.ex:1171
-#: lib/dragonex/world.ex:1278
-#: lib/dragonex/world.ex:1360
-#: lib/dragonex/world.ex:1377
-#: lib/dragonex/world.ex:1407
-#: lib/dragonex/world.ex:1449
-#: lib/dragonex/world.ex:1480
-#: lib/dragonex/world.ex:1512
-#: lib/dragonex/world.ex:1531
-#: lib/dragonex/world.ex:1549
-#: lib/dragonex/world.ex:1569
-#: lib/dragonex/world.ex:1589
-#: lib/dragonex/world.ex:1608
-#: lib/dragonex/world.ex:1627
-#: lib/dragonex/world.ex:1647
-#: lib/dragonex/world.ex:1670
-#: lib/dragonex/world.ex:1687
-#: lib/dragonex/world.ex:1705
-#: lib/dragonex/world.ex:1723
-#: lib/dragonex/world.ex:1739
-#: lib/dragonex/world.ex:1761
-#: lib/dragonex/world.ex:1778
-#: lib/dragonex/world.ex:1799
-#: lib/dragonex/world.ex:1826
-#: lib/dragonex/world.ex:1856
-#: lib/dragonex/world.ex:1879
-#: lib/dragonex/world.ex:1916
-#: lib/dragonex/world.ex:1941
-#: lib/dragonex/world.ex:1977
-#: lib/dragonex/world.ex:2015
-#: lib/dragonex/world.ex:2053
-#: lib/dragonex/world.ex:2074
-#: lib/dragonex/world.ex:2095
-#: lib/dragonex/world.ex:2113
-#: lib/dragonex/world.ex:2133
-#: lib/dragonex/world.ex:2164
-#: lib/dragonex/world.ex:2201
-#: lib/dragonex/world.ex:2223
-#: lib/dragonex/world.ex:2234
-#: lib/dragonex/world.ex:2277
-#: lib/dragonex/world.ex:2292
-#: lib/dragonex/world.ex:2322
-#: lib/dragonex/world.ex:2354
-#: lib/dragonex/world.ex:2387
-#: lib/dragonex/world.ex:2455
-#: lib/dragonex/world.ex:2470
-#: lib/dragonex/world.ex:2658
-#: lib/dragonex/world.ex:2829
-#: lib/dragonex/world.ex:2851
-#: lib/dragonex/world.ex:3024
-#: lib/dragonex/world.ex:3042
-#: lib/dragonex/world.ex:3065
-#: lib/dragonex/world.ex:3183
-#: lib/dragonex/world.ex:3234
-#: lib/dragonex/world.ex:3263
-#: lib/dragonex/world.ex:3284
-#: lib/dragonex/world.ex:3363
-#: lib/dragonex/world.ex:3565
+#: lib/dragonex/world.ex:200
+#: lib/dragonex/world.ex:649
+#: lib/dragonex/world.ex:702
+#: lib/dragonex/world.ex:771
+#: lib/dragonex/world.ex:1070
+#: lib/dragonex/world.ex:1106
+#: lib/dragonex/world.ex:1174
+#: lib/dragonex/world.ex:1281
+#: lib/dragonex/world.ex:1363
+#: lib/dragonex/world.ex:1380
+#: lib/dragonex/world.ex:1410
+#: lib/dragonex/world.ex:1452
+#: lib/dragonex/world.ex:1483
+#: lib/dragonex/world.ex:1515
+#: lib/dragonex/world.ex:1534
+#: lib/dragonex/world.ex:1552
+#: lib/dragonex/world.ex:1572
+#: lib/dragonex/world.ex:1592
+#: lib/dragonex/world.ex:1611
+#: lib/dragonex/world.ex:1630
+#: lib/dragonex/world.ex:1650
+#: lib/dragonex/world.ex:1673
+#: lib/dragonex/world.ex:1690
+#: lib/dragonex/world.ex:1708
+#: lib/dragonex/world.ex:1726
+#: lib/dragonex/world.ex:1742
+#: lib/dragonex/world.ex:1764
+#: lib/dragonex/world.ex:1781
+#: lib/dragonex/world.ex:1802
+#: lib/dragonex/world.ex:1829
+#: lib/dragonex/world.ex:1859
+#: lib/dragonex/world.ex:1882
+#: lib/dragonex/world.ex:1919
+#: lib/dragonex/world.ex:1944
+#: lib/dragonex/world.ex:1980
+#: lib/dragonex/world.ex:2018
+#: lib/dragonex/world.ex:2056
+#: lib/dragonex/world.ex:2077
+#: lib/dragonex/world.ex:2098
+#: lib/dragonex/world.ex:2116
+#: lib/dragonex/world.ex:2136
+#: lib/dragonex/world.ex:2167
+#: lib/dragonex/world.ex:2204
+#: lib/dragonex/world.ex:2226
+#: lib/dragonex/world.ex:2237
+#: lib/dragonex/world.ex:2280
+#: lib/dragonex/world.ex:2295
+#: lib/dragonex/world.ex:2325
+#: lib/dragonex/world.ex:2357
+#: lib/dragonex/world.ex:2390
+#: lib/dragonex/world.ex:2458
+#: lib/dragonex/world.ex:2473
+#: lib/dragonex/world.ex:2673
+#: lib/dragonex/world.ex:2844
+#: lib/dragonex/world.ex:2866
+#: lib/dragonex/world.ex:3039
+#: lib/dragonex/world.ex:3057
+#: lib/dragonex/world.ex:3080
+#: lib/dragonex/world.ex:3198
+#: lib/dragonex/world.ex:3249
+#: lib/dragonex/world.ex:3278
+#: lib/dragonex/world.ex:3299
+#: lib/dragonex/world.ex:3378
+#: lib/dragonex/world.ex:3580
 #, elixir-autogen, elixir-format
 msgid "no existe el personaje: %{name}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1374
-#: lib/dragonex/actions.ex:1507
-#: lib/dragonex/actions.ex:1920
+#: lib/dragonex/actions.ex:1375
+#: lib/dragonex/actions.ex:1508
+#: lib/dragonex/actions.ex:1921
 #, elixir-autogen, elixir-format
 msgid "no existe el personaje: %{target}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3371
-#: lib/dragonex/actions.ex:3483
+#: lib/dragonex/actions.ex:3372
+#: lib/dragonex/actions.ex:3484
 #: lib/dragonex/rest.ex:39
 #, elixir-autogen, elixir-format
 msgid "no se puede descansar en combate"
@@ -2722,12 +2722,12 @@ msgstr ""
 msgid "no se puede lanzar a nivel %{level}: el nivel mínimo de este hechizo es %{base}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1960
+#: lib/dragonex/actions.ex:1961
 #, elixir-autogen, elixir-format
 msgid "no se puede usar Recuperación arcana en combate"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1644
+#: lib/dragonex/actions.ex:1645
 #, elixir-autogen, elixir-format
 msgid "no-muerto"
 msgstr ""
@@ -2742,12 +2742,12 @@ msgstr ""
 msgid "nombre inválido: %{name} — el personaje necesita un nombre"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2535
+#: lib/dragonex/actions.ex:2536
 #, elixir-autogen, elixir-format
 msgid "oculto"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2944
+#: lib/dragonex/actions.ex:2945
 #, elixir-autogen, elixir-format
 msgid "opción de Metamagia desconocida: %{option} (válidas: empowered, heightened, twinned)"
 msgstr ""
@@ -2767,27 +2767,27 @@ msgstr ""
 msgid "pg iniciales inválidos: %{hp} — deben ser un entero ≥ 1"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4704
+#: lib/dragonex/actions.ex:4705
 #, elixir-autogen, elixir-format
 msgid "pg temporales de %{spell}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4744
+#: lib/dragonex/actions.ex:4745
 #, elixir-autogen, elixir-format
 msgid "pool de sueño de %{spell}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6211
+#: lib/dragonex/actions.ex:6212
 #, elixir-autogen, elixir-format
 msgid "presa marcada"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3859
+#: lib/dragonex/actions.ex:3860
 #, elixir-autogen, elixir-format
 msgid "prof %{bonus}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3858
+#: lib/dragonex/actions.ex:3859
 #, elixir-autogen, elixir-format
 msgid "prof %{bonus} (experto)"
 msgstr ""
@@ -2797,17 +2797,17 @@ msgstr ""
 msgid "puntuaciones finales fuera de rango [1, 20]: %{abilities}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3905
+#: lib/dragonex/actions.ex:3906
 #, elixir-autogen, elixir-format
 msgid "queda encantado"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3962
+#: lib/dragonex/actions.ex:3963
 #, elixir-autogen, elixir-format
 msgid "queda marcado"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3937
+#: lib/dragonex/actions.ex:3938
 #, elixir-autogen, elixir-format
 msgid "queda paralizado"
 msgstr ""
@@ -2843,23 +2843,23 @@ msgstr ""
 msgid "salió %{value} (d%{sides})"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4117
-#: lib/dragonex/actions.ex:5334
+#: lib/dragonex/actions.ex:4118
+#: lib/dragonex/actions.ex:5335
 #, elixir-autogen, elixir-format
 msgid "salvación de %{ability} contra %{spell}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3150
+#: lib/dragonex/actions.ex:3151
 #, elixir-autogen, elixir-format
 msgid "salvación de Destreza contra aliento de dragón"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1777
+#: lib/dragonex/actions.ex:1778
 #, elixir-autogen, elixir-format
 msgid "salvación de Sabiduría contra Expulsar no-muertos"
 msgstr ""
 
-#: lib/dragonex/actions.ex:1279
+#: lib/dragonex/actions.ex:1280
 #, elixir-autogen, elixir-format
 msgid "salvación de muerte"
 msgstr ""
@@ -2884,12 +2884,12 @@ msgstr ""
 msgid "se esperaban como máximo %{max} trucos; se recibieron %{count}"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2721
+#: lib/dragonex/actions.ex:2722
 #, elixir-autogen, elixir-format
 msgid "skill desconocida: %{skill} — usa un skill entrenado (%{examples}, …)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:6209
+#: lib/dragonex/actions.ex:6210
 #, elixir-autogen, elixir-format
 msgid "sneak"
 msgstr ""
@@ -2904,32 +2904,32 @@ msgstr ""
 msgid "solo el DM puede resolver un descanso de grupo"
 msgstr ""
 
-#: lib/dragonex/actions.ex:4640
+#: lib/dragonex/actions.ex:4641
 #, elixir-autogen, elixir-format
 msgid "supera"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5435
+#: lib/dragonex/actions.ex:5436
 #, elixir-autogen, elixir-format
 msgid "supera la salvación (d20 %{d20}%{lucky}%{indomitable}: %{total} vs CD %{dc}%{aura}%{bardic})%{mode}%{heightened} (Evasión: sin daño)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:5450
+#: lib/dragonex/actions.ex:5451
 #, elixir-autogen, elixir-format
 msgid "supera la salvación (d20 %{d20}%{lucky}%{indomitable}: %{total} vs CD %{dc}%{aura}%{bardic})%{mode}%{heightened}, mitad de daño"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3217
+#: lib/dragonex/actions.ex:3218
 #, elixir-autogen, elixir-format
 msgid "supera la salvación de Destreza (d20 %{d20}%{lucky}%{indomitable}: %{total} vs CD %{dc}%{aura}%{bardic})%{mode} (Evasión: sin daño)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3231
+#: lib/dragonex/actions.ex:3232
 #, elixir-autogen, elixir-format
 msgid "supera la salvación de Destreza (d20 %{d20}%{lucky}%{indomitable}: %{total} vs CD %{dc}%{aura}%{bardic})%{mode}, mitad de daño"
 msgstr ""
 
-#: lib/dragonex/world.ex:2782
+#: lib/dragonex/world.ex:2797
 #, elixir-autogen, elixir-format
 msgid "tipo de turno inválido"
 msgstr ""
@@ -2980,22 +2980,22 @@ msgstr ""
 msgid "turno entregado al DM"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2981
+#: lib/dragonex/actions.ex:2982
 #, elixir-autogen, elixir-format
 msgid "twinned no puede gemarse a sí mismo (target debe ser otro personaje)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2974
+#: lib/dragonex/actions.ex:2975
 #, elixir-autogen, elixir-format
 msgid "twinned requiere un segundo objetivo (target)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3511
+#: lib/dragonex/actions.ex:3512
 #, elixir-autogen, elixir-format
 msgid "un personaje no puede descansar dos veces a la vez"
 msgstr ""
 
-#: lib/dragonex/world.ex:2499
+#: lib/dragonex/world.ex:2503
 #, elixir-autogen, elixir-format
 msgid "ya hay un combate en curso"
 msgstr ""
@@ -3010,7 +3010,7 @@ msgstr ""
 msgid "¡Aparece %{name} (%{kind})! PG %{hp}, CA %{ac}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3701
+#: lib/dragonex/actions.ex:3702
 #, elixir-autogen, elixir-format
 msgid "éxito"
 msgstr ""
@@ -3162,7 +3162,7 @@ msgstr ""
 msgid "Sin cambios en el inventario de %{who}."
 msgstr ""
 
-#: lib/dragonex/world.ex:451
+#: lib/dragonex/world.ex:453
 #, elixir-autogen, elixir-format
 msgid "%{who} ya tiene %{item} ×%{held} en su inventario: no lo concedas otra vez. Si no cambia nada, usa confirm_inventory_unchanged; si de verdad recibe unidades nuevas y distintas (más flechas, monedas), repite grant_item con additional: true."
 msgstr ""
@@ -3292,17 +3292,17 @@ msgstr ""
 msgid "La partida está en pausa porque se ha alcanzado el presupuesto de IA de la mesa o el límite diario de su creador. Puedes continuar con una clave propia."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1216
+#: lib/dragonex/actions.ex:1217
 #, elixir-autogen, elixir-format
 msgid "Abre el combate %{first}, que controlas tú: resuelve ahora solo su acción y termina el beat."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3601
+#: lib/dragonex/actions.ex:3602
 #, elixir-autogen, elixir-format
 msgid "horas hasta recuperar 1 pg (1d4)"
 msgstr ""
 
-#: lib/dragonex/actions.ex:3578
+#: lib/dragonex/actions.ex:3579
 #, elixir-autogen, elixir-format
 msgid "%{target} sigue sin estabilizar"
 msgstr ""
@@ -3312,7 +3312,7 @@ msgstr ""
 msgid "Para estabilizar, usa first_aid(healer, target) con un sanador consciente que controles y el caído como target."
 msgstr ""
 
-#: lib/dragonex/world.ex:2901
+#: lib/dragonex/world.ex:2916
 #, elixir-autogen, elixir-format
 msgid "%{target} necesita una ficha con PG máximos para recibir primeros auxilios"
 msgstr ""
@@ -3332,7 +3332,7 @@ msgstr ""
 msgid "Indica una distancia de lanzamiento de 1 a %{maximum} pies."
 msgstr ""
 
-#: lib/dragonex/actions.ex:6129
+#: lib/dragonex/actions.ex:6130
 #, elixir-autogen, elixir-format
 msgid "La posición del aliado ha cambiado. Vuelve a resolver el ataque."
 msgstr ""
@@ -3357,7 +3357,7 @@ msgstr ""
 msgid "%{attacker} no tiene el arma %{weapon}. Armas disponibles: %{weapons}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:6621
+#: lib/dragonex/actions.ex:6622
 #, elixir-autogen, elixir-format
 msgid "ninguna"
 msgstr ""
@@ -3372,7 +3372,7 @@ msgstr ""
 msgid "No se ha creado %{name}: con él los hostiles en pie sumarían %{load} XP ajustada y este grupo aguanta hasta %{budget}. Sería una masacre, no un reto. Introduce menos criaturas o más débiles; más pueden llegar cuando caiga alguna."
 msgstr ""
 
-#: lib/dragonex/world.ex:584
+#: lib/dragonex/world.ex:586
 #, elixir-autogen, elixir-format
 msgid "No hay ningún hecho registrado con ese texto; copia el hecho tal como aparece en el resumen."
 msgstr ""
@@ -3398,7 +3398,7 @@ msgstr ""
 msgid "RECHAZADO — no registres decisiones ni acciones de otros PCs o del grupo. Reescribe el hecho sin un PC como sujeto: describe el objeto, el lugar o lo descubierto («El silbato de hueso lleva grabado un lobo»), no quién lo hace."
 msgstr ""
 
-#: lib/dragonex/world.ex:885
+#: lib/dragonex/world.ex:888
 #, elixir-autogen, elixir-format
 msgid "%{name} muere en el acto: el daño sobrante (%{overflow}) iguala o supera sus PG máximos (%{max})"
 msgstr ""
@@ -3408,7 +3408,7 @@ msgstr ""
 msgid "%{weapon} es un conjuro de %{attacker}, no un arma: lánzalo con cast_spell."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3784
+#: lib/dragonex/actions.ex:3785
 #, elixir-autogen, elixir-format
 msgid "%{who} no lleva herramientas de ladrón: sin ellas no puede intentarlo. Narra otra vía o pide otra prueba."
 msgstr ""
@@ -3438,7 +3438,7 @@ msgstr ""
 msgid "%{caster} conjura %{spell} sobre %{target}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:5655
+#: lib/dragonex/actions.ex:5656
 #, elixir-autogen, elixir-format
 msgid "(éxitos %{successes}/3 · fallos %{fails}/3)"
 msgstr ""
@@ -3458,7 +3458,7 @@ msgstr ""
 msgid "Pueden subir de nivel: %{names}."
 msgstr ""
 
-#: lib/dragonex/world.ex:222
+#: lib/dragonex/world.ex:224
 #, elixir-autogen, elixir-format
 msgid "%{name} está sorprendido: pierde su primer turno y no puede actuar ni reaccionar hasta el siguiente asalto"
 msgstr ""
@@ -3473,12 +3473,12 @@ msgstr ""
 msgid "No pueden quedar sorprendidos %{unknown}: no entran en la iniciativa. Combatientes: %{roster}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1198
+#: lib/dragonex/actions.ex:1199
 #, elixir-autogen, elixir-format
 msgid "Sorprendidos: %{names}. Pierden su turno del primer asalto y no reaccionan hasta el segundo."
 msgstr ""
 
-#: lib/dragonex/world.ex:2512
+#: lib/dragonex/world.ex:2516
 #, elixir-autogen, elixir-format
 msgid "solo puede quedar sorprendido quien entra en la iniciativa"
 msgstr ""
@@ -3503,22 +3503,22 @@ msgstr ""
 msgid "Quedan %{n} de %{ammo}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:3739
+#: lib/dragonex/actions.ex:3740
 #, elixir-autogen, elixir-format
 msgid "%{actor} queda oculto hasta que ataque: su primer ataque tiene ventaja."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2568
+#: lib/dragonex/actions.ex:2569
 #, elixir-autogen, elixir-format
 msgid "%{actor} usa su acción para Esquivar: hasta el inicio de su próximo turno, los ataques contra %{actor} tienen desventaja y sus salvaciones de DES, ventaja."
 msgstr ""
 
-#: lib/dragonex/actions.ex:2565
+#: lib/dragonex/actions.ex:2566
 #, elixir-autogen, elixir-format
 msgid "%{actor} ya está esquivando"
 msgstr ""
 
-#: lib/dragonex/actions.ex:2579
+#: lib/dragonex/actions.ex:2580
 #, elixir-autogen, elixir-format
 msgid "Esquivar solo tiene efecto en combate"
 msgstr ""
@@ -3558,7 +3558,7 @@ msgstr ""
 msgid "No se ha creado %{name}: el grupo está malherido (%{hp}/%{max} PG) o tiene a alguien caído. Ahora toca respiro, no otra amenaza: deja que curen, descansen (rest_party) o avancen con una pista o un PNJ. Si ya anunciaste un asalto, no lo sigas anunciando: resuélvelo fuera de plano en esta narración (otros lo rechazan, el enemigo se retira o se reagrupa lejos) y dilo claro."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1209
+#: lib/dragonex/actions.ex:1210
 #, elixir-autogen, elixir-format
 msgid "Abre el combate %{first}, que es un personaje jugador. Narra solo el arranque (las criaturas y el lugar), sin decir quién actúa primero ni que empieza el combate (la mesa ya lo ve), y termina tu beat SIN acciones de criaturas: cada una actuará cuando le llegue su turno de iniciativa."
 msgstr ""
@@ -3603,7 +3603,7 @@ msgstr ""
 msgid "%{who} no tiene esa poción de curación en su inventario."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1343
+#: lib/dragonex/actions.ex:1344
 #, elixir-autogen, elixir-format
 msgid "%{who} usa %{item}. %{effect}"
 msgstr ""
@@ -3613,7 +3613,7 @@ msgstr ""
 msgid "%{who} usa %{item}. %{target} recupera %{hp} PG. Quedan %{count}."
 msgstr ""
 
-#: lib/dragonex/actions.ex:1338
+#: lib/dragonex/actions.ex:1339
 #, elixir-autogen, elixir-format
 msgid "El inventario o el objetivo de la poción ha cambiado."
 msgstr ""

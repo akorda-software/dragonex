@@ -1165,6 +1165,7 @@ defmodule Dragonex.Actions do
       Enum.map_join(ordered, ", ", fn {name, {d20, total}, _dex} -> "#{name} #{d20}→#{total}" end)
 
     names = Enum.map(ordered, &elem(&1, 0))
+    scores = Map.new(ordered, fn {name, {_d20, total}, _dex} -> {name, total} end)
 
     change = fn committed ->
       current_roster =
@@ -1173,7 +1174,7 @@ defmodule Dragonex.Actions do
         |> Enum.map(fn {name, c} -> {name, c.dex, c.race == "halfling"} end)
 
       if current_roster == rolled_roster,
-        do: World.begin_combat(names, surprised).(committed),
+        do: World.begin_combat(names, surprised, scores).(committed),
         else:
           {:error,
            dgettext(

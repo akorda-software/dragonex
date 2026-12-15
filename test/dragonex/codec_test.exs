@@ -76,6 +76,32 @@ defmodule Dragonex.CodecTest do
       assert Codec.decode(Codec.encode(World.new())) == World.new()
     end
 
+    test "initiative_scores round-trip through Actions.initiative, Codec and end_combat" do
+      w =
+        World.new()
+        |> add(World.add_character(Archetypes.fighter()))
+        |> add(World.add_character(Monsters.goblin()))
+
+      {:ok, _msg, change} = Dragonex.Actions.initiative(w, fn _ -> 14 end)
+      {:ok, combat} = change.(w)
+
+      assert map_size(combat.initiative_scores) == 2
+
+      assert combat.initiative_scores["Thane"] ==
+               14 + Character.modifier(Archetypes.fighter(), :dex)
+
+      assert combat.initiative_scores["goblin"] ==
+               14 + Character.modifier(Monsters.goblin(), :dex)
+
+      encoded = Codec.encode(combat)
+      assert Codec.decode(encoded).initiative_scores == combat.initiative_scores
+      # Legacy JSON without initiative_scores decodes safely to %{}.
+      assert Codec.decode(Map.delete(encoded, "initiative_scores")).initiative_scores == %{}
+
+      {:ok, ended} = World.end_combat().(combat)
+      assert ended.initiative_scores == %{}
+    end
+
     test "the three archetypes keep every field" do
       for c <- [Archetypes.fighter(), Archetypes.wizard(), Archetypes.rogue()] do
         w = add(World.new(), World.add_character(c))
