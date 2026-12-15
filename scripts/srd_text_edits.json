@@ -1,0 +1,38 @@
+{
+  "descriptions": {
+    "see invisibility": {
+      "en": "For the duration, invisible objects and creatures are visible to you. You can also see into the Ethereal Plane, where objects and creatures look translucent and ghostly.",
+      "es": "Mientras dura el conjuro, los objetos y las criaturas invisibles son visibles para ti. También ves el Plano Etéreo, donde los objetos y las criaturas tienen un aspecto translúcido y fantasmal."
+    },
+    "water breathing": {
+      "en": "Choose up to ten willing creatures you can see within range. Each can breathe underwater for the duration and can still breathe as usual.",
+      "es": "Elige hasta diez criaturas voluntarias que veas dentro del alcance. Cada una puede respirar bajo el agua mientras dure el conjuro y conserva su respiración habitual."
+    },
+    "fire shield": {
+      "en": "Flames surround you, casting bright light out to 10 feet and dim light for 10 feet beyond that. Choose a warm or a chill shield. A warm shield gives you resistance to cold damage. A chill shield gives you resistance to fire damage. Whenever a creature within 5 feet hits you with a melee attack, it takes 2d8 fire damage from a warm shield or 2d8 cold damage from a chill shield. You can dismiss the shield early with an action.",
+      "es": "Te envuelven llamas que proyectan luz brillante hasta 10 pies y luz tenue otros 10 pies más allá. Elige un escudo cálido o gélido. El cálido te da resistencia al daño por frío y el gélido, al daño por fuego. Cada vez que una criatura a 5 pies o menos te acierta con un ataque cuerpo a cuerpo, recibe 2d8 de daño por fuego del escudo cálido o 2d8 de daño por frío del gélido. Puedes disipar el escudo con una acción."
+    },
+    "hold monster": {
+      "en": "Choose a creature you can see within range. Unless it succeeds on a Wisdom save, it is paralyzed for the duration. Undead are unaffected. At the end of each of its turns, the target can repeat the save, ending the effect on itself on a success. For each slot level above 5th you can choose one additional creature. All targets must be within 30 feet of each other when chosen.",
+      "es": "Elige una criatura que puedas ver dentro del alcance. Si falla una salvación de Sabiduría, queda paralizada mientras dura el conjuro. Los muertos vivientes son inmunes a este efecto. Al final de cada uno de sus turnos, el objetivo puede repetir la salvación y, si tiene éxito, el efecto termina para él. Por cada nivel del espacio por encima de 5, puedes elegir una criatura adicional. Los objetivos deben estar a 30 pies o menos unos de otros al elegirlos."
+    }
+  },
+  "terminology": {
+    "glyph of warding": {
+      "aberrations or drow": "aberrations or elves",
+      "aberrantes o drows": "aberraciones o elfos"
+    },
+    "reincarnate": {
+      "Dwarf, mountain": "Kiln Dwarf",
+      "Elf, dark": "Glassdeep Elf",
+      "Elf, wood": "Reedbank Elf",
+      "Gnome, forest": "Mothbell Gnome",
+      "Halfling, stout": "Brine Halfling",
+      "Enano, de la montaña": "Enano de los hornos",
+      "Elfo, oscuro (drow)": "Elfo de las grutas de vidrio",
+      "Elfo, del bosque": "Elfo de los juncales",
+      "Gnomo, del bosque": "Gnomo de las campanillas",
+      "Mediano, fornido": "Mediano de las salinas"
+    }
+  }
+}

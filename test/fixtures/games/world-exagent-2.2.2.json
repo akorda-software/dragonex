@@ -1,0 +1,124 @@
+{
+  "absent_characters": {},
+  "acted_this_round": [],
+  "actor_checkpoint": null,
+  "characters": {
+    "Thane": {
+      "dex": 12,
+      "ki": 0,
+      "inspired": false,
+      "wild_shape": null,
+      "con": 14,
+      "str": 16,
+      "channel_divinity_used": false,
+      "divine_sense_uses": 0,
+      "backstory": "A retired soldier who took up the sword again after his village burned.",
+      "speed": 30,
+      "damage_vulnerabilities": [],
+      "hp": 12,
+      "sex": null,
+      "conditions": [],
+      "bardic_inspiration_uses": 0,
+      "reckless": false,
+      "relentless_rage_successes": 0,
+      "weapons": [
+        {
+          "attack_ability": "str",
+          "damage_type": "slashing",
+          "dice": "1d8",
+          "finesse": false,
+          "name": "longsword",
+          "ranged": false
+        },
+        {
+          "attack_ability": "str",
+          "damage_type": "piercing",
+          "dice": "1d6",
+          "finesse": false,
+          "name": "javelin",
+          "ranged": false
+        }
+      ],
+      "damage_immunities": [],
+      "level": 1,
+      "action_surge_used": false,
+      "damage_resistances": [],
+      "inventory": [
+        {
+          "kind": "armor",
+          "name": "chain shirt",
+          "qty": 1
+        },
+        {
+          "kind": "gear",
+          "name": "explorer's pack",
+          "qty": 1
+        },
+        {
+          "kind": "gear",
+          "name": "torch",
+          "qty": 4
+        }
+      ],
+      "wild_shape_uses": 0,
+      "name": "Thane",
+      "racial_traits": [],
+      "indomitable_used": false,
+      "death_saves": {
+        "fails": 0,
+        "successes": 0
+      },
+      "uncanny_dodge": false,
+      "cha": 10,
+      "class": "fighter",
+      "race": "human",
+      "arcane_recovery_used": false,
+      "background_feature": null,
+      "xp": 0,
+      "int": 10,
+      "sorcery_points": 0,
+      "fighting_style": null,
+      "temp_hp": 0,
+      "ac": 16,
+      "metamagic": null,
+      "concentrating": null,
+      "smite_slot": null,
+      "max_hp": 12,
+      "side": "pc",
+      "lay_on_hands_pool": 0,
+      "rage_uses_used": 0,
+      "breath_weapon_used": false,
+      "saving_proficiencies": [
+        "str",
+        "con"
+      ],
+      "raging": false,
+      "class_features": [],
+      "expertise": [],
+      "second_wind_used": false,
+      "spells": [],
+      "skill_proficiencies": [],
+      "relentless_endurance_used": false,
+      "languages": [],
+      "wis": 10
+    }
+  },
+  "conversation": null,
+  "current_combatant": null,
+  "effect_expiries": {},
+  "elapsed_seconds": 420,
+  "facts": [],
+  "initiative_order": [],
+  "log": [],
+  "pending_turn": null,
+  "phase": "exploration",
+  "rest_state": {},
+  "round": 1,
+  "scene": "La torre del vigía",
+  "scene_refresh_pending": false,
+  "spell_slots": {},
+  "turn_kind": "main",
+  "turn_owner": null,
+  "turn_state": {},
+  "wait_resolution": null
+}

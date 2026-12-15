@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang={Atom.to_string(Dragonex.I18n.locale())}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="csrf-token" content={Plug.CSRFProtection.get_csrf_token()} />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dragonex</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/jacquarda-bastarda-9.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/dic_ex.css" />
+    <link rel="stylesheet" href="/assets/dragonex.css" />
+    <link rel="stylesheet" href="/assets/game.css" />
+    <link rel="stylesheet" href="/assets/wizard.css" />
+    <script defer src="/assets/dic_ex.min.js"></script>
+    <script type="module" nonce={@conn.assigns.csp_nonce}>
+      import { Socket } from "/assets/phoenix.mjs";
+      import { LiveSocket } from "/assets/phoenix_live_view.esm.js";
+
+      const csrfToken = document
+        .querySelector("meta[name='csrf-token']")
+        .getAttribute("content");
+
+      // The compact mobile initiative also lives in the table's header.
+      function sheetChips(hook) {
+        const root = hook.el.closest(".game") || hook.el;
+        const trigger = ".sheet-chip, .cond-badge";
+        const events = new AbortController();
+        const {signal} = events;
+        const tip = document.createElement("div");
+        tip.id = "sheet-tooltip";
+        tip.setAttribute("role", "tooltip");
+        tip.hidden = true;
+        document.body.append(tip);
+        let anchor, position, mouse;
+
+        const hide = () => {
+          anchor?.removeAttribute("aria-describedby");
+          anchor = null;
+          tip.hidden = true;
+        };
+        const refresh = () => {
+          if (!anchor) return;
+          if (!root.contains(anchor) || !anchor.matches(trigger) || !anchor.getClientRects().length) return hide();
+          const {meta, effect, state, reason, hint} = anchor.dataset;
+          const title = (anchor.querySelector(".chip-label") || anchor).textContent.trim();
+          tip.replaceChildren();
+          for (const [part, text] of Object.entries({title, meta, effect, state, reason, hint})) {
+            if (!text) continue;
+            const line = document.createElement("div");
+            line.className = "tip-" + part;
+            line.textContent = text;
+            tip.append(line);
+          }
+          anchor.setAttribute("aria-describedby", tip.id);
+          tip.hidden = false;
+          const box = anchor.getBoundingClientRect();
+          position = box;
+          const gap = 10, w = tip.offsetWidth, h = tip.offsetHeight;
+          const clamp = (v, max) => Math.max(gap, Math.min(v, max - gap));
+          // Prefer the free side of a rail. Keep the draft and turn budget
+          // readable by placing quick action tips above their row.
+          const right = box.right + gap, left = box.left - gap - w;
+          const beside = !anchor.closest("#quick-actions") && (right + w + gap <= innerWidth || left >= gap);
+          const x = beside ? (left >= gap ? left : right) : (box.left + box.right - w) / 2;
+          const y = beside ? (box.top + box.bottom - h) / 2 :
+            (box.top > innerHeight - box.bottom ? box.top - h - gap : box.bottom + gap);
+          tip.style.left = clamp(x, innerWidth - w) + "px";
+          tip.style.top = clamp(y, innerHeight - h) + "px";
+        };
+        const show = ({target}) => {
+          if (!target.matches(trigger)) return;
+          hide();
+          anchor = target;
+          refresh();
+        };
+        const leave = ({target}) => { if (anchor === target) hide(); };
+        // A scroll can fire mouseenter on the next chip before the scroll
+        // event arrives. Ignore a stationary mouse until it actually moves.
+        root.addEventListener("mouseenter", event => {
+          if (event.clientX !== mouse?.x || event.clientY !== mouse?.y) show(event);
+        }, {capture: true, signal});
+        root.addEventListener("mousemove", ({clientX: x, clientY: y, target}) => {
+          const chip = target.closest(trigger);
+          if (chip && chip !== mouse?.chip && chip !== anchor) show({target: chip});
+          mouse = {x, y, chip};
+        }, {signal});
+        root.addEventListener("mouseleave", leave, {capture: true, signal});
+        root.addEventListener("focusin", show, {signal});
+        root.addEventListener("focusout", leave, {signal});
+        // A log update can scroll the chronicle while the reader inspects a
+        // sheet. Only a scroll that moves the anchor should close its tooltip.
+        window.addEventListener("scroll", () => {
+          if (!anchor) return;
+          const box = anchor.getBoundingClientRect();
+          if (box.top !== position.top || box.left !== position.left) hide();
+        }, {capture: true, passive: true, signal});
+        window.addEventListener("resize", hide, {signal});
+        window.addEventListener("keydown", e => { if (e.key === "Escape") hide(); }, {signal});
+
+        root.addEventListener("click", event => {
+          const chip = event.target.closest("button[data-insert]");
+          const input = root.querySelector("#player-input-text");
+          if (!chip || chip.getAttribute("aria-disabled") === "true" || !input || input.disabled) return;
+          hide();
+          const draft = input.value.trimEnd();
+          // Keep the trailing space of a targeted phrase until a name is added.
+          input.value = (draft ? draft + " " : "") + chip.dataset.insert.trimStart();
+          input.focus({preventScroll: true});
+          input.setSelectionRange(input.value.length, input.value.length);
+          input.scrollLeft = input.scrollWidth;
+          // A short viewport or a long pending intent may scroll the center column.
+          input.form.scrollIntoView({block: "nearest", inline: "nearest"});
+          // Same path as typing: PlayerDraft saves locally and phx-change updates the form.
+          input.dispatchEvent(new Event("input", {bubbles: true}));
+          if (root.querySelector("#player-sheets.is-open") && root.querySelector("#sheet-drawer").getClientRects().length) {
+            hook.pushEvent("toggle_sheet", {});
+          }
+        }, {signal});
+        return {refresh, destroy() { events.abort(); tip.remove(); }};
+      }
+
+      // Compare by character, independent of which rail or drawer holds the
+      // sheet after an initiative change. A new view is not a new pickup.
+      function cardFeedback(root) {
+        const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const timers = new Map();
+        const read = () => {
+          const cards = new Map();
+          for (const el of root.querySelectorAll("[data-hp]")) {
+            const name = el.dataset.character || el.dataset.combatant;
+            const card = cards.get(name) || {hp: Number(el.dataset.hp), nodes: []};
+            card.nodes.push(el);
+            if (el.dataset.character && !card.items) {
+              card.items = new Map();
+              for (const {dataset: {item, qty}} of el.querySelectorAll("[data-item]")) {
+                card.items.set(item, (card.items.get(item) || 0) + Number(qty));
+              }
+            }
+            cards.set(name, card);
+          }
+          return cards;
+        };
+        let previous = read();
+        const clear = el => {
+          el.classList.remove("is-damaged", "is-healed", "is-updated");
+          clearTimeout(timers.get(el));
+          timers.delete(el);
+        };
+        return {
+          updated() {
+            const before = previous;
+            previous = read();
+            if (reduced.matches) return;
+            for (const [name, card] of previous) {
+              const old = before.get(name);
+              if (!old) continue;
+              const pickup = old.items && card.items &&
+                Array.from(card.items).some(([item, qty]) => qty > (old.items.get(item) || 0));
+              if (card.hp === old.hp && !pickup) continue;
+              for (const el of card.nodes) {
+                clear(el);
+                if (pickup) el.classList.add("is-updated");
+                if (card.hp !== old.hp) el.classList.add(card.hp > old.hp ? "is-healed" : "is-damaged");
+                timers.set(el, setTimeout(() => clear(el), 850));
+              }
+            }
+          },
+          destroy() { timers.forEach(timer => clearTimeout(timer)); timers.clear(); }
+        };
+      }
+
+      // dic_ex ships its LiveView hooks (DiceRoller 3D, DiceRoller2D) on
+      // window.DicExHooks via the deferred bundle above. If it failed to load
+      // the hooks are simply absent (the phx-hook attrs become no-ops).
+      // AutoScroll keeps the chat log pinned to the newest line, but only when
+      // the reader is already near the bottom so scrolling back to read history
+      // is not yanked away.
+      const hooks = {
+        ...(window.DicExHooks || {}),
+        AutoScroll: {
+          mounted() {
+            this.following = true;
+            this.jump = this.el.parentElement.querySelector("#jump-latest");
+            this.track = () => {
+              this.following = this.el.scrollHeight - this.el.scrollTop - this.el.clientHeight < 80;
+              if (this.jump) this.jump.hidden = this.following;
+            };
+            this.latest = () => {
+              this.following = true;
+              this.el.scrollTop = this.el.scrollHeight;
+              this.track();
+            };
+            this.el.addEventListener("scroll", this.track, { passive: true });
+            this.jump?.addEventListener("click", this.latest);
+            this.resize = new ResizeObserver(() => {
+              if (this.following) this.latest();
+            });
+            this.resize.observe(this.el);
+            this.latest();
+            // Font metrics and responsive layout can create overflow after
+            // mount. Keep following only while the reader stays at the end.
+            document.fonts.ready.then(() => {
+              if (this.el.isConnected && this.following) this.latest();
+            });
+          },
+          beforeUpdate() {
+            this.wasFollowing = this.following;
+            const top = this.el.getBoundingClientRect().top;
+            const anchor = Array.from(this.el.querySelectorAll("[data-log-entry]"))
+              .find(el => el.getBoundingClientRect().bottom >= top);
+            this.anchor = anchor && { id: anchor.id, offset: anchor.getBoundingClientRect().top - top };
+          },
+          updated() {
+            if (this.wasFollowing) {
+              this.latest();
+            } else if (this.anchor) {
+              const anchor = this.el.querySelector(`#${CSS.escape(this.anchor.id)}`);
+              if (anchor) {
+                this.el.scrollTop += anchor.getBoundingClientRect().top
+                  - this.el.getBoundingClientRect().top - this.anchor.offset;
+              }
+              this.track();
+            }
+          },
+          destroyed() {
+            this.resize.disconnect();
+            this.el.removeEventListener("scroll", this.track);
+            this.jump?.removeEventListener("click", this.latest);
+          }
+        },
+        TurnControls: {
+          mounted() {
+            this.revealFocused = event => {
+              const button = event.target.closest(".ctl-btn");
+              if (!button || !this.el.contains(button)) return;
+              const strip = this.el.getBoundingClientRect();
+              const bounds = button.getBoundingClientRect();
+              const inset = 7; // Keep the pixel focus outline inside the strip.
+              const left = strip.left + inset;
+              const right = strip.left + this.el.clientWidth - inset;
+              if (bounds.left < left) this.el.scrollLeft += bounds.left - left;
+              else if (bounds.right > right) this.el.scrollLeft += bounds.right - right;
+            };
+            this.el.addEventListener("focusin", this.revealFocused);
+            // The faded edge hints at hidden controls until the strip ends.
+            this.sync = () => {
+              const end = this.el.scrollLeft + this.el.clientWidth >= this.el.scrollWidth - 2;
+              this.el.classList.toggle("at-end", end);
+            };
+            this.el.addEventListener("scroll", this.sync, {passive: true});
+            window.addEventListener("resize", this.sync);
+            this.sync();
+          },
+          updated() { this.sync(); },
+          destroyed() {
+            this.el.removeEventListener("focusin", this.revealFocused);
+            this.el.removeEventListener("scroll", this.sync);
+            window.removeEventListener("resize", this.sync);
+          }
+        },
+        PlayerSheets: {
+          mounted() {
+            this.open = this.el.classList.contains("sheet-open");
+            this.chips = sheetChips(this);
+            this.feedback = cardFeedback(this.el);
+          },
+          beforeUpdate() {
+            // A combat transition inserts the tracker and can move a DM's
+            // open card to the other rail. Remember what the reader can see.
+            this.anchors = [];
+            for (const details of this.el.querySelectorAll(".sheet-details[open]")) {
+              const card = details.closest(".card").getBoundingClientRect();
+              if (!card.width) continue;
+              const rail = details.closest(".game-rail").getBoundingClientRect();
+              if (card.bottom <= rail.top || card.top >= rail.bottom) continue;
+              const anchor = {id: details.id, offset: card.top - rail.top};
+              if (details.contains(document.activeElement)) this.anchors.unshift(anchor);
+              else this.anchors.push(anchor);
+            }
+          },
+          updated() {
+            const open = this.el.classList.contains("sheet-open");
+            const restored = new Set();
+            if (open && !this.open) {
+              const drawer = this.el.querySelector("#player-sheets");
+              drawer.scrollTop = 0;
+              restored.add(drawer);
+            }
+            for (const {id, offset} of this.anchors) {
+              const details = document.getElementById(id);
+              if (!details?.open || !details.getClientRects().length) continue;
+              const rail = details.closest(".game-rail");
+              if (restored.has(rail)) continue;
+              const top = details.closest(".card").getBoundingClientRect().top;
+              rail.scrollTop += top - rail.getBoundingClientRect().top - offset;
+              restored.add(rail);
+            }
+            this.open = open;
+            this.feedback.updated();
+            this.chips.refresh();
+          },
+          destroyed() {
+            this.chips.destroy();
+            this.feedback.destroy();
+          }
+        },
+        PlayerDraft: {
+          mounted() {
+            this.input = this.el.querySelector("input[name=text]");
+            this.key = this.el.dataset.draftKey;
+            this.read = () => {
+              try { return sessionStorage.getItem(this.key) || ""; }
+              catch (_) { return ""; }
+            };
+            this.save = () => {
+              try {
+                if (this.input.value) sessionStorage.setItem(this.key, this.input.value);
+                else sessionStorage.removeItem(this.key);
+              } catch (_) {}
+            };
+            this.el.addEventListener("input", this.save);
+            this.el.addEventListener("submit", this.save);
+            this.handleEvent("action_accepted", ({ text, draft }) => {
+              // An acknowledgement must not erase a newer draft written
+              // while the previous submission was in flight. Compare both the
+              // submitted text and the original draft (action-choice modal).
+              const saved = this.read();
+              if (saved === text || (draft && saved === draft)) {
+                try { sessionStorage.removeItem(this.key); } catch (_) {}
+              }
+              if (this.input && (this.input.value === text || (draft && this.input.value === draft))) {
+                this.input.value = "";
+              }
+            });
+            const saved = this.read();
+            if (saved && !this.input.value && !this.input.disabled) {
+              this.input.value = saved;
+              this.pushEvent("draft", { text: saved });
+            }
+          },
+          destroyed() {
+            this.el.removeEventListener("input", this.save);
+            this.el.removeEventListener("submit", this.save);
+          }
+        },
+        DiceWindow: {
+          mounted() {
+            const KEY = "dragonex:dice-window:v1";
+            const MIN_W = 300, MIN_H = 260, MARGIN = 8;
+            const desktop = () => window.innerWidth > 720;
+            const box = () => this.el.querySelector("#dice-dialog");
+            const resetBtn = () => this.el.querySelector("[data-dice-reset]");
+
+            const read = () => {
+              try {
+                const raw = localStorage.getItem(KEY);
+                if (!raw) return null;
+                const v = JSON.parse(raw);
+                if (v && ["x", "y", "w", "h"].every(k => typeof v[k] === "number" && Number.isFinite(v[k]))) {
+                  return v;
+                }
+              } catch (_) {}
+              return null;
+            };
+            const write = (rect) => {
+              try {
+                if (rect) localStorage.setItem(KEY, JSON.stringify(rect));
+                else localStorage.removeItem(KEY);
+              } catch (_) {}
+            };
+            const clamp = ({ x, y, w, h }) => {
+              const maxW = Math.max(MIN_W, window.innerWidth - MARGIN * 2);
+              const maxH = Math.max(MIN_H, window.innerHeight - MARGIN * 2);
+              const cw = Math.min(maxW, Math.max(MIN_W, Math.round(w)));
+              const ch = Math.min(maxH, Math.max(MIN_H, Math.round(h)));
+              const cx = Math.min(Math.max(MARGIN, window.innerWidth - cw - MARGIN), Math.max(MARGIN, Math.round(x)));
+              const cy = Math.min(Math.max(MARGIN, window.innerHeight - ch - MARGIN), Math.max(MARGIN, Math.round(y)));
+              return { x: cx, y: cy, w: cw, h: ch };
+            };
+
+            this._saved = read();
+            this._suppressUntil = 0;
+
+            this._apply = () => {
+              const el = box();
+              if (!el) return;
+              const btn = resetBtn();
+              if (!this._saved || !desktop()) {
+                el.classList.remove("is-custom-geom");
+                el.style.left = "";
+                el.style.top = "";
+                el.style.width = "";
+                el.style.height = "";
+                if (btn) btn.hidden = true;
+                return;
+              }
+              const r = clamp(this._saved);
+              el.classList.add("is-custom-geom");
+              el.style.left = r.x + "px";
+              el.style.top = r.y + "px";
+              el.style.width = r.w + "px";
+              el.style.height = r.h + "px";
+              if (btn) btn.hidden = false;
+            };
+
+            const reset = () => {
+              this._saved = null;
+              write(null);
+              this._apply();
+            };
+
+            let active = null;
+            const onPointerDown = (e) => {
+              if (e.button !== 0 || !desktop()) return;
+              const el = box();
+              if (!el) return;
+              const resizeEl = e.target.closest("[data-dice-resize]");
+              const dragEl = !resizeEl && e.target.closest("[data-dice-drag]");
+              if (!resizeEl && (!dragEl || e.target.closest("button"))) return;
+              const r = el.getBoundingClientRect();
+              if (!r.width || !r.height) return;
+              const handle = resizeEl || dragEl;
+              handle.setPointerCapture?.(e.pointerId);
+              active = {
+                kind: resizeEl ? "resize" : "drag",
+                dir: resizeEl ? resizeEl.dataset.diceResize : "",
+                pointerId: e.pointerId,
+                handle,
+                startX: e.clientX,
+                startY: e.clientY,
+                rect: { x: r.left, y: r.top, w: r.width, h: r.height },
+                moved: false
+              };
+              el.classList.add(active.kind === "drag" ? "is-dragging" : "is-resizing");
+              e.preventDefault();
+            };
+
+            const onPointerMove = (e) => {
+              if (!active || e.pointerId !== active.pointerId) return;
+              const dx = e.clientX - active.startX;
+              const dy = e.clientY - active.startY;
+              if (!active.moved && Math.hypot(dx, dy) > 3) active.moved = true;
+              const s = active.rect;
+              let next;
+              if (active.kind === "drag") {
+                next = clamp({ x: s.x + dx, y: s.y + dy, w: s.w, h: s.h });
+              } else {
+                const dir = active.dir;
+                let { x, y, w, h } = s;
+                if (dir.includes("e")) {
+                  w = Math.min(window.innerWidth - MARGIN - x, Math.max(MIN_W, s.w + dx));
+                }
+                if (dir.includes("s")) {
+                  h = Math.min(window.innerHeight - MARGIN - y, Math.max(MIN_H, s.h + dy));
+                }
+                if (dir.includes("w")) {
+                  const right = s.x + s.w;
+                  w = Math.min(right - MARGIN, Math.max(MIN_W, s.w - dx));
+                  x = right - w;
+                }
+                if (dir.includes("n")) {
+                  const bottom = s.y + s.h;
+                  h = Math.min(bottom - MARGIN, Math.max(MIN_H, s.h - dy));
+                  y = bottom - h;
+                }
+                next = clamp({ x, y, w, h });
+              }
+              this._saved = next;
+              this._apply();
+            };
+
+            const endGesture = (e) => {
+              if (!active || e.pointerId !== active.pointerId) return;
+              const el = box();
+              el?.classList.remove("is-dragging", "is-resizing");
+              active.handle.releasePointerCapture?.(e.pointerId);
+              if (active.moved && this._saved) {
+                write(this._saved);
+                this._suppressUntil = Date.now() + 250;
+              }
+              active = null;
+            };
+
+            const onClick = (e) => {
+              if (Date.now() < this._suppressUntil) {
+                e.stopPropagation();
+                e.preventDefault();
+                return;
+              }
+              if (e.target.closest("[data-dice-reset]")) {
+                e.stopPropagation();
+                e.preventDefault();
+                reset();
+                return;
+              }
+              if ((e.target.closest("[data-dice-drag]") || e.target.closest("[data-dice-resize]")) &&
+                  !e.target.closest("#dice-tray-close, #dice-close")) {
+                e.stopPropagation();
+              }
+            };
+
+            const onDblClick = (e) => {
+              if (!desktop() || e.target.closest("button")) return;
+              if (e.target.closest("[data-dice-drag]")) {
+                e.stopPropagation();
+                reset();
+              }
+            };
+
+            this._events = new AbortController();
+            const { signal } = this._events;
+            this.el.addEventListener("pointerdown", onPointerDown, { signal });
+            window.addEventListener("pointermove", onPointerMove, { signal });
+            window.addEventListener("pointerup", endGesture, { signal });
+            window.addEventListener("pointercancel", endGesture, { signal });
+            this.el.addEventListener("click", onClick, { capture: true, signal });
+            this.el.addEventListener("dblclick", onDblClick, { signal });
+            window.addEventListener("resize", () => this._apply(), { signal });
+            this._apply();
+          },
+          updated() {
+            this._apply?.();
+          },
+          destroyed() {
+            this._events?.abort();
+          }
+        }
+      };
+
+      const DICE_ROLL_MODE_KEY = "dragonex:dice-roll-mode:v1";
+      const readDiceRollMode = () => {
+        try {
+          return localStorage.getItem(DICE_ROLL_MODE_KEY) === "manual" ? "manual" : "auto";
+        } catch (_) {
+          return "auto";
+        }
+      };
+
+      const liveSocket = new LiveSocket("/live", Socket, {
+        hooks,
+        params: () => ({
+          _csrf_token: csrfToken,
+          dice_roll_mode: readDiceRollMode()
+        }),
+      });
+
+      liveSocket.connect();
+
+      window.addEventListener("phx:save_dice_roll_mode", (e) => {
+        const mode = e.detail?.mode === "manual" ? "manual" : "auto";
+        try { localStorage.setItem(DICE_ROLL_MODE_KEY, mode); } catch (_) {}
+      });
+
+      // Copy share URL to clipboard when the game fires "copy_url".
+      // A non-blocking pixel toast instead of alert(): it must not freeze the
+      // table while the game keeps streaming.
+      window.addEventListener("phx:copy_url", (e) => {
+        const url = window.location.origin + e.detail.url;
+        const say = (msg) => {
+          const t = document.createElement("div");
+          t.className = "copy-toast";
+          t.setAttribute("role", "status");
+          t.textContent = msg;
+          document.body.appendChild(t);
+          setTimeout(() => t.remove(), 2400);
+        };
+        (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject())
+          .then(() => say(<%= Phoenix.HTML.raw(Jason.encode!(dgettext("ui", "Enlace copiado — pásaselo a tu grupo"))) %>))
+          .catch(() => say(url));
+      });
+
+      // Keep the topbar display name synced when the player renames their profile.
+      window.addEventListener("phx:user_updated", (e) => {
+        const name = e.detail?.display_name;
+        if (!name) return;
+        const label = document.querySelector("#user-menu .user-name");
+        if (label) label.textContent = name;
+      });
+
+      // Close the topbar user dropdown on outside click, Escape, or LiveView navigation.
+      document.addEventListener("click", (e) => {
+        const menu = document.getElementById("user-menu");
+        if (!menu || !menu.open) return;
+        if (!menu.contains(e.target) || e.target.closest("a.user-menu-item")) {
+          menu.open = false;
+        }
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key !== "Escape") return;
+        const menu = document.getElementById("user-menu");
+        if (menu?.open) {
+          menu.open = false;
+          menu.querySelector("summary")?.focus();
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <nav class="topbar">
+      <.link href="/" class="brand" aria-label="Dragonex"><i class="px px-torch" aria-hidden="true"></i><img src="/assets/wordmark.svg" alt="Dragonex" class="brand-mark" width="122" height="30" /></.link>
+      <div class={"nav-links#{if @current_user, do: "", else: " is-guest"}"}>
+        <.link navigate="/">{dgettext("ui", "Partidas")}</.link>
+        <.link navigate="/heroes">{dgettext("ui", "Héroes")}</.link>
+        <% current_locale = Dragonex.I18n.locale() %>
+        <div class="lang-switch" role="group" aria-label={dgettext("ui", "Idioma")}>
+          <form :for={{code, label, name} <- [{:es, "ES", "Español"}, {:en, "EN", "English"}]} method="post" action={"/locale/#{code}"}>
+            <input type="hidden" name="_csrf_token" value={Plug.CSRFProtection.get_csrf_token()} />
+            <button type="submit" lang={code} title={name} class={if current_locale == code, do: "is-current"} aria-current={if current_locale == code, do: "true"}>{label}</button>
+          </form>
+        </div>
+        <%= if @current_user do %>
+          <details id="user-menu" class="user-menu">
+            <summary class="user-tag" aria-haspopup="menu" title={dgettext("ui", "Tu cuenta")}>
+              <i class="px px-shield" aria-hidden="true"></i>
+              <span class="user-name">{@current_user.display_name}</span>
+              <span class="user-caret" aria-hidden="true">▾</span>
+            </summary>
+            <div class="user-menu-panel" role="menu">
+              <.link navigate="/cuenta/perfil" class="user-menu-item" role="menuitem">
+                <i class="px px-shield" aria-hidden="true"></i>
+                <span>{dgettext("ui", "Mi perfil")}</span>
+              </.link>
+              <.link navigate="/cuenta/claves" class="user-menu-item" role="menuitem">
+                <i class="px px-key" aria-hidden="true"></i>
+                <span>{dgettext("ui", "Claves API")}</span>
+              </.link>
+              <div class="user-menu-sep" role="separator"></div>
+              <form id="logout-form" action="/logout" method="post" class="user-menu-logout">
+                <input type="hidden" name="_method" value="delete" />
+                <input type="hidden" name="_csrf_token" value={Plug.CSRFProtection.get_csrf_token()} />
+                <button type="submit" class="user-menu-item user-menu-danger" role="menuitem">
+                  <span>{dgettext("ui", "Cerrar sesión")}</span>
+                </button>
+              </form>
+            </div>
+          </details>
+        <% else %>
+          <.link navigate="/login">{dgettext("ui", "Entrar")}</.link>
+          <.link :if={Dragonex.Accounts.password_accounts?()} navigate="/register">{dgettext("ui", "Registro")}</.link>
+        <% end %>
+      </div>
+    </nav>
+    <%= @inner_content %>
+  </body>
+</html>

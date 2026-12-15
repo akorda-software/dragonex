@@ -1,0 +1,15 @@
+# Include only release inputs in the build context.
+**
+!mix.exs
+!mix.hex.lock
+!config/
+!config/**
+!lib/
+!lib/**
+!priv/
+!priv/**
+priv/srd/.cache/
+!LICENSE
+!NOTICE.md
+**/.env*
+!.env.dev.example
